@@ -1,0 +1,2178 @@
+{
+  "schemaVersion": 1,
+  "id": "house_sample_hearth",
+  "name": "Not a Square",
+  "description": "A two-storey family home on a stepped plan. An open kitchen, dining and living room wrap a south-facing terrace; a guest room and shower room sit off the entry hall. Upstairs: a primary suite with ensuite and walk-in closet, four more bedrooms, a family bathroom and the laundry.",
+  "levels": [
+    {
+      "id": "lvl_ground",
+      "name": "Ground floor",
+      "elevationMm": 0,
+      "heightMm": 2700,
+      "order": 0
+    },
+    {
+      "id": "lvl_upper",
+      "name": "Upper floor",
+      "elevationMm": 2700,
+      "heightMm": 2700,
+      "order": 1
+    }
+  ],
+  "elements": {
+    "gf_ext_court": {
+      "id": "gf_ext_court",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Entry court wall",
+      "a": {
+        "x": 0,
+        "y": 1200
+      },
+      "b": {
+        "x": 4800,
+        "y": 1200
+      },
+      "thicknessMm": 250,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "gf_ext_return": {
+      "id": "gf_ext_return",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Entry court return",
+      "a": {
+        "x": 4800,
+        "y": 1200
+      },
+      "b": {
+        "x": 4800,
+        "y": 0
+      },
+      "thicknessMm": 250,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "gf_ext_n": {
+      "id": "gf_ext_n",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "North wall",
+      "a": {
+        "x": 4800,
+        "y": 0
+      },
+      "b": {
+        "x": 13200,
+        "y": 0
+      },
+      "thicknessMm": 250,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "gf_ext_e": {
+      "id": "gf_ext_e",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "East wall",
+      "a": {
+        "x": 13200,
+        "y": 0
+      },
+      "b": {
+        "x": 13200,
+        "y": 6600
+      },
+      "thicknessMm": 250,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "gf_ext_tn": {
+      "id": "gf_ext_tn",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Terrace wall north",
+      "a": {
+        "x": 13200,
+        "y": 6600
+      },
+      "b": {
+        "x": 8400,
+        "y": 6600
+      },
+      "thicknessMm": 250,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "gf_ext_tw": {
+      "id": "gf_ext_tw",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Terrace wall west",
+      "a": {
+        "x": 8400,
+        "y": 6600
+      },
+      "b": {
+        "x": 8400,
+        "y": 10800
+      },
+      "thicknessMm": 250,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "gf_ext_s": {
+      "id": "gf_ext_s",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "South wall",
+      "a": {
+        "x": 8400,
+        "y": 10800
+      },
+      "b": {
+        "x": 0,
+        "y": 10800
+      },
+      "thicknessMm": 250,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "gf_ext_w": {
+      "id": "gf_ext_w",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "West wall",
+      "a": {
+        "x": 0,
+        "y": 10800
+      },
+      "b": {
+        "x": 0,
+        "y": 1200
+      },
+      "thicknessMm": 250,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "gf_stair_hall": {
+      "id": "gf_stair_hall",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Stair and closet to hall",
+      "a": {
+        "x": 2600,
+        "y": 1200
+      },
+      "b": {
+        "x": 2600,
+        "y": 6600
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "internal"
+    },
+    "gf_stair_closet": {
+      "id": "gf_stair_closet",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Stair to utility closet",
+      "a": {
+        "x": 0,
+        "y": 5000
+      },
+      "b": {
+        "x": 2600,
+        "y": 5000
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "internal"
+    },
+    "gf_hall_east": {
+      "id": "gf_hall_east",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Hall to shower room and dining",
+      "a": {
+        "x": 4800,
+        "y": 1200
+      },
+      "b": {
+        "x": 4800,
+        "y": 6600
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "internal"
+    },
+    "gf_shower_s": {
+      "id": "gf_shower_s",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Shower room to dining",
+      "a": {
+        "x": 4800,
+        "y": 2700
+      },
+      "b": {
+        "x": 6600,
+        "y": 2700
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "gf_wet_main": {
+      "id": "gf_wet_main",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Main wet wall",
+      "a": {
+        "x": 6600,
+        "y": 0
+      },
+      "b": {
+        "x": 6600,
+        "y": 2700
+      },
+      "thicknessMm": 160,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "gf_dining_living": {
+      "id": "gf_dining_living",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Dining to living",
+      "a": {
+        "x": 8400,
+        "y": 0
+      },
+      "b": {
+        "x": 8400,
+        "y": 6600
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "internal"
+    },
+    "gf_wing": {
+      "id": "gf_wing",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "South wing",
+      "a": {
+        "x": 0,
+        "y": 6600
+      },
+      "b": {
+        "x": 8400,
+        "y": 6600
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "internal"
+    },
+    "gf_guest_kitchen": {
+      "id": "gf_guest_kitchen",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Guest room to kitchen",
+      "a": {
+        "x": 3600,
+        "y": 6600
+      },
+      "b": {
+        "x": 3600,
+        "y": 10800
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "gf_stair": {
+      "id": "gf_stair",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Stair",
+      "roomType": "stair",
+      "polygon": [
+        {
+          "x": 125,
+          "y": 1325
+        },
+        {
+          "x": 2540,
+          "y": 1325
+        },
+        {
+          "x": 2540,
+          "y": 4940
+        },
+        {
+          "x": 125,
+          "y": 4940
+        }
+      ]
+    },
+    "gf_utility": {
+      "id": "gf_utility",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Utility closet",
+      "roomType": "closet",
+      "polygon": [
+        {
+          "x": 125,
+          "y": 5060
+        },
+        {
+          "x": 2540,
+          "y": 5060
+        },
+        {
+          "x": 2540,
+          "y": 6540
+        },
+        {
+          "x": 125,
+          "y": 6540
+        }
+      ]
+    },
+    "gf_hall": {
+      "id": "gf_hall",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Entry hall",
+      "roomType": "hall",
+      "polygon": [
+        {
+          "x": 2660,
+          "y": 1325
+        },
+        {
+          "x": 4740,
+          "y": 1325
+        },
+        {
+          "x": 4740,
+          "y": 6540
+        },
+        {
+          "x": 2660,
+          "y": 6540
+        }
+      ]
+    },
+    "gf_shower": {
+      "id": "gf_shower",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Shower room",
+      "roomType": "bathroom",
+      "polygon": [
+        {
+          "x": 4860,
+          "y": 125
+        },
+        {
+          "x": 6520,
+          "y": 125
+        },
+        {
+          "x": 6520,
+          "y": 2640
+        },
+        {
+          "x": 4860,
+          "y": 2640
+        }
+      ]
+    },
+    "gf_dining": {
+      "id": "gf_dining",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Dining",
+      "roomType": "dining",
+      "polygon": [
+        {
+          "x": 6680,
+          "y": 125
+        },
+        {
+          "x": 8340,
+          "y": 125
+        },
+        {
+          "x": 8340,
+          "y": 6540
+        },
+        {
+          "x": 4860,
+          "y": 6540
+        },
+        {
+          "x": 4860,
+          "y": 2760
+        },
+        {
+          "x": 6680,
+          "y": 2760
+        }
+      ]
+    },
+    "gf_living": {
+      "id": "gf_living",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Living room",
+      "roomType": "living",
+      "polygon": [
+        {
+          "x": 8460,
+          "y": 125
+        },
+        {
+          "x": 13075,
+          "y": 125
+        },
+        {
+          "x": 13075,
+          "y": 6475
+        },
+        {
+          "x": 8460,
+          "y": 6475
+        }
+      ]
+    },
+    "gf_guest": {
+      "id": "gf_guest",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Guest room",
+      "roomType": "bedroom",
+      "polygon": [
+        {
+          "x": 125,
+          "y": 6660
+        },
+        {
+          "x": 3520,
+          "y": 6660
+        },
+        {
+          "x": 3520,
+          "y": 10675
+        },
+        {
+          "x": 125,
+          "y": 10675
+        }
+      ]
+    },
+    "gf_kitchen": {
+      "id": "gf_kitchen",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Kitchen",
+      "roomType": "kitchen",
+      "polygon": [
+        {
+          "x": 3680,
+          "y": 6660
+        },
+        {
+          "x": 8275,
+          "y": 6660
+        },
+        {
+          "x": 8275,
+          "y": 10675
+        },
+        {
+          "x": 3680,
+          "y": 10675
+        }
+      ]
+    },
+    "gf_terrace": {
+      "id": "gf_terrace",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Terrace",
+      "roomType": "other",
+      "polygon": [
+        {
+          "x": 8400,
+          "y": 6600
+        },
+        {
+          "x": 13075,
+          "y": 6600
+        },
+        {
+          "x": 13075,
+          "y": 10675
+        },
+        {
+          "x": 8400,
+          "y": 10675
+        }
+      ],
+      "tags": [
+        "envelope:open-to-sky"
+      ]
+    },
+    "gf_beam_living": {
+      "id": "gf_beam_living",
+      "kind": "beam",
+      "systemId": "structure",
+      "levelId": "lvl_ground",
+      "name": "Living room beam",
+      "a": {
+        "x": 8400,
+        "y": 2400
+      },
+      "b": {
+        "x": 13200,
+        "y": 2400
+      },
+      "widthMm": 100,
+      "depthMm": 240,
+      "material": "steel"
+    },
+    "gf_door_front": {
+      "id": "gf_door_front",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Front door",
+      "hostId": "gf_ext_court",
+      "wallId": "gf_ext_court",
+      "offsetMm": 2900,
+      "widthMm": 1000,
+      "heightMm": 2100,
+      "swing": "right",
+      "doorType": "single"
+    },
+    "gf_door_stair": {
+      "id": "gf_door_stair",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Stair",
+      "hostId": "gf_stair_hall",
+      "wallId": "gf_stair_hall",
+      "offsetMm": 2600,
+      "widthMm": 1100,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "opening"
+    },
+    "gf_door_utility": {
+      "id": "gf_door_utility",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Utility closet",
+      "hostId": "gf_stair_hall",
+      "wallId": "gf_stair_hall",
+      "offsetMm": 4050,
+      "widthMm": 800,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "single"
+    },
+    "gf_door_shower": {
+      "id": "gf_door_shower",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Shower room",
+      "hostId": "gf_hall_east",
+      "wallId": "gf_hall_east",
+      "offsetMm": 300,
+      "widthMm": 800,
+      "heightMm": 2100,
+      "swing": "right",
+      "doorType": "single"
+    },
+    "gf_door_hall_dining": {
+      "id": "gf_door_hall_dining",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Hall to dining",
+      "hostId": "gf_hall_east",
+      "wallId": "gf_hall_east",
+      "offsetMm": 2400,
+      "widthMm": 1800,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "opening",
+      "lintel": {
+        "material": "lvl",
+        "depthMm": 200,
+        "bearingMm": 150
+      }
+    },
+    "gf_door_guest": {
+      "id": "gf_door_guest",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Guest room",
+      "hostId": "gf_wing",
+      "wallId": "gf_wing",
+      "offsetMm": 2750,
+      "widthMm": 800,
+      "heightMm": 2100,
+      "swing": "right",
+      "doorType": "single"
+    },
+    "gf_door_hall_kitchen": {
+      "id": "gf_door_hall_kitchen",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Hall to kitchen",
+      "hostId": "gf_wing",
+      "wallId": "gf_wing",
+      "offsetMm": 3750,
+      "widthMm": 900,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "opening"
+    },
+    "gf_door_dining_kitchen": {
+      "id": "gf_door_dining_kitchen",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Dining to kitchen",
+      "hostId": "gf_wing",
+      "wallId": "gf_wing",
+      "offsetMm": 5400,
+      "widthMm": 2400,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "opening",
+      "lintel": {
+        "material": "lvl",
+        "depthMm": 240,
+        "bearingMm": 150
+      }
+    },
+    "gf_door_dining_living": {
+      "id": "gf_door_dining_living",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Dining to living",
+      "hostId": "gf_dining_living",
+      "wallId": "gf_dining_living",
+      "offsetMm": 2000,
+      "widthMm": 2400,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "opening",
+      "lintel": {
+        "material": "lvl",
+        "depthMm": 240,
+        "bearingMm": 150
+      }
+    },
+    "gf_door_terrace": {
+      "id": "gf_door_terrace",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Living to terrace",
+      "hostId": "gf_ext_tn",
+      "wallId": "gf_ext_tn",
+      "offsetMm": 1200,
+      "widthMm": 2400,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "sliding",
+      "lintel": {
+        "material": "lvl",
+        "depthMm": 240,
+        "bearingMm": 150
+      }
+    },
+    "gf_door_kitchen_terrace": {
+      "id": "gf_door_kitchen_terrace",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Kitchen to terrace",
+      "hostId": "gf_ext_tw",
+      "wallId": "gf_ext_tw",
+      "offsetMm": 1000,
+      "widthMm": 900,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "single"
+    },
+    "gf_win_living_n": {
+      "id": "gf_win_living_n",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Living north",
+      "hostId": "gf_ext_n",
+      "wallId": "gf_ext_n",
+      "offsetMm": 4900,
+      "widthMm": 2000,
+      "heightMm": 1500,
+      "sillHeightMm": 600,
+      "lintel": {
+        "material": "lvl",
+        "depthMm": 200,
+        "bearingMm": 150
+      }
+    },
+    "gf_win_living_e": {
+      "id": "gf_win_living_e",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Living east",
+      "hostId": "gf_ext_e",
+      "wallId": "gf_ext_e",
+      "offsetMm": 1500,
+      "widthMm": 2000,
+      "heightMm": 1500,
+      "sillHeightMm": 600,
+      "lintel": {
+        "material": "lvl",
+        "depthMm": 200,
+        "bearingMm": 150
+      }
+    },
+    "gf_win_living_e2": {
+      "id": "gf_win_living_e2",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Living east corner",
+      "hostId": "gf_ext_e",
+      "wallId": "gf_ext_e",
+      "offsetMm": 4300,
+      "widthMm": 1400,
+      "heightMm": 1500,
+      "sillHeightMm": 600,
+      "lintel": {
+        "material": "lvl",
+        "depthMm": 200,
+        "bearingMm": 150
+      }
+    },
+    "gf_win_dining_n": {
+      "id": "gf_win_dining_n",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Dining north",
+      "hostId": "gf_ext_n",
+      "wallId": "gf_ext_n",
+      "offsetMm": 2110,
+      "widthMm": 1200,
+      "heightMm": 1500,
+      "sillHeightMm": 600
+    },
+    "gf_win_shower": {
+      "id": "gf_win_shower",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Shower room",
+      "hostId": "gf_ext_n",
+      "wallId": "gf_ext_n",
+      "offsetMm": 500,
+      "widthMm": 700,
+      "heightMm": 400,
+      "sillHeightMm": 2250
+    },
+    "gf_win_kitchen_s": {
+      "id": "gf_win_kitchen_s",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Kitchen south",
+      "hostId": "gf_ext_s",
+      "wallId": "gf_ext_s",
+      "offsetMm": 1000,
+      "widthMm": 2000,
+      "heightMm": 1050,
+      "sillHeightMm": 1050,
+      "lintel": {
+        "material": "lvl",
+        "depthMm": 200,
+        "bearingMm": 150
+      }
+    },
+    "gf_win_kitchen_e": {
+      "id": "gf_win_kitchen_e",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Kitchen east",
+      "hostId": "gf_ext_tw",
+      "wallId": "gf_ext_tw",
+      "offsetMm": 2100,
+      "widthMm": 1200,
+      "heightMm": 1050,
+      "sillHeightMm": 1050
+    },
+    "gf_win_guest_s": {
+      "id": "gf_win_guest_s",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Guest south",
+      "hostId": "gf_ext_s",
+      "wallId": "gf_ext_s",
+      "offsetMm": 5800,
+      "widthMm": 1500,
+      "heightMm": 1500,
+      "sillHeightMm": 600,
+      "lintel": {
+        "material": "lvl",
+        "depthMm": 200,
+        "bearingMm": 150
+      }
+    },
+    "gf_win_guest_w": {
+      "id": "gf_win_guest_w",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Guest west",
+      "hostId": "gf_ext_w",
+      "wallId": "gf_ext_w",
+      "offsetMm": 1600,
+      "widthMm": 1200,
+      "heightMm": 1500,
+      "sillHeightMm": 600
+    },
+    "gf_win_stair": {
+      "id": "gf_win_stair",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_ground",
+      "name": "Stair west",
+      "hostId": "gf_ext_w",
+      "wallId": "gf_ext_w",
+      "offsetMm": 7400,
+      "widthMm": 1000,
+      "heightMm": 1200,
+      "sillHeightMm": 900
+    },
+    "up_ext_court": {
+      "id": "up_ext_court",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Entry court wall",
+      "a": {
+        "x": 0,
+        "y": 1200
+      },
+      "b": {
+        "x": 4800,
+        "y": 1200
+      },
+      "thicknessMm": 250,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "up_ext_return": {
+      "id": "up_ext_return",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Entry court return",
+      "a": {
+        "x": 4800,
+        "y": 1200
+      },
+      "b": {
+        "x": 4800,
+        "y": 0
+      },
+      "thicknessMm": 250,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "up_ext_n": {
+      "id": "up_ext_n",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "North wall",
+      "a": {
+        "x": 4800,
+        "y": 0
+      },
+      "b": {
+        "x": 13200,
+        "y": 0
+      },
+      "thicknessMm": 250,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "up_ext_e": {
+      "id": "up_ext_e",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "East wall",
+      "a": {
+        "x": 13200,
+        "y": 0
+      },
+      "b": {
+        "x": 13200,
+        "y": 6600
+      },
+      "thicknessMm": 250,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "up_ext_tn": {
+      "id": "up_ext_tn",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Terrace wall north",
+      "a": {
+        "x": 13200,
+        "y": 6600
+      },
+      "b": {
+        "x": 8400,
+        "y": 6600
+      },
+      "thicknessMm": 250,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "up_ext_tw": {
+      "id": "up_ext_tw",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Terrace wall west",
+      "a": {
+        "x": 8400,
+        "y": 6600
+      },
+      "b": {
+        "x": 8400,
+        "y": 10800
+      },
+      "thicknessMm": 250,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "up_ext_s": {
+      "id": "up_ext_s",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "South wall",
+      "a": {
+        "x": 8400,
+        "y": 10800
+      },
+      "b": {
+        "x": 0,
+        "y": 10800
+      },
+      "thicknessMm": 250,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "up_ext_w": {
+      "id": "up_ext_w",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "West wall",
+      "a": {
+        "x": 0,
+        "y": 10800
+      },
+      "b": {
+        "x": 0,
+        "y": 1200
+      },
+      "thicknessMm": 250,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "up_stair_hall": {
+      "id": "up_stair_hall",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Stair to landing",
+      "a": {
+        "x": 2600,
+        "y": 1200
+      },
+      "b": {
+        "x": 2600,
+        "y": 5000
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "internal"
+    },
+    "up_stair_s": {
+      "id": "up_stair_s",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Stair to hall",
+      "a": {
+        "x": 0,
+        "y": 5000
+      },
+      "b": {
+        "x": 2600,
+        "y": 5000
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "internal"
+    },
+    "up_mech_e": {
+      "id": "up_mech_e",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Mechanical closet",
+      "a": {
+        "x": 1300,
+        "y": 5000
+      },
+      "b": {
+        "x": 1300,
+        "y": 6600
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "up_linen_e": {
+      "id": "up_linen_e",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Linen closet",
+      "a": {
+        "x": 3700,
+        "y": 1200
+      },
+      "b": {
+        "x": 3700,
+        "y": 2100
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "up_linen_s": {
+      "id": "up_linen_s",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Linen closet to landing",
+      "a": {
+        "x": 2600,
+        "y": 2100
+      },
+      "b": {
+        "x": 3700,
+        "y": 2100
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "up_hall_east": {
+      "id": "up_hall_east",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Hall to bath and laundry",
+      "a": {
+        "x": 4800,
+        "y": 1200
+      },
+      "b": {
+        "x": 4800,
+        "y": 5400
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "internal"
+    },
+    "up_bath_s": {
+      "id": "up_bath_s",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Family bathroom to laundry",
+      "a": {
+        "x": 4800,
+        "y": 3600
+      },
+      "b": {
+        "x": 6600,
+        "y": 3600
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "up_ensuite_s": {
+      "id": "up_ensuite_s",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Ensuite to walk-in closet",
+      "a": {
+        "x": 6600,
+        "y": 2700
+      },
+      "b": {
+        "x": 8400,
+        "y": 2700
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "up_wet_main": {
+      "id": "up_wet_main",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Main wet wall",
+      "a": {
+        "x": 6600,
+        "y": 0
+      },
+      "b": {
+        "x": 6600,
+        "y": 5400
+      },
+      "thicknessMm": 160,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "up_primary_w": {
+      "id": "up_primary_w",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Primary suite",
+      "a": {
+        "x": 8400,
+        "y": 0
+      },
+      "b": {
+        "x": 8400,
+        "y": 5400
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "internal"
+    },
+    "up_primary_s": {
+      "id": "up_primary_s",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Primary to bedroom 2",
+      "a": {
+        "x": 8400,
+        "y": 3600
+      },
+      "b": {
+        "x": 13200,
+        "y": 3600
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "up_bed2_w": {
+      "id": "up_bed2_w",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Bedroom 2 to hall",
+      "a": {
+        "x": 9600,
+        "y": 3600
+      },
+      "b": {
+        "x": 9600,
+        "y": 6600
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "up_corridor_n": {
+      "id": "up_corridor_n",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Hall to laundry and closet",
+      "a": {
+        "x": 4800,
+        "y": 5400
+      },
+      "b": {
+        "x": 8400,
+        "y": 5400
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "up_wing": {
+      "id": "up_wing",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "South wing",
+      "a": {
+        "x": 0,
+        "y": 6600
+      },
+      "b": {
+        "x": 8400,
+        "y": 6600
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "internal"
+    },
+    "up_bed34": {
+      "id": "up_bed34",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Bedrooms 3 and 4",
+      "a": {
+        "x": 2800,
+        "y": 6600
+      },
+      "b": {
+        "x": 2800,
+        "y": 10800
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "up_bed45": {
+      "id": "up_bed45",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Bedrooms 4 and 5",
+      "a": {
+        "x": 5600,
+        "y": 6600
+      },
+      "b": {
+        "x": 5600,
+        "y": 10800
+      },
+      "thicknessMm": 120,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "up_stair": {
+      "id": "up_stair",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Stair",
+      "roomType": "stair",
+      "polygon": [
+        {
+          "x": 125,
+          "y": 1325
+        },
+        {
+          "x": 2540,
+          "y": 1325
+        },
+        {
+          "x": 2540,
+          "y": 4940
+        },
+        {
+          "x": 125,
+          "y": 4940
+        }
+      ]
+    },
+    "up_linen": {
+      "id": "up_linen",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Linen closet",
+      "roomType": "closet",
+      "polygon": [
+        {
+          "x": 2660,
+          "y": 1325
+        },
+        {
+          "x": 3640,
+          "y": 1325
+        },
+        {
+          "x": 3640,
+          "y": 2040
+        },
+        {
+          "x": 2660,
+          "y": 2040
+        }
+      ]
+    },
+    "up_mech": {
+      "id": "up_mech",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Mechanical closet",
+      "roomType": "closet",
+      "polygon": [
+        {
+          "x": 125,
+          "y": 5060
+        },
+        {
+          "x": 1240,
+          "y": 5060
+        },
+        {
+          "x": 1240,
+          "y": 6540
+        },
+        {
+          "x": 125,
+          "y": 6540
+        }
+      ]
+    },
+    "up_hall": {
+      "id": "up_hall",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Landing and hall",
+      "roomType": "hall",
+      "polygon": [
+        {
+          "x": 2660,
+          "y": 2160
+        },
+        {
+          "x": 3760,
+          "y": 2160
+        },
+        {
+          "x": 3760,
+          "y": 1325
+        },
+        {
+          "x": 4740,
+          "y": 1325
+        },
+        {
+          "x": 4740,
+          "y": 5460
+        },
+        {
+          "x": 8460,
+          "y": 5460
+        },
+        {
+          "x": 8460,
+          "y": 3660
+        },
+        {
+          "x": 9540,
+          "y": 3660
+        },
+        {
+          "x": 9540,
+          "y": 6540
+        },
+        {
+          "x": 1360,
+          "y": 6540
+        },
+        {
+          "x": 1360,
+          "y": 5060
+        },
+        {
+          "x": 2660,
+          "y": 5060
+        }
+      ]
+    },
+    "up_bath": {
+      "id": "up_bath",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Family bathroom",
+      "roomType": "bathroom",
+      "polygon": [
+        {
+          "x": 4860,
+          "y": 125
+        },
+        {
+          "x": 6520,
+          "y": 125
+        },
+        {
+          "x": 6520,
+          "y": 3540
+        },
+        {
+          "x": 4860,
+          "y": 3540
+        }
+      ]
+    },
+    "up_laundry": {
+      "id": "up_laundry",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Laundry",
+      "roomType": "laundry",
+      "polygon": [
+        {
+          "x": 4860,
+          "y": 3660
+        },
+        {
+          "x": 6520,
+          "y": 3660
+        },
+        {
+          "x": 6520,
+          "y": 5340
+        },
+        {
+          "x": 4860,
+          "y": 5340
+        }
+      ]
+    },
+    "up_ensuite": {
+      "id": "up_ensuite",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Ensuite",
+      "roomType": "bathroom",
+      "polygon": [
+        {
+          "x": 6680,
+          "y": 125
+        },
+        {
+          "x": 8340,
+          "y": 125
+        },
+        {
+          "x": 8340,
+          "y": 2640
+        },
+        {
+          "x": 6680,
+          "y": 2640
+        }
+      ]
+    },
+    "up_wic": {
+      "id": "up_wic",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Walk-in closet",
+      "roomType": "closet",
+      "polygon": [
+        {
+          "x": 6680,
+          "y": 2760
+        },
+        {
+          "x": 8340,
+          "y": 2760
+        },
+        {
+          "x": 8340,
+          "y": 5340
+        },
+        {
+          "x": 6680,
+          "y": 5340
+        }
+      ]
+    },
+    "up_primary": {
+      "id": "up_primary",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Primary bedroom",
+      "roomType": "bedroom",
+      "polygon": [
+        {
+          "x": 8460,
+          "y": 125
+        },
+        {
+          "x": 13075,
+          "y": 125
+        },
+        {
+          "x": 13075,
+          "y": 3540
+        },
+        {
+          "x": 8460,
+          "y": 3540
+        }
+      ]
+    },
+    "up_bed2": {
+      "id": "up_bed2",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Bedroom 2",
+      "roomType": "bedroom",
+      "polygon": [
+        {
+          "x": 9660,
+          "y": 3660
+        },
+        {
+          "x": 13075,
+          "y": 3660
+        },
+        {
+          "x": 13075,
+          "y": 6475
+        },
+        {
+          "x": 9660,
+          "y": 6475
+        }
+      ]
+    },
+    "up_bed3": {
+      "id": "up_bed3",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Bedroom 3",
+      "roomType": "bedroom",
+      "polygon": [
+        {
+          "x": 125,
+          "y": 6660
+        },
+        {
+          "x": 2740,
+          "y": 6660
+        },
+        {
+          "x": 2740,
+          "y": 10675
+        },
+        {
+          "x": 125,
+          "y": 10675
+        }
+      ]
+    },
+    "up_bed4": {
+      "id": "up_bed4",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Bedroom 4",
+      "roomType": "bedroom",
+      "polygon": [
+        {
+          "x": 2860,
+          "y": 6660
+        },
+        {
+          "x": 5540,
+          "y": 6660
+        },
+        {
+          "x": 5540,
+          "y": 10675
+        },
+        {
+          "x": 2860,
+          "y": 10675
+        }
+      ]
+    },
+    "up_bed5": {
+      "id": "up_bed5",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Bedroom 5",
+      "roomType": "bedroom",
+      "polygon": [
+        {
+          "x": 5660,
+          "y": 6660
+        },
+        {
+          "x": 8275,
+          "y": 6660
+        },
+        {
+          "x": 8275,
+          "y": 10675
+        },
+        {
+          "x": 5660,
+          "y": 10675
+        }
+      ]
+    },
+    "up_door_stair": {
+      "id": "up_door_stair",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Stair",
+      "hostId": "up_stair_hall",
+      "wallId": "up_stair_hall",
+      "offsetMm": 2600,
+      "widthMm": 1100,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "opening"
+    },
+    "up_door_linen": {
+      "id": "up_door_linen",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Linen closet",
+      "hostId": "up_linen_s",
+      "wallId": "up_linen_s",
+      "offsetMm": 150,
+      "widthMm": 800,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "single"
+    },
+    "up_door_mech": {
+      "id": "up_door_mech",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Mechanical closet",
+      "hostId": "up_mech_e",
+      "wallId": "up_mech_e",
+      "offsetMm": 350,
+      "widthMm": 800,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "sliding"
+    },
+    "up_door_bath": {
+      "id": "up_door_bath",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Family bathroom",
+      "hostId": "up_hall_east",
+      "wallId": "up_hall_east",
+      "offsetMm": 300,
+      "widthMm": 800,
+      "heightMm": 2100,
+      "swing": "right",
+      "doorType": "single"
+    },
+    "up_door_laundry": {
+      "id": "up_door_laundry",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Laundry",
+      "hostId": "up_corridor_n",
+      "wallId": "up_corridor_n",
+      "offsetMm": 500,
+      "widthMm": 800,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "single"
+    },
+    "up_door_primary": {
+      "id": "up_door_primary",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Primary bedroom",
+      "hostId": "up_primary_s",
+      "wallId": "up_primary_s",
+      "offsetMm": 150,
+      "widthMm": 850,
+      "heightMm": 2100,
+      "swing": "right",
+      "doorType": "single"
+    },
+    "up_door_ensuite": {
+      "id": "up_door_ensuite",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Ensuite",
+      "hostId": "up_primary_w",
+      "wallId": "up_primary_w",
+      "offsetMm": 900,
+      "widthMm": 800,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "single"
+    },
+    "up_door_wic": {
+      "id": "up_door_wic",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Walk-in closet",
+      "hostId": "up_ensuite_s",
+      "wallId": "up_ensuite_s",
+      "offsetMm": 400,
+      "widthMm": 800,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "sliding"
+    },
+    "up_door_bed2": {
+      "id": "up_door_bed2",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Bedroom 2",
+      "hostId": "up_bed2_w",
+      "wallId": "up_bed2_w",
+      "offsetMm": 1900,
+      "widthMm": 800,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "single"
+    },
+    "up_door_bed3": {
+      "id": "up_door_bed3",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Bedroom 3",
+      "hostId": "up_wing",
+      "wallId": "up_wing",
+      "offsetMm": 1700,
+      "widthMm": 800,
+      "heightMm": 2100,
+      "swing": "right",
+      "doorType": "single"
+    },
+    "up_door_bed4": {
+      "id": "up_door_bed4",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Bedroom 4",
+      "hostId": "up_wing",
+      "wallId": "up_wing",
+      "offsetMm": 3000,
+      "widthMm": 800,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "single"
+    },
+    "up_door_bed5": {
+      "id": "up_door_bed5",
+      "kind": "door",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Bedroom 5",
+      "hostId": "up_wing",
+      "wallId": "up_wing",
+      "offsetMm": 6500,
+      "widthMm": 800,
+      "heightMm": 2100,
+      "swing": "right",
+      "doorType": "single"
+    },
+    "up_win_hall": {
+      "id": "up_win_hall",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Landing north",
+      "hostId": "up_ext_court",
+      "wallId": "up_ext_court",
+      "offsetMm": 3850,
+      "widthMm": 600,
+      "heightMm": 1200,
+      "sillHeightMm": 900
+    },
+    "up_win_stair": {
+      "id": "up_win_stair",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Stair west",
+      "hostId": "up_ext_w",
+      "wallId": "up_ext_w",
+      "offsetMm": 7400,
+      "widthMm": 1000,
+      "heightMm": 1200,
+      "sillHeightMm": 900
+    },
+    "up_win_bath": {
+      "id": "up_win_bath",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Family bathroom",
+      "hostId": "up_ext_n",
+      "wallId": "up_ext_n",
+      "offsetMm": 500,
+      "widthMm": 700,
+      "heightMm": 700,
+      "sillHeightMm": 1500
+    },
+    "up_win_ensuite": {
+      "id": "up_win_ensuite",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Ensuite",
+      "hostId": "up_ext_n",
+      "wallId": "up_ext_n",
+      "offsetMm": 2300,
+      "widthMm": 700,
+      "heightMm": 400,
+      "sillHeightMm": 2250
+    },
+    "up_win_primary_n": {
+      "id": "up_win_primary_n",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Primary north",
+      "hostId": "up_ext_n",
+      "wallId": "up_ext_n",
+      "offsetMm": 5000,
+      "widthMm": 1800,
+      "heightMm": 1500,
+      "sillHeightMm": 600,
+      "lintel": {
+        "material": "lvl",
+        "depthMm": 200,
+        "bearingMm": 150
+      }
+    },
+    "up_win_primary_e": {
+      "id": "up_win_primary_e",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Primary east",
+      "hostId": "up_ext_e",
+      "wallId": "up_ext_e",
+      "offsetMm": 900,
+      "widthMm": 1500,
+      "heightMm": 1500,
+      "sillHeightMm": 600,
+      "lintel": {
+        "material": "lvl",
+        "depthMm": 200,
+        "bearingMm": 150
+      }
+    },
+    "up_win_bed2_e": {
+      "id": "up_win_bed2_e",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Bedroom 2 east",
+      "hostId": "up_ext_e",
+      "wallId": "up_ext_e",
+      "offsetMm": 4200,
+      "widthMm": 1500,
+      "heightMm": 1500,
+      "sillHeightMm": 600,
+      "lintel": {
+        "material": "lvl",
+        "depthMm": 200,
+        "bearingMm": 150
+      }
+    },
+    "up_win_bed2_s": {
+      "id": "up_win_bed2_s",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Bedroom 2 south",
+      "hostId": "up_ext_tn",
+      "wallId": "up_ext_tn",
+      "offsetMm": 1200,
+      "widthMm": 1500,
+      "heightMm": 1500,
+      "sillHeightMm": 600,
+      "lintel": {
+        "material": "lvl",
+        "depthMm": 200,
+        "bearingMm": 150
+      }
+    },
+    "up_win_bed3_s": {
+      "id": "up_win_bed3_s",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Bedroom 3 south",
+      "hostId": "up_ext_s",
+      "wallId": "up_ext_s",
+      "offsetMm": 5800,
+      "widthMm": 1500,
+      "heightMm": 1500,
+      "sillHeightMm": 600,
+      "lintel": {
+        "material": "lvl",
+        "depthMm": 200,
+        "bearingMm": 150
+      }
+    },
+    "up_win_bed3_w": {
+      "id": "up_win_bed3_w",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Bedroom 3 west",
+      "hostId": "up_ext_w",
+      "wallId": "up_ext_w",
+      "offsetMm": 1600,
+      "widthMm": 1200,
+      "heightMm": 1500,
+      "sillHeightMm": 600
+    },
+    "up_win_bed4_s": {
+      "id": "up_win_bed4_s",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Bedroom 4 south",
+      "hostId": "up_ext_s",
+      "wallId": "up_ext_s",
+      "offsetMm": 3450,
+      "widthMm": 1500,
+      "heightMm": 1500,
+      "sillHeightMm": 600,
+      "lintel": {
+        "material": "lvl",
+        "depthMm": 200,
+        "bearingMm": 150
+      }
+    },
+    "up_win_bed5_s": {
+      "id": "up_win_bed5_s",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Bedroom 5 south",
+      "hostId": "up_ext_s",
+      "wallId": "up_ext_s",
+      "offsetMm": 1050,
+      "widthMm": 1500,
+      "heightMm": 1500,
+      "sillHeightMm": 600,
+      "lintel": {
+        "material": "lvl",
+        "depthMm": 200,
+        "bearingMm": 150
+      }
+    },
+    "up_win_bed5_e": {
+      "id": "up_win_bed5_e",
+      "kind": "window",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Bedroom 5 east",
+      "hostId": "up_ext_tw",
+      "wallId": "up_ext_tw",
+      "offsetMm": 2100,
+      "widthMm": 1200,
+      "heightMm": 1500,
+      "sillHeightMm": 600
+    },
+    "up_beam_roof": {
+      "id": "up_beam_roof",
+      "kind": "beam",
+      "systemId": "structure",
+      "levelId": "lvl_upper",
+      "name": "Roof beam",
+      "a": {
+        "x": 2600,
+        "y": 3600
+      },
+      "b": {
+        "x": 13200,
+        "y": 3600
+      },
+      "widthMm": 100,
+      "depthMm": 200,
+      "material": "steel"
+    },
+    "roof_main": {
+      "id": "roof_main",
+      "kind": "roof",
+      "systemId": "architecture",
+      "levelId": "lvl_upper",
+      "name": "Main roof",
+      "polygon": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 13200,
+          "y": 0
+        },
+        {
+          "x": 13200,
+          "y": 6600
+        },
+        {
+          "x": 8400,
+          "y": 6600
+        },
+        {
+          "x": 8400,
+          "y": 10800
+        },
+        {
+          "x": 0,
+          "y": 10800
+        }
+      ],
+      "pitchDeg": 0,
+      "roofType": "flat"
+    }
+  },
+  "settings": {
+    "climate": "mixed",
+    "currency": "USD",
+    "units": "metric"
+  },
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

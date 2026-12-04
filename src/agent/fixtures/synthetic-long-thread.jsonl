@@ -1,0 +1,240 @@
+{"atMs":0,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_000","atMs":0,"providerTurn":{"provider":"codex","id":"c0"}}}
+{"atMs":10,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_000","item":{"type":"userMessage","id":"u0","parts":[{"type":"text","text":"Please tweak room 1"}]},"atMs":10}}
+{"atMs":20,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_000","item":{"type":"agentMessage","id":"a0","text":"Updated the plan.","phase":"final_answer"},"atMs":20}}
+{"atMs":30,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_000","status":"completed","durationMs":30}}
+{"atMs":50,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_001","atMs":50,"providerTurn":{"provider":"codex","id":"c1"}}}
+{"atMs":60,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_001","item":{"type":"userMessage","id":"u1","parts":[{"type":"text","text":"Please tweak room 2"}]},"atMs":60}}
+{"atMs":70,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_001","item":{"type":"agentMessage","id":"a1","text":"Updated the plan.","phase":"final_answer"},"atMs":70}}
+{"atMs":80,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_001","status":"completed","durationMs":30}}
+{"atMs":100,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_002","atMs":100,"providerTurn":{"provider":"codex","id":"c2"}}}
+{"atMs":110,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_002","item":{"type":"userMessage","id":"u2","parts":[{"type":"text","text":"Please tweak room 3"}]},"atMs":110}}
+{"atMs":120,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_002","item":{"type":"agentMessage","id":"a2","text":"Updated the plan.","phase":"final_answer"},"atMs":120}}
+{"atMs":130,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_002","status":"completed","durationMs":30}}
+{"atMs":150,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_003","atMs":150,"providerTurn":{"provider":"codex","id":"c3"}}}
+{"atMs":160,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_003","item":{"type":"userMessage","id":"u3","parts":[{"type":"text","text":"Please tweak room 4"}]},"atMs":160}}
+{"atMs":170,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_003","item":{"type":"agentMessage","id":"a3","text":"Updated the plan.","phase":"final_answer"},"atMs":170}}
+{"atMs":180,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_003","status":"completed","durationMs":30}}
+{"atMs":200,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_004","atMs":200,"providerTurn":{"provider":"codex","id":"c4"}}}
+{"atMs":210,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_004","item":{"type":"userMessage","id":"u4","parts":[{"type":"text","text":"Please tweak room 5"}]},"atMs":210}}
+{"atMs":220,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_004","item":{"type":"agentMessage","id":"a4","text":"Updated the plan.","phase":"final_answer"},"atMs":220}}
+{"atMs":230,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_004","status":"completed","durationMs":30}}
+{"atMs":250,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_005","atMs":250,"providerTurn":{"provider":"codex","id":"c5"}}}
+{"atMs":260,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_005","item":{"type":"userMessage","id":"u5","parts":[{"type":"text","text":"Please tweak room 6"}]},"atMs":260}}
+{"atMs":270,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_005","item":{"type":"agentMessage","id":"a5","text":"Updated the plan.","phase":"final_answer"},"atMs":270}}
+{"atMs":280,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_005","status":"completed","durationMs":30}}
+{"atMs":300,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_006","atMs":300,"providerTurn":{"provider":"codex","id":"c6"}}}
+{"atMs":310,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_006","item":{"type":"userMessage","id":"u6","parts":[{"type":"text","text":"Please tweak room 7"}]},"atMs":310}}
+{"atMs":320,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_006","item":{"type":"agentMessage","id":"a6","text":"Updated the plan.","phase":"final_answer"},"atMs":320}}
+{"atMs":330,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_006","status":"completed","durationMs":30}}
+{"atMs":350,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_007","atMs":350,"providerTurn":{"provider":"codex","id":"c7"}}}
+{"atMs":360,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_007","item":{"type":"userMessage","id":"u7","parts":[{"type":"text","text":"Please tweak room 8"}]},"atMs":360}}
+{"atMs":370,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_007","item":{"type":"agentMessage","id":"a7","text":"Updated the plan.","phase":"final_answer"},"atMs":370}}
+{"atMs":380,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_007","status":"completed","durationMs":30}}
+{"atMs":400,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_008","atMs":400,"providerTurn":{"provider":"codex","id":"c8"}}}
+{"atMs":410,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_008","item":{"type":"userMessage","id":"u8","parts":[{"type":"text","text":"Please tweak room 9"}]},"atMs":410}}
+{"atMs":420,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_008","item":{"type":"agentMessage","id":"a8","text":"Updated the plan.","phase":"final_answer"},"atMs":420}}
+{"atMs":430,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_008","status":"completed","durationMs":30}}
+{"atMs":450,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_009","atMs":450,"providerTurn":{"provider":"codex","id":"c9"}}}
+{"atMs":460,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_009","item":{"type":"userMessage","id":"u9","parts":[{"type":"text","text":"Please tweak room 10"}]},"atMs":460}}
+{"atMs":470,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_009","item":{"type":"agentMessage","id":"a9","text":"Updated the plan.","phase":"final_answer"},"atMs":470}}
+{"atMs":480,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_009","status":"completed","durationMs":30}}
+{"atMs":500,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_010","atMs":500,"providerTurn":{"provider":"codex","id":"c10"}}}
+{"atMs":510,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_010","item":{"type":"userMessage","id":"u10","parts":[{"type":"text","text":"Please tweak room 11"}]},"atMs":510}}
+{"atMs":520,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_010","item":{"type":"agentMessage","id":"a10","text":"Updated the plan.","phase":"final_answer"},"atMs":520}}
+{"atMs":530,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_010","status":"completed","durationMs":30}}
+{"atMs":550,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_011","atMs":550,"providerTurn":{"provider":"codex","id":"c11"}}}
+{"atMs":560,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_011","item":{"type":"userMessage","id":"u11","parts":[{"type":"text","text":"Please tweak room 12"}]},"atMs":560}}
+{"atMs":570,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_011","item":{"type":"agentMessage","id":"a11","text":"Updated the plan.","phase":"final_answer"},"atMs":570}}
+{"atMs":580,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_011","status":"completed","durationMs":30}}
+{"atMs":600,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_012","atMs":600,"providerTurn":{"provider":"codex","id":"c12"}}}
+{"atMs":610,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_012","item":{"type":"userMessage","id":"u12","parts":[{"type":"text","text":"Please tweak room 13"}]},"atMs":610}}
+{"atMs":620,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_012","item":{"type":"agentMessage","id":"a12","text":"Updated the plan.","phase":"final_answer"},"atMs":620}}
+{"atMs":630,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_012","status":"completed","durationMs":30}}
+{"atMs":650,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_013","atMs":650,"providerTurn":{"provider":"codex","id":"c13"}}}
+{"atMs":660,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_013","item":{"type":"userMessage","id":"u13","parts":[{"type":"text","text":"Please tweak room 14"}]},"atMs":660}}
+{"atMs":670,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_013","item":{"type":"agentMessage","id":"a13","text":"Updated the plan.","phase":"final_answer"},"atMs":670}}
+{"atMs":680,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_013","status":"completed","durationMs":30}}
+{"atMs":700,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_014","atMs":700,"providerTurn":{"provider":"codex","id":"c14"}}}
+{"atMs":710,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_014","item":{"type":"userMessage","id":"u14","parts":[{"type":"text","text":"Please tweak room 15"}]},"atMs":710}}
+{"atMs":720,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_014","item":{"type":"agentMessage","id":"a14","text":"Updated the plan.","phase":"final_answer"},"atMs":720}}
+{"atMs":730,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_014","status":"completed","durationMs":30}}
+{"atMs":750,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_015","atMs":750,"providerTurn":{"provider":"codex","id":"c15"}}}
+{"atMs":760,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_015","item":{"type":"userMessage","id":"u15","parts":[{"type":"text","text":"Please tweak room 16"}]},"atMs":760}}
+{"atMs":770,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_015","item":{"type":"agentMessage","id":"a15","text":"Updated the plan.","phase":"final_answer"},"atMs":770}}
+{"atMs":780,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_015","status":"completed","durationMs":30}}
+{"atMs":800,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_016","atMs":800,"providerTurn":{"provider":"codex","id":"c16"}}}
+{"atMs":810,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_016","item":{"type":"userMessage","id":"u16","parts":[{"type":"text","text":"Please tweak room 17"}]},"atMs":810}}
+{"atMs":820,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_016","item":{"type":"agentMessage","id":"a16","text":"Updated the plan.","phase":"final_answer"},"atMs":820}}
+{"atMs":830,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_016","status":"completed","durationMs":30}}
+{"atMs":850,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_017","atMs":850,"providerTurn":{"provider":"codex","id":"c17"}}}
+{"atMs":860,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_017","item":{"type":"userMessage","id":"u17","parts":[{"type":"text","text":"Please tweak room 18"}]},"atMs":860}}
+{"atMs":870,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_017","item":{"type":"agentMessage","id":"a17","text":"Updated the plan.","phase":"final_answer"},"atMs":870}}
+{"atMs":880,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_017","status":"completed","durationMs":30}}
+{"atMs":900,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_018","atMs":900,"providerTurn":{"provider":"codex","id":"c18"}}}
+{"atMs":910,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_018","item":{"type":"userMessage","id":"u18","parts":[{"type":"text","text":"Please tweak room 19"}]},"atMs":910}}
+{"atMs":920,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_018","item":{"type":"agentMessage","id":"a18","text":"Updated the plan.","phase":"final_answer"},"atMs":920}}
+{"atMs":930,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_018","status":"completed","durationMs":30}}
+{"atMs":950,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_019","atMs":950,"providerTurn":{"provider":"codex","id":"c19"}}}
+{"atMs":960,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_019","item":{"type":"userMessage","id":"u19","parts":[{"type":"text","text":"Please tweak room 20"}]},"atMs":960}}
+{"atMs":970,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_019","item":{"type":"agentMessage","id":"a19","text":"Updated the plan.","phase":"final_answer"},"atMs":970}}
+{"atMs":980,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_019","status":"completed","durationMs":30}}
+{"atMs":1000,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_020","atMs":1000,"providerTurn":{"provider":"codex","id":"c20"}}}
+{"atMs":1010,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_020","item":{"type":"userMessage","id":"u20","parts":[{"type":"text","text":"Please tweak room 21"}]},"atMs":1010}}
+{"atMs":1020,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_020","item":{"type":"agentMessage","id":"a20","text":"Updated the plan.","phase":"final_answer"},"atMs":1020}}
+{"atMs":1030,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_020","status":"completed","durationMs":30}}
+{"atMs":1050,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_021","atMs":1050,"providerTurn":{"provider":"codex","id":"c21"}}}
+{"atMs":1060,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_021","item":{"type":"userMessage","id":"u21","parts":[{"type":"text","text":"Please tweak room 22"}]},"atMs":1060}}
+{"atMs":1070,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_021","item":{"type":"agentMessage","id":"a21","text":"Updated the plan.","phase":"final_answer"},"atMs":1070}}
+{"atMs":1080,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_021","status":"completed","durationMs":30}}
+{"atMs":1100,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_022","atMs":1100,"providerTurn":{"provider":"codex","id":"c22"}}}
+{"atMs":1110,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_022","item":{"type":"userMessage","id":"u22","parts":[{"type":"text","text":"Please tweak room 23"}]},"atMs":1110}}
+{"atMs":1120,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_022","item":{"type":"agentMessage","id":"a22","text":"Updated the plan.","phase":"final_answer"},"atMs":1120}}
+{"atMs":1130,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_022","status":"completed","durationMs":30}}
+{"atMs":1150,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_023","atMs":1150,"providerTurn":{"provider":"codex","id":"c23"}}}
+{"atMs":1160,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_023","item":{"type":"userMessage","id":"u23","parts":[{"type":"text","text":"Please tweak room 24"}]},"atMs":1160}}
+{"atMs":1170,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_023","item":{"type":"agentMessage","id":"a23","text":"Updated the plan.","phase":"final_answer"},"atMs":1170}}
+{"atMs":1180,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_023","status":"completed","durationMs":30}}
+{"atMs":1200,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_024","atMs":1200,"providerTurn":{"provider":"codex","id":"c24"}}}
+{"atMs":1210,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_024","item":{"type":"userMessage","id":"u24","parts":[{"type":"text","text":"Please tweak room 25"}]},"atMs":1210}}
+{"atMs":1220,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_024","item":{"type":"agentMessage","id":"a24","text":"Updated the plan.","phase":"final_answer"},"atMs":1220}}
+{"atMs":1230,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_024","status":"completed","durationMs":30}}
+{"atMs":1250,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_025","atMs":1250,"providerTurn":{"provider":"codex","id":"c25"}}}
+{"atMs":1260,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_025","item":{"type":"userMessage","id":"u25","parts":[{"type":"text","text":"Please tweak room 26"}]},"atMs":1260}}
+{"atMs":1270,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_025","item":{"type":"agentMessage","id":"a25","text":"Updated the plan.","phase":"final_answer"},"atMs":1270}}
+{"atMs":1280,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_025","status":"completed","durationMs":30}}
+{"atMs":1300,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_026","atMs":1300,"providerTurn":{"provider":"codex","id":"c26"}}}
+{"atMs":1310,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_026","item":{"type":"userMessage","id":"u26","parts":[{"type":"text","text":"Please tweak room 27"}]},"atMs":1310}}
+{"atMs":1320,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_026","item":{"type":"agentMessage","id":"a26","text":"Updated the plan.","phase":"final_answer"},"atMs":1320}}
+{"atMs":1330,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_026","status":"completed","durationMs":30}}
+{"atMs":1350,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_027","atMs":1350,"providerTurn":{"provider":"codex","id":"c27"}}}
+{"atMs":1360,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_027","item":{"type":"userMessage","id":"u27","parts":[{"type":"text","text":"Please tweak room 28"}]},"atMs":1360}}
+{"atMs":1370,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_027","item":{"type":"agentMessage","id":"a27","text":"Updated the plan.","phase":"final_answer"},"atMs":1370}}
+{"atMs":1380,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_027","status":"completed","durationMs":30}}
+{"atMs":1400,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_028","atMs":1400,"providerTurn":{"provider":"codex","id":"c28"}}}
+{"atMs":1410,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_028","item":{"type":"userMessage","id":"u28","parts":[{"type":"text","text":"Please tweak room 29"}]},"atMs":1410}}
+{"atMs":1420,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_028","item":{"type":"agentMessage","id":"a28","text":"Updated the plan.","phase":"final_answer"},"atMs":1420}}
+{"atMs":1430,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_028","status":"completed","durationMs":30}}
+{"atMs":1450,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_029","atMs":1450,"providerTurn":{"provider":"codex","id":"c29"}}}
+{"atMs":1460,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_029","item":{"type":"userMessage","id":"u29","parts":[{"type":"text","text":"Please tweak room 30"}]},"atMs":1460}}
+{"atMs":1470,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_029","item":{"type":"agentMessage","id":"a29","text":"Updated the plan.","phase":"final_answer"},"atMs":1470}}
+{"atMs":1480,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_029","status":"completed","durationMs":30}}
+{"atMs":1500,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_030","atMs":1500,"providerTurn":{"provider":"codex","id":"c30"}}}
+{"atMs":1510,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_030","item":{"type":"userMessage","id":"u30","parts":[{"type":"text","text":"Please tweak room 31"}]},"atMs":1510}}
+{"atMs":1520,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_030","item":{"type":"agentMessage","id":"a30","text":"Updated the plan.","phase":"final_answer"},"atMs":1520}}
+{"atMs":1530,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_030","status":"completed","durationMs":30}}
+{"atMs":1550,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_031","atMs":1550,"providerTurn":{"provider":"codex","id":"c31"}}}
+{"atMs":1560,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_031","item":{"type":"userMessage","id":"u31","parts":[{"type":"text","text":"Please tweak room 32"}]},"atMs":1560}}
+{"atMs":1570,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_031","item":{"type":"agentMessage","id":"a31","text":"Updated the plan.","phase":"final_answer"},"atMs":1570}}
+{"atMs":1580,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_031","status":"completed","durationMs":30}}
+{"atMs":1600,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_032","atMs":1600,"providerTurn":{"provider":"codex","id":"c32"}}}
+{"atMs":1610,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_032","item":{"type":"userMessage","id":"u32","parts":[{"type":"text","text":"Please tweak room 33"}]},"atMs":1610}}
+{"atMs":1620,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_032","item":{"type":"agentMessage","id":"a32","text":"Updated the plan.","phase":"final_answer"},"atMs":1620}}
+{"atMs":1630,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_032","status":"completed","durationMs":30}}
+{"atMs":1650,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_033","atMs":1650,"providerTurn":{"provider":"codex","id":"c33"}}}
+{"atMs":1660,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_033","item":{"type":"userMessage","id":"u33","parts":[{"type":"text","text":"Please tweak room 34"}]},"atMs":1660}}
+{"atMs":1670,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_033","item":{"type":"agentMessage","id":"a33","text":"Updated the plan.","phase":"final_answer"},"atMs":1670}}
+{"atMs":1680,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_033","status":"completed","durationMs":30}}
+{"atMs":1700,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_034","atMs":1700,"providerTurn":{"provider":"codex","id":"c34"}}}
+{"atMs":1710,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_034","item":{"type":"userMessage","id":"u34","parts":[{"type":"text","text":"Please tweak room 35"}]},"atMs":1710}}
+{"atMs":1720,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_034","item":{"type":"agentMessage","id":"a34","text":"Updated the plan.","phase":"final_answer"},"atMs":1720}}
+{"atMs":1730,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_034","status":"completed","durationMs":30}}
+{"atMs":1750,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_035","atMs":1750,"providerTurn":{"provider":"codex","id":"c35"}}}
+{"atMs":1760,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_035","item":{"type":"userMessage","id":"u35","parts":[{"type":"text","text":"Please tweak room 36"}]},"atMs":1760}}
+{"atMs":1770,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_035","item":{"type":"agentMessage","id":"a35","text":"Updated the plan.","phase":"final_answer"},"atMs":1770}}
+{"atMs":1780,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_035","status":"completed","durationMs":30}}
+{"atMs":1800,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_036","atMs":1800,"providerTurn":{"provider":"codex","id":"c36"}}}
+{"atMs":1810,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_036","item":{"type":"userMessage","id":"u36","parts":[{"type":"text","text":"Please tweak room 37"}]},"atMs":1810}}
+{"atMs":1820,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_036","item":{"type":"agentMessage","id":"a36","text":"Updated the plan.","phase":"final_answer"},"atMs":1820}}
+{"atMs":1830,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_036","status":"completed","durationMs":30}}
+{"atMs":1850,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_037","atMs":1850,"providerTurn":{"provider":"codex","id":"c37"}}}
+{"atMs":1860,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_037","item":{"type":"userMessage","id":"u37","parts":[{"type":"text","text":"Please tweak room 38"}]},"atMs":1860}}
+{"atMs":1870,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_037","item":{"type":"agentMessage","id":"a37","text":"Updated the plan.","phase":"final_answer"},"atMs":1870}}
+{"atMs":1880,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_037","status":"completed","durationMs":30}}
+{"atMs":1900,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_038","atMs":1900,"providerTurn":{"provider":"codex","id":"c38"}}}
+{"atMs":1910,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_038","item":{"type":"userMessage","id":"u38","parts":[{"type":"text","text":"Please tweak room 39"}]},"atMs":1910}}
+{"atMs":1920,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_038","item":{"type":"agentMessage","id":"a38","text":"Updated the plan.","phase":"final_answer"},"atMs":1920}}
+{"atMs":1930,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_038","status":"completed","durationMs":30}}
+{"atMs":1950,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_039","atMs":1950,"providerTurn":{"provider":"codex","id":"c39"}}}
+{"atMs":1960,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_039","item":{"type":"userMessage","id":"u39","parts":[{"type":"text","text":"Please tweak room 40"}]},"atMs":1960}}
+{"atMs":1970,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_039","item":{"type":"agentMessage","id":"a39","text":"Updated the plan.","phase":"final_answer"},"atMs":1970}}
+{"atMs":1980,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_039","status":"completed","durationMs":30}}
+{"atMs":2000,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_040","atMs":2000,"providerTurn":{"provider":"codex","id":"c40"}}}
+{"atMs":2010,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_040","item":{"type":"userMessage","id":"u40","parts":[{"type":"text","text":"Please tweak room 41"}]},"atMs":2010}}
+{"atMs":2020,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_040","item":{"type":"agentMessage","id":"a40","text":"Updated the plan.","phase":"final_answer"},"atMs":2020}}
+{"atMs":2030,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_040","status":"completed","durationMs":30}}
+{"atMs":2050,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_041","atMs":2050,"providerTurn":{"provider":"codex","id":"c41"}}}
+{"atMs":2060,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_041","item":{"type":"userMessage","id":"u41","parts":[{"type":"text","text":"Please tweak room 42"}]},"atMs":2060}}
+{"atMs":2070,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_041","item":{"type":"agentMessage","id":"a41","text":"Updated the plan.","phase":"final_answer"},"atMs":2070}}
+{"atMs":2080,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_041","status":"completed","durationMs":30}}
+{"atMs":2100,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_042","atMs":2100,"providerTurn":{"provider":"codex","id":"c42"}}}
+{"atMs":2110,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_042","item":{"type":"userMessage","id":"u42","parts":[{"type":"text","text":"Please tweak room 43"}]},"atMs":2110}}
+{"atMs":2120,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_042","item":{"type":"agentMessage","id":"a42","text":"Updated the plan.","phase":"final_answer"},"atMs":2120}}
+{"atMs":2130,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_042","status":"completed","durationMs":30}}
+{"atMs":2150,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_043","atMs":2150,"providerTurn":{"provider":"codex","id":"c43"}}}
+{"atMs":2160,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_043","item":{"type":"userMessage","id":"u43","parts":[{"type":"text","text":"Please tweak room 44"}]},"atMs":2160}}
+{"atMs":2170,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_043","item":{"type":"agentMessage","id":"a43","text":"Updated the plan.","phase":"final_answer"},"atMs":2170}}
+{"atMs":2180,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_043","status":"completed","durationMs":30}}
+{"atMs":2200,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_044","atMs":2200,"providerTurn":{"provider":"codex","id":"c44"}}}
+{"atMs":2210,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_044","item":{"type":"userMessage","id":"u44","parts":[{"type":"text","text":"Please tweak room 45"}]},"atMs":2210}}
+{"atMs":2220,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_044","item":{"type":"agentMessage","id":"a44","text":"Updated the plan.","phase":"final_answer"},"atMs":2220}}
+{"atMs":2230,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_044","status":"completed","durationMs":30}}
+{"atMs":2250,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_045","atMs":2250,"providerTurn":{"provider":"codex","id":"c45"}}}
+{"atMs":2260,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_045","item":{"type":"userMessage","id":"u45","parts":[{"type":"text","text":"Please tweak room 46"}]},"atMs":2260}}
+{"atMs":2270,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_045","item":{"type":"agentMessage","id":"a45","text":"Updated the plan.","phase":"final_answer"},"atMs":2270}}
+{"atMs":2280,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_045","status":"completed","durationMs":30}}
+{"atMs":2300,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_046","atMs":2300,"providerTurn":{"provider":"codex","id":"c46"}}}
+{"atMs":2310,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_046","item":{"type":"userMessage","id":"u46","parts":[{"type":"text","text":"Please tweak room 47"}]},"atMs":2310}}
+{"atMs":2320,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_046","item":{"type":"agentMessage","id":"a46","text":"Updated the plan.","phase":"final_answer"},"atMs":2320}}
+{"atMs":2330,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_046","status":"completed","durationMs":30}}
+{"atMs":2350,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_047","atMs":2350,"providerTurn":{"provider":"codex","id":"c47"}}}
+{"atMs":2360,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_047","item":{"type":"userMessage","id":"u47","parts":[{"type":"text","text":"Please tweak room 48"}]},"atMs":2360}}
+{"atMs":2370,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_047","item":{"type":"agentMessage","id":"a47","text":"Updated the plan.","phase":"final_answer"},"atMs":2370}}
+{"atMs":2380,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_047","status":"completed","durationMs":30}}
+{"atMs":2400,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_048","atMs":2400,"providerTurn":{"provider":"codex","id":"c48"}}}
+{"atMs":2410,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_048","item":{"type":"userMessage","id":"u48","parts":[{"type":"text","text":"Please tweak room 49"}]},"atMs":2410}}
+{"atMs":2420,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_048","item":{"type":"agentMessage","id":"a48","text":"Updated the plan.","phase":"final_answer"},"atMs":2420}}
+{"atMs":2430,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_048","status":"completed","durationMs":30}}
+{"atMs":2450,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_049","atMs":2450,"providerTurn":{"provider":"codex","id":"c49"}}}
+{"atMs":2460,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_049","item":{"type":"userMessage","id":"u49","parts":[{"type":"text","text":"Please tweak room 50"}]},"atMs":2460}}
+{"atMs":2470,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_049","item":{"type":"agentMessage","id":"a49","text":"Updated the plan.","phase":"final_answer"},"atMs":2470}}
+{"atMs":2480,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_049","status":"completed","durationMs":30}}
+{"atMs":2500,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_050","atMs":2500,"providerTurn":{"provider":"codex","id":"c50"}}}
+{"atMs":2510,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_050","item":{"type":"userMessage","id":"u50","parts":[{"type":"text","text":"Please tweak room 51"}]},"atMs":2510}}
+{"atMs":2520,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_050","item":{"type":"agentMessage","id":"a50","text":"Updated the plan.","phase":"final_answer"},"atMs":2520}}
+{"atMs":2530,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_050","status":"completed","durationMs":30}}
+{"atMs":2550,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_051","atMs":2550,"providerTurn":{"provider":"codex","id":"c51"}}}
+{"atMs":2560,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_051","item":{"type":"userMessage","id":"u51","parts":[{"type":"text","text":"Please tweak room 52"}]},"atMs":2560}}
+{"atMs":2570,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_051","item":{"type":"agentMessage","id":"a51","text":"Updated the plan.","phase":"final_answer"},"atMs":2570}}
+{"atMs":2580,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_051","status":"completed","durationMs":30}}
+{"atMs":2600,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_052","atMs":2600,"providerTurn":{"provider":"codex","id":"c52"}}}
+{"atMs":2610,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_052","item":{"type":"userMessage","id":"u52","parts":[{"type":"text","text":"Please tweak room 53"}]},"atMs":2610}}
+{"atMs":2620,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_052","item":{"type":"agentMessage","id":"a52","text":"Updated the plan.","phase":"final_answer"},"atMs":2620}}
+{"atMs":2630,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_052","status":"completed","durationMs":30}}
+{"atMs":2650,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_053","atMs":2650,"providerTurn":{"provider":"codex","id":"c53"}}}
+{"atMs":2660,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_053","item":{"type":"userMessage","id":"u53","parts":[{"type":"text","text":"Please tweak room 54"}]},"atMs":2660}}
+{"atMs":2670,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_053","item":{"type":"agentMessage","id":"a53","text":"Updated the plan.","phase":"final_answer"},"atMs":2670}}
+{"atMs":2680,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_053","status":"completed","durationMs":30}}
+{"atMs":2700,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_054","atMs":2700,"providerTurn":{"provider":"codex","id":"c54"}}}
+{"atMs":2710,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_054","item":{"type":"userMessage","id":"u54","parts":[{"type":"text","text":"Please tweak room 55"}]},"atMs":2710}}
+{"atMs":2720,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_054","item":{"type":"agentMessage","id":"a54","text":"Updated the plan.","phase":"final_answer"},"atMs":2720}}
+{"atMs":2730,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_054","status":"completed","durationMs":30}}
+{"atMs":2750,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_055","atMs":2750,"providerTurn":{"provider":"codex","id":"c55"}}}
+{"atMs":2760,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_055","item":{"type":"userMessage","id":"u55","parts":[{"type":"text","text":"Please tweak room 56"}]},"atMs":2760}}
+{"atMs":2770,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_055","item":{"type":"agentMessage","id":"a55","text":"Updated the plan.","phase":"final_answer"},"atMs":2770}}
+{"atMs":2780,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_055","status":"completed","durationMs":30}}
+{"atMs":2800,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_056","atMs":2800,"providerTurn":{"provider":"codex","id":"c56"}}}
+{"atMs":2810,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_056","item":{"type":"userMessage","id":"u56","parts":[{"type":"text","text":"Please tweak room 57"}]},"atMs":2810}}
+{"atMs":2820,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_056","item":{"type":"agentMessage","id":"a56","text":"Updated the plan.","phase":"final_answer"},"atMs":2820}}
+{"atMs":2830,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_056","status":"completed","durationMs":30}}
+{"atMs":2850,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_057","atMs":2850,"providerTurn":{"provider":"codex","id":"c57"}}}
+{"atMs":2860,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_057","item":{"type":"userMessage","id":"u57","parts":[{"type":"text","text":"Please tweak room 58"}]},"atMs":2860}}
+{"atMs":2870,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_057","item":{"type":"agentMessage","id":"a57","text":"Updated the plan.","phase":"final_answer"},"atMs":2870}}
+{"atMs":2880,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_057","status":"completed","durationMs":30}}
+{"atMs":2900,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_058","atMs":2900,"providerTurn":{"provider":"codex","id":"c58"}}}
+{"atMs":2910,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_058","item":{"type":"userMessage","id":"u58","parts":[{"type":"text","text":"Please tweak room 59"}]},"atMs":2910}}
+{"atMs":2920,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_058","item":{"type":"agentMessage","id":"a58","text":"Updated the plan.","phase":"final_answer"},"atMs":2920}}
+{"atMs":2930,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_058","status":"completed","durationMs":30}}
+{"atMs":2950,"event":{"type":"turn.started","threadId":"th_long","turnId":"tu_059","atMs":2950,"providerTurn":{"provider":"codex","id":"c59"}}}
+{"atMs":2960,"event":{"type":"item.started","threadId":"th_long","turnId":"tu_059","item":{"type":"userMessage","id":"u59","parts":[{"type":"text","text":"Please tweak room 60"}]},"atMs":2960}}
+{"atMs":2970,"event":{"type":"item.completed","threadId":"th_long","turnId":"tu_059","item":{"type":"agentMessage","id":"a59","text":"Updated the plan.","phase":"final_answer"},"atMs":2970}}
+{"atMs":2980,"event":{"type":"turn.completed","threadId":"th_long","turnId":"tu_059","status":"completed","durationMs":30}}

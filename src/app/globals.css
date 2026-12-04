@@ -1,0 +1,688 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-geist-sans);
+  --font-hearth: var(--font-hearth-wordmark);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-select: var(--select);
+  --color-select-foreground: var(--select-foreground);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* Light: white surfaces, near-black type, monochrome accents. Dark: near-black with white type. */
+:root {
+  /* Native scrollbars and form controls follow the theme. */
+  color-scheme: light;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --select: oklch(0.546 0.167 262);
+  --select-foreground: oklch(1 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --radius: 0.65rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+}
+
+.dark {
+  color-scheme: dark;
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --select: oklch(0.7 0.134 251);
+  --select-foreground: oklch(0.145 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
+
+.hearth-system-layer {
+  transition: opacity var(--duration-fast) var(--ease-smooth-out);
+}
+
+::selection {
+  background: var(--select);
+  color: var(--select-foreground);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  html,
+  body {
+    background: #fff !important;
+    color: #2c261f !important;
+    height: auto;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-sheet {
+    background: #fff !important;
+  }
+  .print-pages {
+    display: block !important;
+    padding: 0 !important;
+    max-width: none !important;
+  }
+  /* One sheet per page: break after every sheet except the last one of the set. */
+  .print-page {
+    box-shadow: none !important;
+    break-inside: avoid;
+    break-after: page;
+    page-break-after: always;
+  }
+  .print-pages > .print-page:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+  .print-sheet svg {
+    width: 100% !important;
+    height: auto;
+  }
+  [data-slot="dialog-overlay"],
+  [data-slot="sheet-overlay"],
+  header:not(.print-sheet header) {
+    display: none !important;
+  }
+}
+
+/* Hearth motion tokens — transitions.dev scale (transitions-polish).
+   Reference with var(--…) anywhere. Durations: quick 150 (close/text/tooltip),
+   fast 250 (open/icon/page/tabs), medium 350 (panel close), slow 400
+   (panel open), very-slow 500 (text reveal). */
+:root {
+  --duration-quick: 150ms;
+  --duration-fast: 250ms;
+  --duration-medium: 350ms;
+  --duration-slow: 400ms;
+  --duration-very-slow: 500ms;
+  --ease-smooth-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: ease-in-out;
+  --ease-out: ease-out;
+  --resize-dur: 300ms;
+  --resize-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.t-resize {
+  transition:
+    width  var(--resize-dur) var(--resize-ease),
+    height var(--resize-dur) var(--resize-ease);
+  will-change: width, height;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .t-resize { transition: none !important; }
+}
+
+[data-hearth-selection-bubble] {
+  interpolate-size: allow-keywords;
+}
+
+/* Hearth motion / glass tokens — ported from t3code, Hearth hues kept. */
+:root {
+  --app-scrollbar-width: 6px;
+  --control-radius: 0.5rem;
+  --glass-blur: 12px;
+  --glass-opacity: 80%;
+  --glass-saturation: 1.14;
+  --panel-animation-duration: 280ms;
+  --message-surface: color-mix(in oklch, var(--foreground) 4%, var(--background));
+  --message-foreground: var(--foreground);
+  --success: oklch(0.596 0.145 163);
+}
+
+.dark {
+  --glass-blur: 16px;
+  --glass-saturation: 1.08;
+  --message-surface: color-mix(in oklch, var(--foreground) 6%, var(--background));
+  --message-foreground: var(--foreground);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --panel-animation-duration: 0ms;
+  }
+}
+
+@theme inline {
+  /* Type, size and spacing tokens. Use these instead of a one-off value in a class.
+     micro is the smallest type the studio prints (captions, counts, chips). touch is
+     the least a finger can be asked to hit. */
+  --text-micro: 0.6875rem;
+  --text-micro--line-height: 1rem;
+  /* Size only, the same as the old text-[11px] and text-[13px]: no line height, so a line does not grow. */
+  --text-fine: 11px;
+  --text-ui: 13px;
+  /* The walkthrough glass shadow, one token instead of a one-off shadow. */
+  --shadow-glass: 0 10px 32px -14px rgb(0 0 0 / 0.45);
+  --spacing-touch: 2.75rem;
+  --spacing-gutter: 1rem;
+  --container-dialog-sm: 24rem;
+  --container-dialog-md: 29rem;
+  --container-dialog-lg: 36rem;
+  --container-dialog-xl: 56rem;
+  --color-success: var(--success);
+  --color-message: var(--message-surface);
+  --color-message-foreground: var(--message-foreground);
+}
+
+@utility surface-glass {
+  background: color-mix(in srgb, var(--background) var(--glass-opacity), transparent);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturation));
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturation));
+
+  @supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+    background: var(--background) !important;
+  }
+}
+
+/* The top edge of the house view while the AI works: a light running along it (still under reduced motion). */
+@keyframes canvas-working-sweep {
+  from {
+    background-position: -70% 0;
+  }
+  to {
+    background-position: 170% 0;
+  }
+}
+
+@utility canvas-working {
+  background-color: color-mix(in oklch, var(--select) 45%, transparent);
+  @media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+    background-color: transparent;
+    background-image: linear-gradient(to right, transparent, var(--select), transparent);
+    background-size: 40% 100%;
+    background-repeat: no-repeat;
+    animation: canvas-working-sweep 1.6s ease-in-out infinite;
+  }
+}
+
+@keyframes live-tool-shine {
+  from {
+    background-position:
+      -4.5rem 0,
+      0 0;
+  }
+  to {
+    background-position:
+      calc(100% + 4.5rem) 0,
+      0 0;
+  }
+}
+
+@utility live-tool-shine {
+  @media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+    color: transparent;
+    background-image:
+      linear-gradient(to right, transparent, var(--foreground), transparent),
+      linear-gradient(var(--muted-foreground), var(--muted-foreground));
+    background-size:
+      4.5rem 100%,
+      100% 100%;
+    background-repeat: no-repeat;
+    background-clip: text;
+    animation: live-tool-shine 2.2s steps(30) infinite;
+    animation-play-state: var(--visible-animation-state, paused);
+  }
+}
+
+/*
+ * A single light running once around the message box when something is
+ * picked in the walkthrough, in the colour the pick glows, then gone.
+ */
+@property --composer-glow-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+@keyframes composer-glow-sweep {
+  from {
+    --composer-glow-angle: 0deg;
+    opacity: 0;
+  }
+  20%,
+  60% {
+    opacity: 1;
+  }
+  to {
+    --composer-glow-angle: 360deg;
+    opacity: 0;
+  }
+}
+
+@utility composer-glow {
+  position: absolute;
+  inset: -1px;
+  padding: 1.5px;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  background: conic-gradient(
+    from var(--composer-glow-angle),
+    transparent 0 60%,
+    color-mix(in oklch, var(--select) 25%, transparent) 80%,
+    color-mix(in oklch, var(--select) 75%, transparent) 94%,
+    transparent
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+  animation: composer-glow-sweep 1.5s var(--ease-out) forwards;
+
+  @media (prefers-reduced-motion: reduce) {
+    display: none;
+  }
+
+  @media (forced-colors: active) {
+    display: none;
+  }
+}
+
+@utility visible-animate-spin {
+  animation: var(--animate-spin);
+  animation-play-state: var(--visible-animation-state, paused);
+  will-change: var(--visible-animation-will-change, auto);
+}
+
+/*
+ * The view switcher's footprints walking on the spot, like on a treadmill:
+ * the ground carries the planted foot back at a steady pace while the other
+ * foot lifts and steps over it, one foot at a time. One stride of each foot,
+ * ending where it began.
+ */
+@keyframes view-walk-left {
+  0% { transform: translateY(2px); animation-timing-function: ease-in-out; }
+  17.5% { opacity: 0.45; }
+  35% { transform: translateY(-3.2px); opacity: 1; animation-timing-function: linear; }
+  100% { transform: translateY(2px); }
+}
+
+@keyframes view-walk-right {
+  0% { transform: translateY(-2px); animation-timing-function: linear; }
+  50% { transform: translateY(2px); opacity: 1; animation-timing-function: ease-in-out; }
+  67.5% { opacity: 0.45; }
+  85% { transform: translateY(-3.2px); opacity: 1; animation-timing-function: linear; }
+  100% { transform: translateY(-2px); }
+}
+
+@utility view-walk-left {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: view-walk-left 1.4s linear;
+  }
+}
+
+@utility view-walk-right {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: view-walk-right 1.4s linear;
+  }
+}
+
+@keyframes live-activity-focus {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes live-activity-focus-counter {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@utility live-activity-focus {
+  --live-activity-focus-width: 4.5rem;
+
+  right: auto;
+  left: calc(-1 * var(--live-activity-focus-width));
+  width: calc(100% + var(--live-activity-focus-width) + var(--live-activity-focus-width));
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    rgb(0 0 0 / 12%) 0.675rem,
+    rgb(0 0 0 / 55%) 1.575rem,
+    black 2.25rem,
+    rgb(0 0 0 / 55%) 2.925rem,
+    rgb(0 0 0 / 12%) 3.825rem,
+    transparent var(--live-activity-focus-width),
+    transparent 100%
+  );
+  -webkit-mask-repeat: no-repeat;
+  mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    rgb(0 0 0 / 12%) 0.675rem,
+    rgb(0 0 0 / 55%) 1.575rem,
+    black 2.25rem,
+    rgb(0 0 0 / 55%) 2.925rem,
+    rgb(0 0 0 / 12%) 3.825rem,
+    transparent var(--live-activity-focus-width),
+    transparent 100%
+  );
+  mask-repeat: no-repeat;
+  animation: live-activity-focus 2.2s linear infinite;
+  animation-play-state: var(--visible-animation-state, paused);
+  will-change: var(--visible-animation-will-change, auto);
+
+  @media (prefers-reduced-motion: reduce), (forced-colors: active) {
+    animation: none;
+    opacity: 0;
+    will-change: auto;
+  }
+}
+
+@utility live-activity-focus-counter {
+  width: 100%;
+  animation: live-activity-focus-counter 2.2s linear infinite;
+  animation-play-state: var(--visible-animation-state, paused);
+  will-change: var(--visible-animation-will-change, auto);
+
+  @media (prefers-reduced-motion: reduce), (forced-colors: active) {
+    animation: none;
+    will-change: auto;
+  }
+}
+
+@utility live-activity-focus-aligned {
+  width: calc(100% - var(--live-activity-focus-width) - var(--live-activity-focus-width));
+  margin-left: var(--live-activity-focus-width);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .chat-markdown[data-streaming] > * {
+    transition:
+      opacity var(--duration-very-slow) var(--ease-in-out),
+      filter var(--duration-very-slow) var(--ease-in-out);
+
+    @starting-style {
+      opacity: 0;
+    }
+  }
+}
+
+/* Thin overlay scrollbars — T3-style, used on chat and conversation lists. */
+.hearth-overlay-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in oklch, var(--foreground) 22%, transparent) transparent;
+}
+
+.hearth-overlay-scroll::-webkit-scrollbar {
+  width: var(--app-scrollbar-width, 6px);
+  height: var(--app-scrollbar-width, 6px);
+}
+
+.hearth-overlay-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.hearth-overlay-scroll::-webkit-scrollbar-thumb {
+  background-color: color-mix(in oklch, var(--foreground) 22%, transparent);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+.hearth-overlay-scroll::-webkit-scrollbar-thumb {
+  transition: background-color var(--duration-quick) var(--ease-out);
+}
+
+.hearth-overlay-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: color-mix(in oklch, var(--foreground) 38%, transparent);
+}
+
+.hearth-overlay-scroll::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Subtle film grain for app panels. Mounted only inside non-canvas UI
+   (sidebar, chat column) — never inside [data-hearth-canvas-panel]
+   or [data-hearth-canvas], so the plan and 3D canvases stay clean. */
+:root {
+  --grain-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");
+  --grain-opacity: 0.05;
+}
+
+.dark {
+  --grain-opacity: 0.07;
+}
+
+.hearth-grain {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  pointer-events: none;
+  background-image: var(--grain-image);
+  background-size: 180px 180px;
+  background-repeat: repeat;
+  opacity: var(--grain-opacity);
+  mix-blend-mode: multiply;
+}
+
+.dark .hearth-grain {
+  mix-blend-mode: screen;
+}
+
+[data-hearth-canvas-panel] .hearth-grain,
+[data-hearth-canvas] .hearth-grain {
+  display: none !important;
+}
+
+@media print, (forced-colors: active) {
+  .hearth-grain {
+    display: none !important;
+  }
+}
+
+/* The plan and the 3D view are pressed to be moved, and take the keyboard when they are; a click on them leaves no ring (`src/editor/shell/input-modality.ts`). A ring still shows for keys. */
+html[data-hearth-input="pointer"] [data-hearth-focus-quiet]:focus-visible {
+  outline: none;
+  box-shadow: none;
+  --tw-ring-shadow: 0 0 #0000;
+}
+
+/* A canvas that takes a new size only once its container is still (`src/lib/settled-resize.ts`) is stretched over the container meanwhile, so it always fills it. */
+.hearth-settled-canvas canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+[data-hearth-canvas-panel]:fullscreen,
+[data-hearth-canvas-panel]:-webkit-full-screen {
+  width: 100%;
+  height: 100%;
+  background: var(--background);
+}
+
+html[data-hearth-resizing] {
+  cursor: col-resize;
+}
+
+/* Desktop titlebar. Hearth owns the strip while native window controls sit
+   over the reserved area (Windows/Linux overlay, macOS traffic lights). */
+:root {
+  --hearth-titlebar-height: 2.4rem;
+  --hearth-titlebar-right-inset: 0px;
+}
+
+.wco {
+  --hearth-titlebar-height: max(40px, env(titlebar-area-height, 40px));
+  --hearth-titlebar-right-inset: calc(
+    100vw - env(titlebar-area-width, 100vw) - env(titlebar-area-x, 0px)
+  );
+}
+
+.hearth-drag-region {
+  -webkit-app-region: drag;
+}
+
+/* Electron inherits app-region to children and treats explicit `none` as
+   `no-drag` (breaking drag); `initial` emits no rectangle so only real
+   controls opt out. */
+@layer base {
+  .hearth-drag-region > * {
+    -webkit-app-region: initial;
+  }
+}
+
+.hearth-drag-region button,
+.hearth-drag-region input,
+.hearth-drag-region textarea,
+.hearth-drag-region select,
+.hearth-drag-region a,
+.hearth-drag-region [role="separator"] {
+  -webkit-app-region: no-drag;
+}
+
+html[data-hearth-desktop] [data-hearth-topbar] {
+  min-height: var(--hearth-titlebar-height);
+}
+
+/* Reserve controls when running in a browser that supplies its own overlay. */
+.wco [data-hearth-topbar] {
+  padding-right: calc(var(--hearth-titlebar-right-inset) + 0.5rem);
+}
+
+/* macOS traffic lights float over the left edge of the strip. */
+html[data-hearth-desktop="darwin"] [data-hearth-topbar] {
+  padding-left: 76px;
+}
+
+/* Rounded app border — macOS only, where the desktop window is transparent
+   and the shell draws its own surface: 12px radius + hairline border, squared
+   when maximized. Win/Linux windows stay opaque (transparent windows are not
+   resizable there), so the shell fills the window square. */
+:root {
+  --hearth-window-radius: 12px;
+}
+
+html[data-hearth-desktop],
+html[data-hearth-desktop] body {
+  background: transparent;
+}
+
+html[data-hearth-desktop="win32"],
+html[data-hearth-desktop="win32"] body,
+html[data-hearth-desktop="linux"],
+html[data-hearth-desktop="linux"] body {
+  background: var(--background);
+}
+
+html[data-hearth-desktop] [data-hearth-shell] {
+  background: var(--background);
+  border: 1px solid color-mix(in srgb, var(--foreground) 14%, transparent);
+  border-radius: var(--hearth-window-radius);
+}
+
+html[data-hearth-desktop="win32"] [data-hearth-shell],
+html[data-hearth-desktop="linux"] [data-hearth-shell] {
+  border: none;
+  border-radius: 0;
+}
+
+html[data-hearth-desktop][data-hearth-maximized="true"] [data-hearth-shell] {
+  border-color: transparent;
+  border-radius: 0;
+}

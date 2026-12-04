@@ -1,0 +1,1010 @@
+[
+  {
+    "house": "bench:b01-cottage",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.gfci.missing",
+    "severity": "error",
+    "subject": "eldev_09d648c956",
+    "reason": "physical-side-gfci"
+  },
+  {
+    "house": "bench:b01-cottage",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.gfci.missing",
+    "severity": "error",
+    "subject": "eldev_8a26057b28",
+    "reason": "physical-side-gfci"
+  },
+  {
+    "house": "bench:b01-cottage",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.gfci.missing",
+    "severity": "error",
+    "subject": "eldev_93c0892483",
+    "reason": "physical-side-gfci"
+  },
+  {
+    "house": "bench:b01-cottage",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.gfci.missing",
+    "severity": "error",
+    "subject": "eldev_a8c0469e34",
+    "reason": "physical-side-gfci"
+  },
+  {
+    "house": "bench:b01-cottage",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "room_bed1",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "bench:b01-cottage",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "room_bed2",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "bench:b01-cottage",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "room_living",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "bench:b02-family",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u0x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b02-family",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u0x1",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b02-family",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u0x2",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b02-family",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u1x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b02-family",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u1x1",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b02-family",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u1x2",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b02-family",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u0x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b02-family",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u0x1",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b02-family",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u0x2",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b02-family",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u1x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b02-family",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u1x1",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b02-family",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u1x2",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b02-family",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "u0x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b02-family",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.placement.ceiling",
+    "severity": "error",
+    "subject": "light_stairg",
+    "reason": "compiled-ceiling"
+  },
+  {
+    "house": "bench:b02-family",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "r_bathg",
+    "reason": "no-enclosed-room"
+  },
+  {
+    "house": "bench:b02-family",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "r_stairu",
+    "reason": "no-enclosed-room"
+  },
+  {
+    "house": "bench:b03-ranch",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "room_bed1",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "bench:b03-ranch",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "room_bed2",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "bench:b03-ranch",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "room_bed3",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "bench:b03-ranch",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "room_living",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "bench:b03-ranch",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u0x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b03-ranch",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u0x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b03-ranch",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "room_bed2",
+    "reason": "physical-entry-face"
+  },
+  {
+    "house": "bench:b03-ranch",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "room_kitchen",
+    "reason": "physical-entry-face"
+  },
+  {
+    "house": "bench:b03-ranch",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "room_living",
+    "reason": "physical-entry-face"
+  },
+  {
+    "house": "bench:b09-courtyard",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u0x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b09-courtyard",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u0x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b09-courtyard",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "u0x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u0x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u0x1",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u0x2",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u0x3",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u0x4",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u0x5",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u0x6",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u1x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u1x1",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u1x2",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u1x3",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u0x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u0x1",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u0x2",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u0x3",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u0x4",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u0x5",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u0x6",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u1x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u1x1",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u1x2",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u1x3",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "u0x2",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "u0x3",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "u0x4",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "u0x6",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "u1x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "u1x1",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "u1x2",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "u1x3",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.placement.ceiling",
+    "severity": "error",
+    "subject": "co_upper",
+    "reason": "compiled-ceiling"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.placement.ceiling",
+    "severity": "error",
+    "subject": "smoke_1",
+    "reason": "compiled-ceiling"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.placement.ceiling",
+    "severity": "error",
+    "subject": "smoke_2",
+    "reason": "compiled-ceiling"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.placement.ceiling",
+    "severity": "error",
+    "subject": "smoke_3",
+    "reason": "compiled-ceiling"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.placement.ceiling",
+    "severity": "error",
+    "subject": "smoke_4",
+    "reason": "compiled-ceiling"
+  },
+  {
+    "house": "bench:b12-tiny",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.placement.wall",
+    "severity": "error",
+    "subject": "panel_main",
+    "reason": "physical-wall"
+  },
+  {
+    "house": "bench:b12-tiny",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u0x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b12-tiny",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u0x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b12-tiny",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "u0x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b18-multigen",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "g_dining",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "bench:b18-multigen",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "g_living",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "bench:b18-multigen",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "g_suite_bed",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "bench:b18-multigen",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u1x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b18-multigen",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u_bed1",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "bench:b18-multigen",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u_bed2",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "bench:b18-multigen",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u_bed3",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "bench:b18-multigen",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u1x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "bench:b18-multigen",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.placement.ceiling",
+    "severity": "error",
+    "subject": "u_co",
+    "reason": "compiled-ceiling"
+  },
+  {
+    "house": "bench:b18-multigen",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "g_dining",
+    "reason": "physical-entry-face"
+  },
+  {
+    "house": "bench:bulk-layout-garage",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.gfci.missing",
+    "severity": "error",
+    "subject": "eldev_93c0892483",
+    "reason": "physical-side-gfci"
+  },
+  {
+    "house": "bench:bulk-layout-garage",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.gfci.missing",
+    "severity": "error",
+    "subject": "eldev_a8c0469e34",
+    "reason": "physical-side-gfci"
+  },
+  {
+    "house": "bench:bulk-layout-garage",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "room_bed1",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "bench:bulk-layout-garage",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "room_bed2",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "bench:bulk-layout-garage",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "room_living",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "bench:edit-simple-bath",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.gfci.missing",
+    "severity": "error",
+    "subject": "eldev_09d648c956",
+    "reason": "physical-side-gfci"
+  },
+  {
+    "house": "bench:edit-simple-bath",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.gfci.missing",
+    "severity": "error",
+    "subject": "eldev_8a26057b28",
+    "reason": "physical-side-gfci"
+  },
+  {
+    "house": "bench:edit-simple-bath",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.gfci.missing",
+    "severity": "error",
+    "subject": "eldev_93c0892483",
+    "reason": "physical-side-gfci"
+  },
+  {
+    "house": "bench:edit-simple-bath",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.gfci.missing",
+    "severity": "error",
+    "subject": "eldev_a8c0469e34",
+    "reason": "physical-side-gfci"
+  },
+  {
+    "house": "bench:edit-simple-bath",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "room_bed1",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "bench:edit-simple-bath",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "room_bed2",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "bench:edit-simple-bath",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "room_living",
+    "reason": "physical-wall-coverage"
+  },
+  {
+    "house": "fixture:bedroom-window-on-distant-wing",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "bedroom",
+    "reason": "no-enclosed-room"
+  },
+  {
+    "house": "fixture:bedroom-window-on-distant-wing",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "bedroom",
+    "reason": "no-enclosed-room"
+  },
+  {
+    "house": "fixture:bedroom-window-on-distant-wing",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "bedroom",
+    "reason": "no-enclosed-room"
+  },
+  {
+    "house": "fixture:bedroom-window-on-distant-wing",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.smoke.bedroom",
+    "severity": "error",
+    "subject": "bedroom",
+    "reason": "no-enclosed-room"
+  },
+  {
+    "house": "fixture:setback-upper-floor-without-roof",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "upper-study",
+    "reason": "no-enclosed-room"
+  },
+  {
+    "house": "fixture:setback-upper-floor-without-roof",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "lower-living",
+    "reason": "no-enclosed-room"
+  },
+  {
+    "house": "fixture:setback-upper-floor-without-roof",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "lower-stair",
+    "reason": "no-enclosed-room"
+  },
+  {
+    "house": "fixture:setback-upper-floor-without-roof",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "upper-stair",
+    "reason": "no-enclosed-room"
+  },
+  {
+    "house": "fixture:setback-upper-floor-without-roof",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "upper-study",
+    "reason": "no-enclosed-room"
+  },
+  {
+    "house": "fixture:setback-upper-floor-without-roof",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "upper-stair",
+    "reason": "no-enclosed-room"
+  },
+  {
+    "house": "fixture:setback-upper-floor-without-roof",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.room.noswitch",
+    "severity": "info",
+    "subject": "upper-study",
+    "reason": "no-enclosed-room"
+  },
+  {
+    "house": "sample:not-a-square",
+    "direction": "LOST",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "gf_terrace",
+    "reason": "no-enclosed-room"
+  },
+  {
+    "house": "sample:services",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u0x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "sample:services",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.receptacle.spacing",
+    "severity": "error",
+    "subject": "u1x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "sample:services",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u0x0",
+    "reason": "enclosed-face"
+  },
+  {
+    "house": "sample:services",
+    "direction": "GAINED",
+    "count": 1,
+    "code": "electrical.room.nolight",
+    "severity": "warning",
+    "subject": "u1x0",
+    "reason": "enclosed-face"
+  }
+]

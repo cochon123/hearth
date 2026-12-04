@@ -1,0 +1,97 @@
+{
+  "about": "Deterministic budgets for what a house costs to draw: draw calls, triangles and the CPU path's resolution scale. They are counts, not times, so they hold on any machine under any load. Each is the count measured at the floor commit plus a tenth (the timings under floor.reference are the quiet-window ones). `bench.mjs --check` compares a run to them, and src/explore/render/budgets.test.ts compares the build of the sample houses, without a browser. Moving one is a decision for a pull request to state. `scene` is the new scene's own build (meshes and triangles of what the compiler makes of an old house); `cpuNew` is the 3D view drawn by the new scene on the CPU path (`bench.mjs --newExterior 1 --check`; the ten-storey's triangles were moved from 52500 to 64000 when the importer began to keep the 41 windows it used to leave out: 58338 counted, plus a tenth).",
+  "floor": {
+    "commit": "0b437f9 (#115)",
+    "source": "quiet-window run of 2026-11-13, /tmp/vb-final2/load.log",
+    "reference": {
+      "note": "Timings are for reading, never asserted: they move with the machine. Compare a new run against them by eye (see README.md).",
+      "rtx3050": {
+        "walk sample house ms median/p95": "6.0 / 8.0",
+        "walk ten-storey ms median/p95": "10.5 / 13.9",
+        "3D orbit gpu ms p50": "1.9 / 2.7"
+      },
+      "intelIgpu": {
+        "walk sample house ms median": "24.0",
+        "walk ten-storey ms median": "32.9"
+      },
+      "cpuOnly": {
+        "walk sample house ms median": "12.3",
+        "walk ten-storey ms median": "25.0",
+        "3D orbit sample ms": "27.0",
+        "3D orbit ten-storey ms": "67.0"
+      }
+    }
+  },
+  "build": {
+    "willow": {
+      "full": {
+        "batches": 190,
+        "triangles": 178000
+      },
+      "lite": {
+        "batches": 176,
+        "triangles": 77000
+      }
+    },
+    "courtyard": {
+      "full": {
+        "batches": 216,
+        "triangles": 194500
+      },
+      "lite": {
+        "batches": 208,
+        "triangles": 93800
+      }
+    }
+  },
+  "houses": {
+    "willow": {
+      "gpu": {
+        "batches": 191,
+        "buildTriangles": 178000
+      },
+      "cpu": {
+        "batches": 176,
+        "buildTriangles": 77000,
+        "walkDraws": 143,
+        "walkTriangles": 73000,
+        "orbitCalls": 60,
+        "orbitTriangles": 8700,
+        "minScale": 0.3
+      },
+      "cpuNew": {
+        "orbitCalls": 178,
+        "orbitTriangles": 7300
+      }
+    },
+    "roosevelt": {
+      "gpu": {
+        "batches": 1334,
+        "buildTriangles": 1069000
+      },
+      "cpu": {
+        "batches": 995,
+        "buildTriangles": 540500,
+        "walkDraws": 304,
+        "walkTriangles": 221000,
+        "orbitCalls": 443,
+        "orbitTriangles": 74300,
+        "minScale": 0.3
+      },
+      "cpuNew": {
+        "orbitCalls": 917,
+        "orbitTriangles": 64000
+      }
+    }
+  },
+  "scene": {
+    "sample:sample": {
+      "meshes": 158,
+      "triangles": 6600
+    },
+    "bench:b11-farmhouse": {
+      "meshes": 208,
+      "triangles": 6100
+    }
+  }
+}

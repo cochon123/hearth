@@ -1,0 +1,6331 @@
+{
+  "bench:b01-cottage": [
+    {
+      "id": "electrical.placement.wall.panel_main",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Main electrical panel” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "panel_main"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_b1923d12fd",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_b1923d12fd"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_45ae3f7a1e",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_45ae3f7a1e"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_1c48ee3c87",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_1c48ee3c87"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_e9503c190a",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_e9503c190a"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.placement.wall.bath_gfci",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Bath GFCI receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "bath_gfci"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.switch.circuit.eldev_50c01ff356",
+      "code": "electrical.switch.circuit",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This switch and its lights are assigned to different circuits.",
+      "elementIds": [
+        "eldev_50c01ff356",
+        "light_hall"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_62f35debff",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_62f35debff",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_7790913de6",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_7790913de6",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_5087c7d2aa",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_5087c7d2aa",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_8a26057b28",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_8a26057b28",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_09d648c956",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_09d648c956",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_b1923d12fd",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_b1923d12fd",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_45ae3f7a1e",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_45ae3f7a1e",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_e115760f5f",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_e115760f5f",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_a8c0469e34",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_a8c0469e34",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_284ef1d122",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_284ef1d122",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_84d3d9e6b4",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_84d3d9e6b4",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_72996ed708",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_72996ed708",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_55395a439e",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_55395a439e",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_f5fd148561",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_f5fd148561",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_26ca3af0f7",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_26ca3af0f7",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_35a268cfa6",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_35a268cfa6",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_1c48ee3c87",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_1c48ee3c87",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_9133a51d85",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_9133a51d85",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_15dc424299",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_15dc424299",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_93c0892483",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_93c0892483",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_e9503c190a",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_e9503c190a",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_78bfdbe8c8",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_78bfdbe8c8",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_f03076efe7",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_f03076efe7",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.light_bath",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_bath",
+        "elcirc_877ff641d2"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_50c01ff356",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_50c01ff356",
+        "elcirc_877ff641d2"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.bath_gfci",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "bath_gfci",
+        "elcirc_877ff641d2"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.co_hall",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "co_hall",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.smoke_bed1",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "smoke_bed1",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.smoke_bed2",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "smoke_bed2",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.light_bed1",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_bed1",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.light_living",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_living",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.light_bed2",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_bed2",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.light_hall",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_hall",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_a915f70cc8",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_a915f70cc8",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_b218c14433",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_b218c14433",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_0d51209f0d",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_0d51209f0d",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_9efb0df7df",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_9efb0df7df",
+        "elcirc_e8c9996b31"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.room.noswitch.room_bed1",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 1” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "room_bed1",
+        "door_bed1",
+        "door_bath_side"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    }
+  ],
+  "bench:b02-family": [
+    {
+      "id": "electrical.placement.wall.panel_main",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Main Electrical Panel” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "panel_main"
+      ],
+      "levelId": "lvl_265d873b5c"
+    },
+    {
+      "id": "electrical.placement.ceiling.light_stairg",
+      "code": "electrical.placement.ceiling",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no ceiling above it",
+      "message": "“light_stairg” sits under an opening or outside the finished ceiling.",
+      "suggestion": "Move it beneath a continuous ceiling, or choose a wall-mounted fitting.",
+      "elementIds": [
+        "light_stairg"
+      ],
+      "levelId": "lvl_265d873b5c"
+    },
+    {
+      "id": "electrical.device.unwired.co_ground",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "co_ground",
+        "c_general"
+      ],
+      "levelId": "lvl_265d873b5c"
+    },
+    {
+      "id": "electrical.device.unwired.co_upper",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "co_upper",
+        "c_general"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.device.unwired.smoke_upper",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "smoke_upper",
+        "c_general"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.device.unwired.smoke_ground",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "smoke_ground",
+        "c_general"
+      ],
+      "levelId": "lvl_265d873b5c"
+    },
+    {
+      "id": "electrical.receptacle.spacing.r_bed1",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Bedroom 1” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "r_bed1"
+      ],
+      "levelId": "lvl_265d873b5c",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_265d873b5c",
+          "roomId": "r_bed1"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.r_open",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Open Kitchen & Living” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "r_open"
+      ],
+      "levelId": "lvl_265d873b5c",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_265d873b5c",
+          "roomId": "r_open"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.r_bed2",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Bedroom 2” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "r_bed2"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper",
+          "roomId": "r_bed2"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.r_bed3",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Bedroom 3” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "r_bed3"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper",
+          "roomId": "r_bed3"
+        }
+      }
+    },
+    {
+      "id": "electrical.device.uncircuited.smoke_bed2",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Smoke detector “Bedroom 2 Smoke Detector” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "smoke_bed2"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.device.uncircuited.smoke_bed1",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Smoke detector “Bedroom 1 Smoke Detector” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "smoke_bed1"
+      ],
+      "levelId": "lvl_265d873b5c"
+    },
+    {
+      "id": "electrical.device.uncircuited.smoke_bed3",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Smoke detector “Bedroom 3 Smoke Detector” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "smoke_bed3"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.device.uncircuited.light_open",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ceiling light “light_open” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "light_open"
+      ],
+      "levelId": "lvl_265d873b5c"
+    },
+    {
+      "id": "electrical.device.uncircuited.light_bed1",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ceiling light “light_bed1” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "light_bed1"
+      ],
+      "levelId": "lvl_265d873b5c"
+    },
+    {
+      "id": "electrical.device.uncircuited.light_bathg",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ceiling light “light_bathg” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "light_bathg"
+      ],
+      "levelId": "lvl_265d873b5c"
+    },
+    {
+      "id": "electrical.device.uncircuited.light_hallg",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ceiling light “light_hallg” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "light_hallg"
+      ],
+      "levelId": "lvl_265d873b5c"
+    },
+    {
+      "id": "electrical.device.uncircuited.light_util",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ceiling light “light_util” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "light_util"
+      ],
+      "levelId": "lvl_265d873b5c"
+    },
+    {
+      "id": "electrical.device.uncircuited.light_bathu",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ceiling light “light_bathu” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "light_bathu"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.device.uncircuited.light_hallu",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ceiling light “light_hallu” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "light_hallu"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.device.uncircuited.light_stairu",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ceiling light “light_stairu” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "light_stairu"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.device.uncircuited.light_stairg",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ceiling light “light_stairg” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "light_stairg"
+      ],
+      "levelId": "lvl_265d873b5c"
+    },
+    {
+      "id": "electrical.device.uncircuited.light_bed3",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ceiling light “light_bed3” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "light_bed3"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.device.uncircuited.light_bed2",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ceiling light “light_bed2” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "light_bed2"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.room.noswitch.r_bed1",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 1” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "r_bed1",
+        "d_bed1"
+      ],
+      "levelId": "lvl_265d873b5c"
+    },
+    {
+      "id": "electrical.room.noswitch.r_open",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Open Kitchen & Living” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "r_open",
+        "d_bed1",
+        "d_util",
+        "d_bathg",
+        "d_hall_open"
+      ],
+      "levelId": "lvl_265d873b5c"
+    },
+    {
+      "id": "electrical.room.noswitch.r_util",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Utility” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "r_util",
+        "d_util",
+        "d_bathg2"
+      ],
+      "levelId": "lvl_265d873b5c"
+    },
+    {
+      "id": "electrical.room.noswitch.r_bathg",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Ground Bathroom” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "r_bathg",
+        "d_bathg",
+        "d_bathg2"
+      ],
+      "levelId": "lvl_265d873b5c"
+    },
+    {
+      "id": "electrical.room.noswitch.r_stairg",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Stair” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "r_stairg",
+        "d_stairg"
+      ],
+      "levelId": "lvl_265d873b5c"
+    },
+    {
+      "id": "electrical.room.noswitch.r_bed2",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 2” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "r_bed2",
+        "d_bed2",
+        "d_bed3",
+        "d_bed2_hall",
+        "d_bed3_hall"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.room.noswitch.r_hallg",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Entry Hall” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "r_hallg",
+        "d_entry",
+        "d_stairg",
+        "d_hall_open"
+      ],
+      "levelId": "lvl_265d873b5c"
+    },
+    {
+      "id": "electrical.room.noswitch.r_hallu",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Upper Hall” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "r_hallu",
+        "d_stairu",
+        "d_bed2_hall",
+        "d_bed3_hall",
+        "d_bath_entry"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.room.noswitch.r_bed3",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 3” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "r_bed3",
+        "d_bed2",
+        "d_bed3"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.room.noswitch.r_bathu",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Upper Bathroom” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "r_bathu",
+        "d_bathu",
+        "d_bath_entry"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.room.noswitch.r_stairu",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Stair” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "r_stairu",
+        "d_stairu"
+      ],
+      "levelId": "lvl_upper"
+    }
+  ],
+  "bench:b03-ranch": [
+    {
+      "id": "electrical.placement.wall.panel_main",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Main electrical panel” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "panel_main"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_b2ef14ef3d",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Bath GFCI” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_b2ef14ef3d"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_53cfbabde3",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“GFCI receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_53cfbabde3"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_15cf72f1e1",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“GFCI receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_15cf72f1e1"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_b4b13c1012",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“GFCI receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_b4b13c1012"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_7e3aad5595",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“GFCI receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_7e3aad5595"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_77328ffca2",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“GFCI receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_77328ffca2"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_c19135c044",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_c19135c044"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_12fea2047f",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_12fea2047f"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_2898d0ee16",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_2898d0ee16"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_45bbd348e1",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_45bbd348e1"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_747ebf4815",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_747ebf4815"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_6c4280b19e",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_6c4280b19e"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_8658136483",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_8658136483"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_bb6ebc2f88",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_bb6ebc2f88"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.switch.circuit.eldev_a26c9f734c",
+      "code": "electrical.switch.circuit",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This switch and its lights are assigned to different circuits.",
+      "elementIds": [
+        "eldev_a26c9f734c",
+        "eldev_58db3c0b98"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.wire.route.outside.elwire_434c589b99",
+      "systemId": "electrical",
+      "severity": "error",
+      "code": "electrical.wire.route.outside",
+      "title": "This run leaves the house",
+      "message": "“General lighting 2 home run” runs 0.2 m outside the walls (open air). Nothing can carry or protect it there.",
+      "suggestion": "Reroute it inside the house, or move what it serves indoors.",
+      "elementIds": [
+        "elwire_434c589b99"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "fix": {
+        "type": "electrical.rerouteWire",
+        "payload": {
+          "id": "elwire_434c589b99"
+        }
+      },
+      "fixLabel": "Reroute it"
+    },
+    {
+      "id": "electrical.wire.route.outside.elwire_7aae4e33e0",
+      "systemId": "electrical",
+      "severity": "error",
+      "code": "electrical.wire.route.outside",
+      "title": "This run leaves the house",
+      "message": "“General lighting 5 home run” runs 2.7 m outside the walls (open air). Nothing can carry or protect it there.",
+      "suggestion": "Reroute it inside the house, or move what it serves indoors.",
+      "elementIds": [
+        "elwire_7aae4e33e0"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "fix": {
+        "type": "electrical.rerouteWire",
+        "payload": {
+          "id": "elwire_7aae4e33e0"
+        }
+      },
+      "fixLabel": "Reroute it"
+    },
+    {
+      "id": "electrical.wire.route.outside.elwire_8e8959de79",
+      "systemId": "electrical",
+      "severity": "error",
+      "code": "electrical.wire.route.outside",
+      "title": "This run leaves the house",
+      "message": "“General lighting 6 home run” runs 0.2 m outside the walls (open air). Nothing can carry or protect it there.",
+      "suggestion": "Reroute it inside the house, or move what it serves indoors.",
+      "elementIds": [
+        "elwire_8e8959de79"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "fix": {
+        "type": "electrical.rerouteWire",
+        "payload": {
+          "id": "elwire_8e8959de79"
+        }
+      },
+      "fixLabel": "Reroute it"
+    },
+    {
+      "id": "electrical.wire.route.outside.elwire_1e15ee079e",
+      "systemId": "electrical",
+      "severity": "error",
+      "code": "electrical.wire.route.outside",
+      "title": "This run leaves the house",
+      "message": "“Bathroom home run” runs 1.1 m outside the walls (open air). Nothing can carry or protect it there.",
+      "suggestion": "Reroute it inside the house, or move what it serves indoors.",
+      "elementIds": [
+        "elwire_1e15ee079e"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "fix": {
+        "type": "electrical.rerouteWire",
+        "payload": {
+          "id": "elwire_1e15ee079e"
+        }
+      },
+      "fixLabel": "Reroute it"
+    },
+    {
+      "id": "electrical.room.noswitch.room_bed1",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 1” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "room_bed1",
+        "door_bed1"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.room.noswitch.room_bed3",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 3” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "room_bed3",
+        "door_bed3"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.room.noswitch.room_open",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Open Living Extension” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "room_open",
+        "door_kitchen",
+        "door_side_exit"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "electrical.room.noswitch.room_living",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Living / Dining” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "room_living",
+        "door_hall_living",
+        "door_kitchen_living"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    }
+  ],
+  "bench:b09-courtyard": [
+    {
+      "id": "electrical.placement.wall.panel_main",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Main Electrical Panel” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "panel_main"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "electrical.receptacle.spacing.r_dining",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Dining” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "r_dining"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_408c27b05e",
+          "roomId": "r_dining"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.r_living",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Living Room” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "r_living"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_408c27b05e",
+          "roomId": "r_living"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.r_main",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Main Bedroom” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "r_main"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_408c27b05e",
+          "roomId": "r_main"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.r_bed2",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Bedroom 2” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "r_bed2"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_408c27b05e",
+          "roomId": "r_bed2"
+        }
+      }
+    },
+    {
+      "id": "electrical.device.uncircuited.co_main",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Co detector “Hall CO Detector” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "co_main"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "electrical.device.uncircuited.smoke_main",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Smoke detector “Main Bedroom Smoke” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "smoke_main"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "electrical.device.uncircuited.smoke_bed2",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Smoke detector “Bedroom 2 Smoke” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "smoke_bed2"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "electrical.device.uncircuited.light_entry",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ceiling light “Ceiling light” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "light_entry"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "electrical.device.uncircuited.light_living",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ceiling light “Ceiling light” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "light_living"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "electrical.device.uncircuited.light_bath",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ceiling light “Ceiling light” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "light_bath"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "electrical.device.uncircuited.light_kitchen",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ceiling light “Ceiling light” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "light_kitchen"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "electrical.device.uncircuited.light_dining",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ceiling light “Ceiling light” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "light_dining"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "electrical.device.uncircuited.light_main",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ceiling light “Ceiling light” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "light_main"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "electrical.device.uncircuited.light_bed2",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ceiling light “Ceiling light” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "light_bed2"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "electrical.room.noswitch.r_kitchen",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Kitchen” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "r_kitchen",
+        "d_kitchen_entry"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "electrical.room.noswitch.r_entry",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Entry Hall” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "r_entry",
+        "d_entry",
+        "d_kitchen_entry",
+        "d_entry_patio"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "electrical.room.noswitch.r_bath",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bath” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "r_bath",
+        "d_bath",
+        "d_bath_patio"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "electrical.room.noswitch.r_dining",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Dining” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "r_dining",
+        "d_bed2",
+        "d_living_dining"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "electrical.room.noswitch.r_living",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Living Room” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "r_living",
+        "d_living_slider",
+        "d_entry_living",
+        "d_living_dining"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "electrical.room.noswitch.r_main",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Main Bedroom” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "r_main",
+        "d_main_slider",
+        "d_bed2"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "electrical.room.noswitch.r_bed2",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 2” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "r_bed2",
+        "d_bath",
+        "d_bed2_ext",
+        "d_entry_living"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "electrical.kitchen.sa.r_kitchen",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Kitchen “Kitchen” has fewer than two 20 A small-appliance circuits.",
+      "elementIds": [
+        "r_kitchen"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "electrical.autoCircuit",
+        "payload": {
+          "panelId": "panel_main"
+        }
+      }
+    }
+  ],
+  "bench:b11-farmhouse": [
+    {
+      "id": "electrical.placement.wall.panel_main",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Main Electrical Panel” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "panel_main"
+      ],
+      "levelId": "lvl_bd8c313006"
+    },
+    {
+      "id": "electrical.placement.ceiling.co_upper",
+      "code": "electrical.placement.ceiling",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no ceiling above it",
+      "message": "“CO detector - upper hall” sits under an opening or outside the finished ceiling.",
+      "suggestion": "Move it beneath a continuous ceiling, or choose a wall-mounted fitting.",
+      "elementIds": [
+        "co_upper"
+      ],
+      "levelId": "lvl_up_4bed"
+    },
+    {
+      "id": "electrical.placement.ceiling.smoke_1",
+      "code": "electrical.placement.ceiling",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no ceiling above it",
+      "message": "“Smoke detector” sits under an opening or outside the finished ceiling.",
+      "suggestion": "Move it beneath a continuous ceiling, or choose a wall-mounted fitting.",
+      "elementIds": [
+        "smoke_1"
+      ],
+      "levelId": "lvl_up_4bed"
+    },
+    {
+      "id": "electrical.placement.ceiling.smoke_3",
+      "code": "electrical.placement.ceiling",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no ceiling above it",
+      "message": "“Smoke detector” sits under an opening or outside the finished ceiling.",
+      "suggestion": "Move it beneath a continuous ceiling, or choose a wall-mounted fitting.",
+      "elementIds": [
+        "smoke_3"
+      ],
+      "levelId": "lvl_up_4bed"
+    },
+    {
+      "id": "electrical.placement.ceiling.smoke_4",
+      "code": "electrical.placement.ceiling",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no ceiling above it",
+      "message": "“Smoke detector” sits under an opening or outside the finished ceiling.",
+      "suggestion": "Move it beneath a continuous ceiling, or choose a wall-mounted fitting.",
+      "elementIds": [
+        "smoke_4"
+      ],
+      "levelId": "lvl_up_4bed"
+    },
+    {
+      "id": "electrical.placement.ceiling.smoke_2",
+      "code": "electrical.placement.ceiling",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no ceiling above it",
+      "message": "“Smoke detector” sits under an opening or outside the finished ceiling.",
+      "suggestion": "Move it beneath a continuous ceiling, or choose a wall-mounted fitting.",
+      "elementIds": [
+        "smoke_2"
+      ],
+      "levelId": "lvl_up_4bed"
+    },
+    {
+      "id": "electrical.receptacle.spacing.g_dining",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Dining Room” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "g_dining"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_bd8c313006",
+          "roomId": "g_dining"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.g_living",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Living Room” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "g_living"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_bd8c313006",
+          "roomId": "g_living"
+        }
+      }
+    },
+    {
+      "id": "electrical.device.uncircuited.co_ground",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Co detector “CO detector - ground hall” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "co_ground"
+      ],
+      "levelId": "lvl_bd8c313006"
+    },
+    {
+      "id": "electrical.device.uncircuited.co_upper",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Co detector “CO detector - upper hall” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "co_upper"
+      ],
+      "levelId": "lvl_up_4bed"
+    },
+    {
+      "id": "electrical.device.uncircuited.smoke_1",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Smoke detector “Smoke detector” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "smoke_1"
+      ],
+      "levelId": "lvl_up_4bed"
+    },
+    {
+      "id": "electrical.device.uncircuited.smoke_3",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Smoke detector “Smoke detector” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "smoke_3"
+      ],
+      "levelId": "lvl_up_4bed"
+    },
+    {
+      "id": "electrical.device.uncircuited.smoke_4",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Smoke detector “Smoke detector” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "smoke_4"
+      ],
+      "levelId": "lvl_up_4bed"
+    },
+    {
+      "id": "electrical.device.uncircuited.smoke_2",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Smoke detector “Smoke detector” is not assigned to a valid electrical circuit.",
+      "elementIds": [
+        "smoke_2"
+      ],
+      "levelId": "lvl_up_4bed"
+    },
+    {
+      "id": "electrical.room.nolight.g_dining",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Dining Room” has no lighting outlet.",
+      "elementIds": [
+        "g_dining"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_bd8c313006"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.g_dining",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Dining Room” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "g_dining",
+        "g_living_dining",
+        "g_bath_access_door",
+        "g_dining_exit"
+      ],
+      "levelId": "lvl_bd8c313006"
+    },
+    {
+      "id": "electrical.room.nolight.g_living",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Living Room” has no lighting outlet.",
+      "elementIds": [
+        "g_living"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_bd8c313006"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.g_living",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Living Room” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "g_living",
+        "g_living_dining",
+        "g_living_exit",
+        "g_stair_exit"
+      ],
+      "levelId": "lvl_bd8c313006"
+    },
+    {
+      "id": "electrical.room.nolight.g_entry",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Entry Hall” has no lighting outlet.",
+      "elementIds": [
+        "g_entry"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_bd8c313006"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.g_entry",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Entry Hall” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "g_entry",
+        "g_front",
+        "g_kitchen_entry"
+      ],
+      "levelId": "lvl_bd8c313006"
+    },
+    {
+      "id": "electrical.room.nolight.g_bath",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Powder Room” has no lighting outlet.",
+      "elementIds": [
+        "g_bath"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_bd8c313006"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.g_bath",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Powder Room” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "g_bath",
+        "g_dining_bath",
+        "g_powder_exit"
+      ],
+      "levelId": "lvl_bd8c313006"
+    },
+    {
+      "id": "electrical.room.nolight.g_kitchen",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Farmhouse Kitchen” has no lighting outlet.",
+      "elementIds": [
+        "g_kitchen"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_bd8c313006"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.g_kitchen",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Farmhouse Kitchen” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "g_kitchen",
+        "g_kitchen_entry"
+      ],
+      "levelId": "lvl_bd8c313006"
+    },
+    {
+      "id": "electrical.room.nolight.g_pantry_room",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Pantry” has no lighting outlet.",
+      "elementIds": [
+        "g_pantry_room"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_bd8c313006"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.g_pantry_room",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Pantry” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "g_pantry_room",
+        "g_pantry_door2"
+      ],
+      "levelId": "lvl_bd8c313006"
+    },
+    {
+      "id": "electrical.room.nolight.g_stair_room2",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Stair” has no lighting outlet.",
+      "elementIds": [
+        "g_stair_room2"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_bd8c313006"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.g_stair_room2",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Stair” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "g_stair_room2",
+        "g_stair_door2",
+        "g_stair_exit"
+      ],
+      "levelId": "lvl_bd8c313006"
+    },
+    {
+      "id": "electrical.room.nolight.u_stair_room2",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Stair” has no lighting outlet.",
+      "elementIds": [
+        "u_stair_room2"
+      ],
+      "levelId": "lvl_up_4bed",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_up_4bed"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.u_stair_room2",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Stair” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "u_stair_room2",
+        "u_bed3",
+        "u_stair_door2"
+      ],
+      "levelId": "lvl_up_4bed"
+    },
+    {
+      "id": "electrical.kitchen.sa.g_kitchen",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Kitchen “Farmhouse Kitchen” has fewer than two 20 A small-appliance circuits.",
+      "elementIds": [
+        "g_kitchen"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "electrical.autoCircuit",
+        "payload": {
+          "panelId": "panel_main"
+        }
+      }
+    }
+  ],
+  "bench:b12-tiny": [
+    {
+      "id": "electrical.placement.wall.switch_entry",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Single-pole switch” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "switch_entry"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.placement.wall.receptacle_kitchen_1",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“20 A receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "receptacle_kitchen_1"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.placement.wall.receptacle_kitchen_2",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“20 A receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "receptacle_kitchen_2"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.placement.wall.receptacle_sleep",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "receptacle_sleep"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.placement.wall.receptacle_sitting",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "receptacle_sitting"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.switch.unconnected.switch_entry",
+      "code": "electrical.switch.unconnected",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This switch has no connected light.",
+      "elementIds": [
+        "switch_entry"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.device.unwired.receptacle_kitchen_1",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "receptacle_kitchen_1",
+        "elcirc_38677c1854"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.device.unwired.receptacle_kitchen_2",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "receptacle_kitchen_2",
+        "elcirc_38f89010b0"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.device.unwired.light_bath",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_bath",
+        "elcirc_9b81aad6d3"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.device.unwired.co_main",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "co_main",
+        "elcirc_8567046eb3"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.device.unwired.smoke_sleep",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "smoke_sleep",
+        "elcirc_8567046eb3"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.device.unwired.light_kitchen",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_kitchen",
+        "elcirc_8567046eb3"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.device.unwired.light_sitting",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_sitting",
+        "elcirc_8567046eb3"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.device.unwired.light_sleep",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_sleep",
+        "elcirc_8567046eb3"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.device.unwired.switch_entry",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "switch_entry",
+        "elcirc_8567046eb3"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.device.unwired.receptacle_sleep",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "receptacle_sleep",
+        "elcirc_8567046eb3"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.device.unwired.receptacle_sitting",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "receptacle_sitting",
+        "elcirc_8567046eb3"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.receptacle.spacing.room_sleep",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Sleeping nook” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "room_sleep",
+        "receptacle_sleep"
+      ],
+      "levelId": "lvl_c746634e5a",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_c746634e5a",
+          "roomId": "room_sleep"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.room_sitting",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Sitting area” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "room_sitting",
+        "receptacle_sitting"
+      ],
+      "levelId": "lvl_c746634e5a",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_c746634e5a",
+          "roomId": "room_sitting"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.room_bath",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Compact bathroom” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "room_bath",
+        "door_bath"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.room.noswitch.room_sleep",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Sleeping nook” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "room_sleep",
+        "door_entry",
+        "door_sleep"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "electrical.room.noswitch.room_kitchen",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Kitchenette” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "room_kitchen",
+        "door_bath",
+        "opening_kitchen_sitting"
+      ],
+      "levelId": "lvl_c746634e5a"
+    }
+  ],
+  "bench:b18-multigen": [
+    {
+      "id": "electrical.placement.ceiling.u_co",
+      "code": "electrical.placement.ceiling",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no ceiling above it",
+      "message": "“Upper CO detector” sits under an opening or outside the finished ceiling.",
+      "suggestion": "Move it beneath a continuous ceiling, or choose a wall-mounted fitting.",
+      "elementIds": [
+        "u_co"
+      ],
+      "levelId": "lvl_9d2f8a1c"
+    },
+    {
+      "id": "electrical.device.unwired.g_co",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "g_co",
+        "elcirc_089bd9d8d2"
+      ],
+      "levelId": "lvl_36c2c2d617"
+    },
+    {
+      "id": "electrical.device.unwired.u_co",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "u_co",
+        "elcirc_089bd9d8d2"
+      ],
+      "levelId": "lvl_9d2f8a1c"
+    },
+    {
+      "id": "electrical.device.unwired.smoke_2",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "smoke_2",
+        "elcirc_089bd9d8d2"
+      ],
+      "levelId": "lvl_9d2f8a1c"
+    },
+    {
+      "id": "electrical.device.unwired.smoke_1",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "smoke_1",
+        "elcirc_089bd9d8d2"
+      ],
+      "levelId": "lvl_9d2f8a1c"
+    },
+    {
+      "id": "electrical.device.unwired.smoke_3",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "smoke_3",
+        "elcirc_089bd9d8d2"
+      ],
+      "levelId": "lvl_9d2f8a1c"
+    },
+    {
+      "id": "electrical.device.unwired.smoke_0",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "smoke_0",
+        "elcirc_089bd9d8d2"
+      ],
+      "levelId": "lvl_36c2c2d617"
+    },
+    {
+      "id": "electrical.room.nolight.g_suite_bed",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Suite bedroom” has no lighting outlet.",
+      "elementIds": [
+        "g_suite_bed"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_36c2c2d617"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.g_suite_bed",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Suite bedroom” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "g_suite_bed",
+        "g_bed_door"
+      ],
+      "levelId": "lvl_36c2c2d617"
+    },
+    {
+      "id": "electrical.room.nolight.g_suite_bath",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Suite bathroom” has no lighting outlet.",
+      "elementIds": [
+        "g_suite_bath"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_36c2c2d617"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.g_suite_bath",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Suite bathroom” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "g_suite_bath",
+        "g_suite_entry",
+        "g_bed_door",
+        "g_bath_door"
+      ],
+      "levelId": "lvl_36c2c2d617"
+    },
+    {
+      "id": "electrical.room.nolight.g_stair",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Main stair” has no lighting outlet.",
+      "elementIds": [
+        "g_stair"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_36c2c2d617"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.g_stair",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Main stair” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "g_stair",
+        "g_stair_door"
+      ],
+      "levelId": "lvl_36c2c2d617"
+    },
+    {
+      "id": "electrical.room.nolight.g_suite_kitchen",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Suite kitchenette” has no lighting outlet.",
+      "elementIds": [
+        "g_suite_kitchen"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_36c2c2d617"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.g_suite_kitchen",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Suite kitchenette” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "g_suite_kitchen",
+        "g_bath_door"
+      ],
+      "levelId": "lvl_36c2c2d617"
+    },
+    {
+      "id": "electrical.room.nolight.g_living",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Living room” has no lighting outlet.",
+      "elementIds": [
+        "g_living"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_36c2c2d617"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.g_living",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Living room” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "g_living",
+        "g_stair_door"
+      ],
+      "levelId": "lvl_36c2c2d617"
+    },
+    {
+      "id": "electrical.room.nolight.g_dining",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Dining and family kitchen” has no lighting outlet.",
+      "elementIds": [
+        "g_dining"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_36c2c2d617"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.g_dining",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Dining and family kitchen” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "g_dining",
+        "g_entry"
+      ],
+      "levelId": "lvl_36c2c2d617"
+    },
+    {
+      "id": "electrical.room.nolight.u_bed1",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Bedroom 1” has no lighting outlet.",
+      "elementIds": [
+        "u_bed1"
+      ],
+      "levelId": "lvl_9d2f8a1c",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_9d2f8a1c"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.u_bed1",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 1” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "u_bed1",
+        "u_bed1_door"
+      ],
+      "levelId": "lvl_9d2f8a1c"
+    },
+    {
+      "id": "electrical.room.nolight.u_bed2",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Bedroom 2” has no lighting outlet.",
+      "elementIds": [
+        "u_bed2"
+      ],
+      "levelId": "lvl_9d2f8a1c",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_9d2f8a1c"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.u_bed2",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 2” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "u_bed2",
+        "u_bed1_door",
+        "u_bed2_door"
+      ],
+      "levelId": "lvl_9d2f8a1c"
+    },
+    {
+      "id": "electrical.room.nolight.u_bed3",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Bedroom 3” has no lighting outlet.",
+      "elementIds": [
+        "u_bed3"
+      ],
+      "levelId": "lvl_9d2f8a1c",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_9d2f8a1c"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.u_bed3",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 3” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "u_bed3",
+        "u_bed2_door",
+        "u_bed3_extdoor"
+      ],
+      "levelId": "lvl_9d2f8a1c"
+    },
+    {
+      "id": "electrical.room.nolight.u_stair",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Main stair” has no lighting outlet.",
+      "elementIds": [
+        "u_stair"
+      ],
+      "levelId": "lvl_9d2f8a1c",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_9d2f8a1c"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.u_stair",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Main stair” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "u_stair",
+        "u2_stair_door"
+      ],
+      "levelId": "lvl_9d2f8a1c"
+    },
+    {
+      "id": "electrical.smoke.bedroom.u_bed3",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Bedroom “Bedroom 3” has no smoke detector.",
+      "elementIds": [
+        "u_bed3"
+      ],
+      "levelId": "lvl_9d2f8a1c",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_9d2f8a1c"
+        }
+      }
+    }
+  ],
+  "bench:bulk-layout-garage": [
+    {
+      "id": "electrical.placement.wall.panel_main",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Main electrical panel” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "panel_main"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_b1923d12fd",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_b1923d12fd"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_45ae3f7a1e",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_45ae3f7a1e"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_1c48ee3c87",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_1c48ee3c87"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_e9503c190a",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_e9503c190a"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.placement.wall.bath_gfci",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Bath GFCI receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "bath_gfci"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.switch.circuit.eldev_50c01ff356",
+      "code": "electrical.switch.circuit",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This switch and its lights are assigned to different circuits.",
+      "elementIds": [
+        "eldev_50c01ff356",
+        "light_hall"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_62f35debff",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_62f35debff",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_7790913de6",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_7790913de6",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_5087c7d2aa",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_5087c7d2aa",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_8a26057b28",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_8a26057b28",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_09d648c956",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_09d648c956",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_b1923d12fd",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_b1923d12fd",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_45ae3f7a1e",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_45ae3f7a1e",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_e115760f5f",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_e115760f5f",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_a8c0469e34",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_a8c0469e34",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_284ef1d122",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_284ef1d122",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_84d3d9e6b4",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_84d3d9e6b4",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_72996ed708",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_72996ed708",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_55395a439e",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_55395a439e",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_f5fd148561",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_f5fd148561",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_26ca3af0f7",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_26ca3af0f7",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_35a268cfa6",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_35a268cfa6",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_1c48ee3c87",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_1c48ee3c87",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_9133a51d85",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_9133a51d85",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_15dc424299",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_15dc424299",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_93c0892483",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_93c0892483",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_e9503c190a",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_e9503c190a",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_78bfdbe8c8",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_78bfdbe8c8",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_f03076efe7",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_f03076efe7",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.light_bath",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_bath",
+        "elcirc_877ff641d2"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_50c01ff356",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_50c01ff356",
+        "elcirc_877ff641d2"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.bath_gfci",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "bath_gfci",
+        "elcirc_877ff641d2"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.co_hall",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "co_hall",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.smoke_bed1",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "smoke_bed1",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.smoke_bed2",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "smoke_bed2",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.light_bed1",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_bed1",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.light_living",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_living",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.light_bed2",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_bed2",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.light_hall",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_hall",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_a915f70cc8",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_a915f70cc8",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_b218c14433",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_b218c14433",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_0d51209f0d",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_0d51209f0d",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_9efb0df7df",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_9efb0df7df",
+        "elcirc_e8c9996b31"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.gfci.missing.eldev_8a26057b28",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Receptacle “Duplex receptacle” in a garage is not GFCI-protected.",
+      "elementIds": [
+        "eldev_8a26057b28"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "fix": {
+        "type": "element.update",
+        "payload": {
+          "id": "eldev_8a26057b28",
+          "patch": {
+            "deviceType": "gfci-receptacle"
+          }
+        }
+      }
+    },
+    {
+      "id": "electrical.gfci.missing.eldev_09d648c956",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Receptacle “Duplex receptacle” in a garage is not GFCI-protected.",
+      "elementIds": [
+        "eldev_09d648c956"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "fix": {
+        "type": "element.update",
+        "payload": {
+          "id": "eldev_09d648c956",
+          "patch": {
+            "deviceType": "gfci-receptacle"
+          }
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.room_bed1",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 1” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "room_bed1",
+        "door_bed1",
+        "door_bath_side"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.room.nolight.room_garage",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Garage” has no lighting outlet.",
+      "elementIds": [
+        "room_garage"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_d3d60e6126"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.room_garage",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Garage” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "room_garage",
+        "door_into_garage",
+        "door_garage_car"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    }
+  ],
+  "bench:edit-simple-bath": [
+    {
+      "id": "electrical.placement.wall.panel_main",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Main electrical panel” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "panel_main"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_b1923d12fd",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_b1923d12fd"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_45ae3f7a1e",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_45ae3f7a1e"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_1c48ee3c87",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_1c48ee3c87"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.placement.wall.eldev_e9503c190a",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Duplex receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "eldev_e9503c190a"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.placement.wall.bath_gfci",
+      "code": "electrical.placement.wall",
+      "systemId": "electrical",
+      "severity": "error",
+      "title": "This fitting has no solid wall behind it",
+      "message": "“Bath GFCI receptacle” is unsupported, past a wall end, or overlaps a door or window.",
+      "suggestion": "Place its whole back on a solid wall face at the intended height.",
+      "elementIds": [
+        "bath_gfci"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.switch.circuit.eldev_50c01ff356",
+      "code": "electrical.switch.circuit",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This switch and its lights are assigned to different circuits.",
+      "elementIds": [
+        "eldev_50c01ff356",
+        "light_hall"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_62f35debff",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_62f35debff",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_7790913de6",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_7790913de6",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_5087c7d2aa",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_5087c7d2aa",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_8a26057b28",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_8a26057b28",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_09d648c956",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_09d648c956",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_b1923d12fd",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_b1923d12fd",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_45ae3f7a1e",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_45ae3f7a1e",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_e115760f5f",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_e115760f5f",
+        "elcirc_5d38550011"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_a8c0469e34",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_a8c0469e34",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_284ef1d122",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_284ef1d122",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_84d3d9e6b4",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_84d3d9e6b4",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_72996ed708",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_72996ed708",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_55395a439e",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_55395a439e",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_f5fd148561",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_f5fd148561",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_26ca3af0f7",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_26ca3af0f7",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_35a268cfa6",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_35a268cfa6",
+        "elcirc_2d46312288"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_1c48ee3c87",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_1c48ee3c87",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_9133a51d85",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_9133a51d85",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_15dc424299",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_15dc424299",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_93c0892483",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_93c0892483",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_e9503c190a",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_e9503c190a",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_78bfdbe8c8",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_78bfdbe8c8",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_f03076efe7",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_f03076efe7",
+        "elcirc_ec68fde81c"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.light_bath",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_bath",
+        "elcirc_877ff641d2"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_50c01ff356",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_50c01ff356",
+        "elcirc_877ff641d2"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.bath_gfci",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "bath_gfci",
+        "elcirc_877ff641d2"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.co_hall",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "co_hall",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.smoke_bed1",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "smoke_bed1",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.smoke_bed2",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "smoke_bed2",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.light_bed1",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_bed1",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.light_living",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_living",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.light_bed2",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_bed2",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.light_hall",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "light_hall",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_a915f70cc8",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_a915f70cc8",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_b218c14433",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_b218c14433",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_0d51209f0d",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_0d51209f0d",
+        "elcirc_aaf6e0e978"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.device.unwired.eldev_9efb0df7df",
+      "code": "electrical.device.unwired",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "This fitting has no cable connection back to its electrical panel.",
+      "elementIds": [
+        "eldev_9efb0df7df",
+        "elcirc_e8c9996b31"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    },
+    {
+      "id": "electrical.room.noswitch.room_bed1",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 1” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "room_bed1",
+        "door_bed1",
+        "door_bath_side"
+      ],
+      "levelId": "lvl_d3d60e6126"
+    }
+  ],
+  "bench:finishes-walkthrough-coloured": [
+    {
+      "id": "electrical.panel.absent",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "No electrical panel in this house. Place a 100–200 A panel before circuiting devices.",
+      "elementIds": [],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.receptacle.spacing.gf_room_living",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Living” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "gf_room_living"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground",
+          "roomId": "gf_room_living"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.gf_room_study",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Study” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "gf_room_study"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground",
+          "roomId": "gf_room_study"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.l1_room_primary",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Primary bedroom” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "l1_room_primary"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1",
+          "roomId": "l1_room_primary"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.l1_room_bed2",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Bedroom 2” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "l1_room_bed2"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1",
+          "roomId": "l1_room_bed2"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.l1_room_bed3",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Bedroom 3” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "l1_room_bed3"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1",
+          "roomId": "l1_room_bed3"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.nolight.gf_room_living",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Living” has no lighting outlet.",
+      "elementIds": [
+        "gf_room_living"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_room_living",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Living” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_room_living",
+        "gf_door_living_entry",
+        "gf_door_kitchen"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_room_kitchen",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Kitchen” has no lighting outlet.",
+      "elementIds": [
+        "gf_room_kitchen"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_room_kitchen",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Kitchen” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_room_kitchen",
+        "gf_door_kitchen",
+        "gf_door_laundry"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_room_entry",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Entry” has no lighting outlet.",
+      "elementIds": [
+        "gf_room_entry"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_room_entry",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Entry” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_room_entry",
+        "gf_door_living_entry",
+        "gf_door_powder",
+        "gf_door_stair"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_room_stair",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Stair” has no lighting outlet.",
+      "elementIds": [
+        "gf_room_stair"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_room_stair",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Stair” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_room_stair",
+        "gf_door_front",
+        "gf_door_stair"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_room_powder",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Powder room” has no lighting outlet.",
+      "elementIds": [
+        "gf_room_powder"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_room_powder",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Powder room” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_room_powder",
+        "gf_door_powder",
+        "gf_door_study"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_room_study",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Study” has no lighting outlet.",
+      "elementIds": [
+        "gf_room_study"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_room_study",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Study” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_room_study",
+        "gf_door_study"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_room_laundry",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Laundry” has no lighting outlet.",
+      "elementIds": [
+        "gf_room_laundry"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_room_laundry",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Laundry” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_room_laundry",
+        "gf_door_laundry"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.l1_room_primary",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Primary bedroom” has no lighting outlet.",
+      "elementIds": [
+        "l1_room_primary"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.l1_room_primary",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Primary bedroom” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "l1_room_primary",
+        "l1_door_primary"
+      ],
+      "levelId": "lvl_level1"
+    },
+    {
+      "id": "electrical.room.nolight.l1_room_bed2",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Bedroom 2” has no lighting outlet.",
+      "elementIds": [
+        "l1_room_bed2"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.l1_room_bed2",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 2” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "l1_room_bed2",
+        "l1_door_bed2"
+      ],
+      "levelId": "lvl_level1"
+    },
+    {
+      "id": "electrical.room.nolight.l1_room_hall",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Hall” has no lighting outlet.",
+      "elementIds": [
+        "l1_room_hall"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.l1_room_hall",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Hall” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "l1_room_hall",
+        "l1_door_primary",
+        "l1_door_bed2",
+        "l1_door_stair",
+        "l1_door_bath",
+        "l1_door_bed3"
+      ],
+      "levelId": "lvl_level1"
+    },
+    {
+      "id": "electrical.room.nolight.l1_room_stair",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Stair” has no lighting outlet.",
+      "elementIds": [
+        "l1_room_stair"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.l1_room_stair",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Stair” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "l1_room_stair",
+        "l1_door_stair"
+      ],
+      "levelId": "lvl_level1"
+    },
+    {
+      "id": "electrical.room.nolight.l1_room_bath",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Bathroom” has no lighting outlet.",
+      "elementIds": [
+        "l1_room_bath"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.l1_room_bath",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bathroom” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "l1_room_bath",
+        "l1_door_bath"
+      ],
+      "levelId": "lvl_level1"
+    },
+    {
+      "id": "electrical.room.nolight.l1_room_bed3",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Bedroom 3” has no lighting outlet.",
+      "elementIds": [
+        "l1_room_bed3"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.l1_room_bed3",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 3” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "l1_room_bed3",
+        "l1_door_bed3"
+      ],
+      "levelId": "lvl_level1"
+    },
+    {
+      "id": "electrical.smoke.bedroom.l1_room_primary",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Bedroom “Primary bedroom” has no smoke detector.",
+      "elementIds": [
+        "l1_room_primary"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.smoke.bedroom.l1_room_bed2",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Bedroom “Bedroom 2” has no smoke detector.",
+      "elementIds": [
+        "l1_room_bed2"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.smoke.bedroom.l1_room_bed3",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Bedroom “Bedroom 3” has no smoke detector.",
+      "elementIds": [
+        "l1_room_bed3"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.co.level.lvl_ground",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ground has no carbon monoxide detector.",
+      "elementIds": [
+        "gf_room_living",
+        "gf_room_kitchen",
+        "gf_room_entry",
+        "gf_room_stair",
+        "gf_room_powder",
+        "gf_room_study",
+        "gf_room_laundry"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.co.level.lvl_level1",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Level 1 has no carbon monoxide detector.",
+      "elementIds": [
+        "l1_room_primary",
+        "l1_room_bed2",
+        "l1_room_hall",
+        "l1_room_stair",
+        "l1_room_bath",
+        "l1_room_bed3"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.kitchen.sa.gf_room_kitchen",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Kitchen “Kitchen” has fewer than two 20 A small-appliance circuits.",
+      "elementIds": [
+        "gf_room_kitchen"
+      ],
+      "levelId": "lvl_ground"
+    }
+  ],
+  "sample:two-storey": [
+    {
+      "id": "electrical.panel.absent",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "No electrical panel in this house. Place a 100–200 A panel before circuiting devices.",
+      "elementIds": [],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.receptacle.spacing.gf_room_living",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Living” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "gf_room_living"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground",
+          "roomId": "gf_room_living"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.gf_room_study",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Study” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "gf_room_study"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground",
+          "roomId": "gf_room_study"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.l1_room_primary",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Primary bedroom” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "l1_room_primary"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1",
+          "roomId": "l1_room_primary"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.l1_room_bed2",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Bedroom 2” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "l1_room_bed2"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1",
+          "roomId": "l1_room_bed2"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.l1_room_bed3",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Bedroom 3” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "l1_room_bed3"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1",
+          "roomId": "l1_room_bed3"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.nolight.gf_room_living",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Living” has no lighting outlet.",
+      "elementIds": [
+        "gf_room_living"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_room_living",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Living” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_room_living",
+        "gf_door_living_entry",
+        "gf_door_kitchen"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_room_kitchen",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Kitchen” has no lighting outlet.",
+      "elementIds": [
+        "gf_room_kitchen"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_room_kitchen",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Kitchen” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_room_kitchen",
+        "gf_door_kitchen",
+        "gf_door_laundry"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_room_entry",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Entry” has no lighting outlet.",
+      "elementIds": [
+        "gf_room_entry"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_room_entry",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Entry” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_room_entry",
+        "gf_door_living_entry",
+        "gf_door_powder",
+        "gf_door_stair"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_room_stair",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Stair” has no lighting outlet.",
+      "elementIds": [
+        "gf_room_stair"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_room_stair",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Stair” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_room_stair",
+        "gf_door_front",
+        "gf_door_stair"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_room_powder",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Powder room” has no lighting outlet.",
+      "elementIds": [
+        "gf_room_powder"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_room_powder",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Powder room” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_room_powder",
+        "gf_door_powder",
+        "gf_door_study"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_room_study",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Study” has no lighting outlet.",
+      "elementIds": [
+        "gf_room_study"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_room_study",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Study” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_room_study",
+        "gf_door_study"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_room_laundry",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Laundry” has no lighting outlet.",
+      "elementIds": [
+        "gf_room_laundry"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_room_laundry",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Laundry” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_room_laundry",
+        "gf_door_laundry"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.l1_room_primary",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Primary bedroom” has no lighting outlet.",
+      "elementIds": [
+        "l1_room_primary"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.l1_room_primary",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Primary bedroom” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "l1_room_primary",
+        "l1_door_primary"
+      ],
+      "levelId": "lvl_level1"
+    },
+    {
+      "id": "electrical.room.nolight.l1_room_bed2",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Bedroom 2” has no lighting outlet.",
+      "elementIds": [
+        "l1_room_bed2"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.l1_room_bed2",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 2” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "l1_room_bed2",
+        "l1_door_bed2"
+      ],
+      "levelId": "lvl_level1"
+    },
+    {
+      "id": "electrical.room.nolight.l1_room_hall",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Hall” has no lighting outlet.",
+      "elementIds": [
+        "l1_room_hall"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.l1_room_hall",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Hall” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "l1_room_hall",
+        "l1_door_primary",
+        "l1_door_bed2",
+        "l1_door_stair",
+        "l1_door_bath",
+        "l1_door_bed3"
+      ],
+      "levelId": "lvl_level1"
+    },
+    {
+      "id": "electrical.room.nolight.l1_room_stair",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Stair” has no lighting outlet.",
+      "elementIds": [
+        "l1_room_stair"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.l1_room_stair",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Stair” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "l1_room_stair",
+        "l1_door_stair"
+      ],
+      "levelId": "lvl_level1"
+    },
+    {
+      "id": "electrical.room.nolight.l1_room_bath",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Bathroom” has no lighting outlet.",
+      "elementIds": [
+        "l1_room_bath"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.l1_room_bath",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bathroom” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "l1_room_bath",
+        "l1_door_bath"
+      ],
+      "levelId": "lvl_level1"
+    },
+    {
+      "id": "electrical.room.nolight.l1_room_bed3",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Bedroom 3” has no lighting outlet.",
+      "elementIds": [
+        "l1_room_bed3"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.l1_room_bed3",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 3” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "l1_room_bed3",
+        "l1_door_bed3"
+      ],
+      "levelId": "lvl_level1"
+    },
+    {
+      "id": "electrical.smoke.bedroom.l1_room_primary",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Bedroom “Primary bedroom” has no smoke detector.",
+      "elementIds": [
+        "l1_room_primary"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.smoke.bedroom.l1_room_bed2",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Bedroom “Bedroom 2” has no smoke detector.",
+      "elementIds": [
+        "l1_room_bed2"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.smoke.bedroom.l1_room_bed3",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Bedroom “Bedroom 3” has no smoke detector.",
+      "elementIds": [
+        "l1_room_bed3"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.co.level.lvl_ground",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ground has no carbon monoxide detector.",
+      "elementIds": [
+        "gf_room_living",
+        "gf_room_kitchen",
+        "gf_room_entry",
+        "gf_room_stair",
+        "gf_room_powder",
+        "gf_room_study",
+        "gf_room_laundry"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.co.level.lvl_level1",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Level 1 has no carbon monoxide detector.",
+      "elementIds": [
+        "l1_room_primary",
+        "l1_room_bed2",
+        "l1_room_hall",
+        "l1_room_stair",
+        "l1_room_bath",
+        "l1_room_bed3"
+      ],
+      "levelId": "lvl_level1",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_level1"
+        }
+      }
+    },
+    {
+      "id": "electrical.kitchen.sa.gf_room_kitchen",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Kitchen “Kitchen” has fewer than two 20 A small-appliance circuits.",
+      "elementIds": [
+        "gf_room_kitchen"
+      ],
+      "levelId": "lvl_ground"
+    }
+  ],
+  "sample:not-a-square": [
+    {
+      "id": "electrical.panel.absent",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "No electrical panel in this house. Place a 100–200 A panel before circuiting devices.",
+      "elementIds": [],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.receptacle.spacing.gf_dining",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Dining” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "gf_dining"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground",
+          "roomId": "gf_dining"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.gf_living",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Living room” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "gf_living"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground",
+          "roomId": "gf_living"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.gf_guest",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Guest room” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "gf_guest"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground",
+          "roomId": "gf_guest"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.up_primary",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Primary bedroom” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "up_primary"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper",
+          "roomId": "up_primary"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.up_bed2",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Bedroom 2” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "up_bed2"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper",
+          "roomId": "up_bed2"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.up_bed3",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Bedroom 3” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "up_bed3"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper",
+          "roomId": "up_bed3"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.up_bed4",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Bedroom 4” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "up_bed4"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper",
+          "roomId": "up_bed4"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.up_bed5",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Bedroom 5” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "up_bed5"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper",
+          "roomId": "up_bed5"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.nolight.gf_stair",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Stair” has no lighting outlet.",
+      "elementIds": [
+        "gf_stair"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_stair",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Stair” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_stair",
+        "gf_door_stair"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_hall",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Entry hall” has no lighting outlet.",
+      "elementIds": [
+        "gf_hall"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_hall",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Entry hall” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_hall",
+        "gf_door_front",
+        "gf_door_stair",
+        "gf_door_utility",
+        "gf_door_shower",
+        "gf_door_hall_dining",
+        "gf_door_guest",
+        "gf_door_hall_kitchen"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_shower",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Shower room” has no lighting outlet.",
+      "elementIds": [
+        "gf_shower"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_shower",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Shower room” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_shower",
+        "gf_door_shower"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_dining",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Dining” has no lighting outlet.",
+      "elementIds": [
+        "gf_dining"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_dining",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Dining” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_dining",
+        "gf_door_hall_dining",
+        "gf_door_dining_kitchen",
+        "gf_door_dining_living"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_living",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Living room” has no lighting outlet.",
+      "elementIds": [
+        "gf_living"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_living",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Living room” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_living",
+        "gf_door_dining_living",
+        "gf_door_terrace"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_guest",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Guest room” has no lighting outlet.",
+      "elementIds": [
+        "gf_guest"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_guest",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Guest room” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_guest",
+        "gf_door_guest"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_kitchen",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Kitchen” has no lighting outlet.",
+      "elementIds": [
+        "gf_kitchen"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.gf_kitchen",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Kitchen” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "gf_kitchen",
+        "gf_door_hall_kitchen",
+        "gf_door_dining_kitchen",
+        "gf_door_kitchen_terrace"
+      ],
+      "levelId": "lvl_ground"
+    },
+    {
+      "id": "electrical.room.nolight.gf_terrace",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Terrace” has no lighting outlet.",
+      "elementIds": [
+        "gf_terrace"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.nolight.up_stair",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Stair” has no lighting outlet.",
+      "elementIds": [
+        "up_stair"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.up_stair",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Stair” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "up_stair",
+        "up_door_stair"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.room.nolight.up_hall",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Landing and hall” has no lighting outlet.",
+      "elementIds": [
+        "up_hall"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.up_hall",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Landing and hall” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "up_hall",
+        "up_door_stair",
+        "up_door_linen",
+        "up_door_mech",
+        "up_door_bath",
+        "up_door_laundry",
+        "up_door_primary",
+        "up_door_bed2",
+        "up_door_bed3",
+        "up_door_bed4",
+        "up_door_bed5"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.room.nolight.up_bath",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Family bathroom” has no lighting outlet.",
+      "elementIds": [
+        "up_bath"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.up_bath",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Family bathroom” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "up_bath",
+        "up_door_bath"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.room.nolight.up_laundry",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Laundry” has no lighting outlet.",
+      "elementIds": [
+        "up_laundry"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.up_laundry",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Laundry” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "up_laundry",
+        "up_door_laundry"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.room.nolight.up_ensuite",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Ensuite” has no lighting outlet.",
+      "elementIds": [
+        "up_ensuite"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.up_ensuite",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Ensuite” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "up_ensuite",
+        "up_door_ensuite",
+        "up_door_wic"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.room.nolight.up_primary",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Primary bedroom” has no lighting outlet.",
+      "elementIds": [
+        "up_primary"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.up_primary",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Primary bedroom” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "up_primary",
+        "up_door_primary",
+        "up_door_ensuite"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.room.nolight.up_bed2",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Bedroom 2” has no lighting outlet.",
+      "elementIds": [
+        "up_bed2"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.up_bed2",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 2” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "up_bed2",
+        "up_door_bed2"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.room.nolight.up_bed3",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Bedroom 3” has no lighting outlet.",
+      "elementIds": [
+        "up_bed3"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.up_bed3",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 3” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "up_bed3",
+        "up_door_bed3"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.room.nolight.up_bed4",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Bedroom 4” has no lighting outlet.",
+      "elementIds": [
+        "up_bed4"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.up_bed4",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 4” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "up_bed4",
+        "up_door_bed4"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.room.nolight.up_bed5",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Bedroom 5” has no lighting outlet.",
+      "elementIds": [
+        "up_bed5"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.up_bed5",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “Bedroom 5” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "up_bed5",
+        "up_door_bed5"
+      ],
+      "levelId": "lvl_upper"
+    },
+    {
+      "id": "electrical.smoke.bedroom.gf_guest",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Bedroom “Guest room” has no smoke detector.",
+      "elementIds": [
+        "gf_guest"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.smoke.bedroom.up_primary",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Bedroom “Primary bedroom” has no smoke detector.",
+      "elementIds": [
+        "up_primary"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper"
+        }
+      }
+    },
+    {
+      "id": "electrical.smoke.bedroom.up_bed2",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Bedroom “Bedroom 2” has no smoke detector.",
+      "elementIds": [
+        "up_bed2"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper"
+        }
+      }
+    },
+    {
+      "id": "electrical.smoke.bedroom.up_bed3",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Bedroom “Bedroom 3” has no smoke detector.",
+      "elementIds": [
+        "up_bed3"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper"
+        }
+      }
+    },
+    {
+      "id": "electrical.smoke.bedroom.up_bed4",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Bedroom “Bedroom 4” has no smoke detector.",
+      "elementIds": [
+        "up_bed4"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper"
+        }
+      }
+    },
+    {
+      "id": "electrical.smoke.bedroom.up_bed5",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Bedroom “Bedroom 5” has no smoke detector.",
+      "elementIds": [
+        "up_bed5"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper"
+        }
+      }
+    },
+    {
+      "id": "electrical.co.level.lvl_ground",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ground floor has no carbon monoxide detector.",
+      "elementIds": [
+        "gf_stair",
+        "gf_utility",
+        "gf_hall",
+        "gf_shower",
+        "gf_dining",
+        "gf_living",
+        "gf_guest",
+        "gf_kitchen",
+        "gf_terrace"
+      ],
+      "levelId": "lvl_ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.co.level.lvl_upper",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Upper floor has no carbon monoxide detector.",
+      "elementIds": [
+        "up_stair",
+        "up_linen",
+        "up_mech",
+        "up_hall",
+        "up_bath",
+        "up_laundry",
+        "up_ensuite",
+        "up_wic",
+        "up_primary",
+        "up_bed2",
+        "up_bed3",
+        "up_bed4",
+        "up_bed5"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "lvl_upper"
+        }
+      }
+    },
+    {
+      "id": "electrical.kitchen.sa.gf_kitchen",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Kitchen “Kitchen” has fewer than two 20 A small-appliance circuits.",
+      "elementIds": [
+        "gf_kitchen"
+      ],
+      "levelId": "lvl_ground"
+    }
+  ],
+  "sample:sample": [],
+  "sample:default": [],
+  "sample:services": [
+    {
+      "id": "electrical.panel.absent",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "No electrical panel in this house. Place a 100–200 A panel before circuiting devices.",
+      "elementIds": [],
+      "levelId": "g"
+    },
+    {
+      "id": "electrical.receptacle.spacing.Living_g",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Living” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "Living_g"
+      ],
+      "levelId": "g",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "g",
+          "roomId": "Living_g"
+        }
+      }
+    },
+    {
+      "id": "electrical.receptacle.spacing.Living_u",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “Living” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "Living_u"
+      ],
+      "levelId": "u",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "u",
+          "roomId": "Living_u"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.nolight.Living_g",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Living” has no lighting outlet.",
+      "elementIds": [
+        "Living_g"
+      ],
+      "levelId": "g",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "g"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.nolight.Stair_g",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Stair” has no lighting outlet.",
+      "elementIds": [
+        "Stair_g"
+      ],
+      "levelId": "g",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "g"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.nolight.Hall_g",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Hall” has no lighting outlet.",
+      "elementIds": [
+        "Hall_g"
+      ],
+      "levelId": "g",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "g"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.nolight.Kitchen_g",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Kitchen” has no lighting outlet.",
+      "elementIds": [
+        "Kitchen_g"
+      ],
+      "levelId": "g",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "g"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.nolight.Living_u",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Living” has no lighting outlet.",
+      "elementIds": [
+        "Living_u"
+      ],
+      "levelId": "u",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "u"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.nolight.Stair_u",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Stair” has no lighting outlet.",
+      "elementIds": [
+        "Stair_u"
+      ],
+      "levelId": "u",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "u"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.nolight.Hall_u",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Hall” has no lighting outlet.",
+      "elementIds": [
+        "Hall_u"
+      ],
+      "levelId": "u",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "u"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.nolight.Kitchen_u",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “Kitchen” has no lighting outlet.",
+      "elementIds": [
+        "Kitchen_u"
+      ],
+      "levelId": "u",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "u"
+        }
+      }
+    },
+    {
+      "id": "electrical.co.level.g",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ground has no carbon monoxide detector.",
+      "elementIds": [
+        "Living_g",
+        "Stair_g",
+        "Hall_g",
+        "Kitchen_g"
+      ],
+      "levelId": "g",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "g"
+        }
+      }
+    },
+    {
+      "id": "electrical.co.level.u",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Upper has no carbon monoxide detector.",
+      "elementIds": [
+        "Living_u",
+        "Stair_u",
+        "Hall_u",
+        "Kitchen_u"
+      ],
+      "levelId": "u",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "u"
+        }
+      }
+    },
+    {
+      "id": "electrical.kitchen.sa.Kitchen_g",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Kitchen “Kitchen” has fewer than two 20 A small-appliance circuits.",
+      "elementIds": [
+        "Kitchen_g"
+      ],
+      "levelId": "g"
+    },
+    {
+      "id": "electrical.kitchen.sa.Kitchen_u",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Kitchen “Kitchen” has fewer than two 20 A small-appliance circuits.",
+      "elementIds": [
+        "Kitchen_u"
+      ],
+      "levelId": "u"
+    }
+  ],
+  "fixture:bedroom-window-on-distant-wing": [
+    {
+      "id": "electrical.panel.absent",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "No electrical panel in this house. Place a 100–200 A panel before circuiting devices.",
+      "elementIds": [],
+      "levelId": "ground"
+    },
+    {
+      "id": "electrical.receptacle.spacing.bedroom",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “bedroom” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "bedroom"
+      ],
+      "levelId": "ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "ground",
+          "roomId": "bedroom"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.nolight.bedroom",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “bedroom” has no lighting outlet.",
+      "elementIds": [
+        "bedroom"
+      ],
+      "levelId": "ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.bedroom",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “bedroom” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "bedroom",
+        "bedroom-entry"
+      ],
+      "levelId": "ground"
+    },
+    {
+      "id": "electrical.smoke.bedroom.bedroom",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Bedroom “bedroom” has no smoke detector.",
+      "elementIds": [
+        "bedroom"
+      ],
+      "levelId": "ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.co.level.ground",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ground has no carbon monoxide detector.",
+      "elementIds": [
+        "bedroom"
+      ],
+      "levelId": "ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "ground"
+        }
+      }
+    }
+  ],
+  "fixture:setback-upper-floor-without-roof": [
+    {
+      "id": "electrical.panel.absent",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "No electrical panel in this house. Place a 100–200 A panel before circuiting devices.",
+      "elementIds": [],
+      "levelId": "ground"
+    },
+    {
+      "id": "electrical.receptacle.spacing.upper-study",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Room “upper-study” has wall space more than 1.80 m from a receptacle (NEC 210.52).",
+      "suggestion": "Add receptacles so no wall walk is farther than about 1.8 m from one.",
+      "elementIds": [
+        "upper-study"
+      ],
+      "levelId": "upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "upper",
+          "roomId": "upper-study"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.nolight.lower-living",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “lower-living” has no lighting outlet.",
+      "elementIds": [
+        "lower-living"
+      ],
+      "levelId": "ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.nolight.lower-stair",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “lower-stair” has no lighting outlet.",
+      "elementIds": [
+        "lower-stair"
+      ],
+      "levelId": "ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.nolight.upper-stair",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “upper-stair” has no lighting outlet.",
+      "elementIds": [
+        "upper-stair"
+      ],
+      "levelId": "upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "upper"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.upper-stair",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “upper-stair” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "upper-stair",
+        "upper-study-door"
+      ],
+      "levelId": "upper"
+    },
+    {
+      "id": "electrical.room.nolight.upper-study",
+      "systemId": "electrical",
+      "severity": "warning",
+      "message": "Room “upper-study” has no lighting outlet.",
+      "elementIds": [
+        "upper-study"
+      ],
+      "levelId": "upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "upper"
+        }
+      }
+    },
+    {
+      "id": "electrical.room.noswitch.upper-study",
+      "systemId": "electrical",
+      "severity": "info",
+      "message": "Room “upper-study” has no switch within 1.50 m of an entry door.",
+      "suggestion": "Place a switch within about 1.5 m of an entry.",
+      "elementIds": [
+        "upper-study",
+        "upper-study-door"
+      ],
+      "levelId": "upper"
+    },
+    {
+      "id": "electrical.co.level.ground",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Ground has no carbon monoxide detector.",
+      "elementIds": [
+        "lower-living",
+        "lower-stair"
+      ],
+      "levelId": "ground",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "ground"
+        }
+      }
+    },
+    {
+      "id": "electrical.co.level.upper",
+      "systemId": "electrical",
+      "severity": "error",
+      "message": "Upper has no carbon monoxide detector.",
+      "elementIds": [
+        "upper-stair",
+        "upper-study"
+      ],
+      "levelId": "upper",
+      "fix": {
+        "type": "electrical.autoPlace",
+        "payload": {
+          "levelId": "upper"
+        }
+      }
+    }
+  ]
+}

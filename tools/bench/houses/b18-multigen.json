@@ -1,0 +1,1611 @@
+{
+  "schemaVersion": 1,
+  "id": "house_9ae4ba083f",
+  "name": "Untitled house",
+  "levels": [
+    {
+      "id": "lvl_36c2c2d617",
+      "name": "Ground",
+      "elevationMm": 0,
+      "heightMm": 2700,
+      "order": 0
+    },
+    {
+      "id": "lvl_9d2f8a1c",
+      "name": "Upper",
+      "elevationMm": 2700,
+      "heightMm": 2700,
+      "order": 1
+    }
+  ],
+  "elements": {
+    "g_w_n": {
+      "id": "g_w_n",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "kind": "wall",
+      "a": {
+        "x": 0,
+        "y": 0
+      },
+      "b": {
+        "x": 12000,
+        "y": 0
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "external"
+    },
+    "g_w_e": {
+      "id": "g_w_e",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "kind": "wall",
+      "a": {
+        "x": 12000,
+        "y": 0
+      },
+      "b": {
+        "x": 12000,
+        "y": 10000
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "external"
+    },
+    "g_w_w": {
+      "id": "g_w_w",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "kind": "wall",
+      "a": {
+        "x": 0,
+        "y": 10000
+      },
+      "b": {
+        "x": 0,
+        "y": 0
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "external"
+    },
+    "g_w_s": {
+      "id": "g_w_s",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "kind": "wall",
+      "a": {
+        "x": 12000,
+        "y": 10000
+      },
+      "b": {
+        "x": 0,
+        "y": 10000
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "external"
+    },
+    "g_w_suite": {
+      "id": "g_w_suite",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "kind": "wall",
+      "a": {
+        "x": 5000,
+        "y": 0
+      },
+      "b": {
+        "x": 5000,
+        "y": 10000
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "g_w_kitchen": {
+      "id": "g_w_kitchen",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "kind": "wall",
+      "a": {
+        "x": 0,
+        "y": 6500
+      },
+      "b": {
+        "x": 5000,
+        "y": 6500
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "g_w_stair_w": {
+      "id": "g_w_stair_w",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "kind": "wall",
+      "a": {
+        "x": 9000,
+        "y": 0
+      },
+      "b": {
+        "x": 9000,
+        "y": 3500
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "external"
+    },
+    "g_w_bath": {
+      "id": "g_w_bath",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "kind": "wall",
+      "a": {
+        "x": 0,
+        "y": 4000
+      },
+      "b": {
+        "x": 5000,
+        "y": 4000
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "g_w_stair_e": {
+      "id": "g_w_stair_e",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "kind": "wall",
+      "a": {
+        "x": 11000,
+        "y": 0
+      },
+      "b": {
+        "x": 11000,
+        "y": 3500
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "external"
+    },
+    "g_w_stair_s": {
+      "id": "g_w_stair_s",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "kind": "wall",
+      "a": {
+        "x": 9000,
+        "y": 3500
+      },
+      "b": {
+        "x": 11000,
+        "y": 3500
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "external"
+    },
+    "g_w_common": {
+      "id": "g_w_common",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "kind": "wall",
+      "a": {
+        "x": 5000,
+        "y": 6500
+      },
+      "b": {
+        "x": 9000,
+        "y": 6500
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "u_w_n": {
+      "id": "u_w_n",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "kind": "wall",
+      "a": {
+        "x": 0,
+        "y": 0
+      },
+      "b": {
+        "x": 12000,
+        "y": 0
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "external"
+    },
+    "u_w_s": {
+      "id": "u_w_s",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "kind": "wall",
+      "a": {
+        "x": 12000,
+        "y": 10000
+      },
+      "b": {
+        "x": 0,
+        "y": 10000
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "external"
+    },
+    "u_w_e": {
+      "id": "u_w_e",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "kind": "wall",
+      "a": {
+        "x": 12000,
+        "y": 0
+      },
+      "b": {
+        "x": 12000,
+        "y": 10000
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "external"
+    },
+    "u_w_w": {
+      "id": "u_w_w",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "kind": "wall",
+      "a": {
+        "x": 0,
+        "y": 10000
+      },
+      "b": {
+        "x": 0,
+        "y": 0
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "external"
+    },
+    "u_w_b1": {
+      "id": "u_w_b1",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "kind": "wall",
+      "a": {
+        "x": 4000,
+        "y": 0
+      },
+      "b": {
+        "x": 4000,
+        "y": 4500
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "u_w_b2": {
+      "id": "u_w_b2",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "kind": "wall",
+      "a": {
+        "x": 8000,
+        "y": 0
+      },
+      "b": {
+        "x": 8000,
+        "y": 4500
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "u_w_stair_w": {
+      "id": "u_w_stair_w",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "kind": "wall",
+      "a": {
+        "x": 9000,
+        "y": 4500
+      },
+      "b": {
+        "x": 9000,
+        "y": 8000
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "external"
+    },
+    "u_w_stair_e": {
+      "id": "u_w_stair_e",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "kind": "wall",
+      "a": {
+        "x": 11000,
+        "y": 4500
+      },
+      "b": {
+        "x": 11000,
+        "y": 8000
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "external"
+    },
+    "u_w_stair_s": {
+      "id": "u_w_stair_s",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "kind": "wall",
+      "a": {
+        "x": 9000,
+        "y": 8000
+      },
+      "b": {
+        "x": 11000,
+        "y": 8000
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "external"
+    },
+    "u_w_bath_w": {
+      "id": "u_w_bath_w",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "kind": "wall",
+      "a": {
+        "x": 7000,
+        "y": 4500
+      },
+      "b": {
+        "x": 7000,
+        "y": 6500
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "external"
+    },
+    "u_w_bath_s": {
+      "id": "u_w_bath_s",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "kind": "wall",
+      "a": {
+        "x": 7000,
+        "y": 6500
+      },
+      "b": {
+        "x": 9000,
+        "y": 6500
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "external"
+    },
+    "u_w_bath_e": {
+      "id": "u_w_bath_e",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "kind": "wall",
+      "a": {
+        "x": 9000,
+        "y": 4500
+      },
+      "b": {
+        "x": 9000,
+        "y": 6500
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "external"
+    },
+    "u_w_lounge": {
+      "id": "u_w_lounge",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "kind": "wall",
+      "a": {
+        "x": 0,
+        "y": 6500
+      },
+      "b": {
+        "x": 7000,
+        "y": 6500
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "g_suite_bed": {
+      "id": "g_suite_bed",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Suite bedroom",
+      "kind": "room",
+      "polygon": [
+        {
+          "x": 200,
+          "y": 200
+        },
+        {
+          "x": 4800,
+          "y": 200
+        },
+        {
+          "x": 4800,
+          "y": 3800
+        },
+        {
+          "x": 200,
+          "y": 3800
+        }
+      ],
+      "roomType": "bedroom"
+    },
+    "g_suite_bath": {
+      "id": "g_suite_bath",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Suite bathroom",
+      "kind": "room",
+      "polygon": [
+        {
+          "x": 200,
+          "y": 4200
+        },
+        {
+          "x": 4800,
+          "y": 4200
+        },
+        {
+          "x": 4800,
+          "y": 6300
+        },
+        {
+          "x": 200,
+          "y": 6300
+        }
+      ],
+      "roomType": "bathroom"
+    },
+    "g_stair": {
+      "id": "g_stair",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Main stair",
+      "kind": "room",
+      "polygon": [
+        {
+          "x": 9000,
+          "y": 200
+        },
+        {
+          "x": 10800,
+          "y": 200
+        },
+        {
+          "x": 10800,
+          "y": 3300
+        },
+        {
+          "x": 9000,
+          "y": 3300
+        }
+      ],
+      "roomType": "stair"
+    },
+    "g_suite_kitchen": {
+      "id": "g_suite_kitchen",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Suite kitchenette",
+      "kind": "room",
+      "polygon": [
+        {
+          "x": 200,
+          "y": 6700
+        },
+        {
+          "x": 4800,
+          "y": 6700
+        },
+        {
+          "x": 4800,
+          "y": 9800
+        },
+        {
+          "x": 200,
+          "y": 9800
+        }
+      ],
+      "roomType": "kitchen"
+    },
+    "g_living": {
+      "id": "g_living",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Living room",
+      "kind": "room",
+      "polygon": [
+        {
+          "x": 5200,
+          "y": 200
+        },
+        {
+          "x": 8800,
+          "y": 200
+        },
+        {
+          "x": 8800,
+          "y": 6300
+        },
+        {
+          "x": 5200,
+          "y": 6300
+        }
+      ],
+      "roomType": "living"
+    },
+    "g_dining": {
+      "id": "g_dining",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Dining and family kitchen",
+      "kind": "room",
+      "polygon": [
+        {
+          "x": 5200,
+          "y": 6700
+        },
+        {
+          "x": 8800,
+          "y": 6700
+        },
+        {
+          "x": 8800,
+          "y": 9800
+        },
+        {
+          "x": 5200,
+          "y": 9800
+        }
+      ],
+      "roomType": "dining"
+    },
+    "u_bed1": {
+      "id": "u_bed1",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "name": "Bedroom 1",
+      "kind": "room",
+      "polygon": [
+        {
+          "x": 200,
+          "y": 200
+        },
+        {
+          "x": 3800,
+          "y": 200
+        },
+        {
+          "x": 3800,
+          "y": 4300
+        },
+        {
+          "x": 200,
+          "y": 4300
+        }
+      ],
+      "roomType": "bedroom"
+    },
+    "u_bed2": {
+      "id": "u_bed2",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "name": "Bedroom 2",
+      "kind": "room",
+      "polygon": [
+        {
+          "x": 4200,
+          "y": 200
+        },
+        {
+          "x": 7800,
+          "y": 200
+        },
+        {
+          "x": 7800,
+          "y": 4300
+        },
+        {
+          "x": 4200,
+          "y": 4300
+        }
+      ],
+      "roomType": "bedroom"
+    },
+    "u_bed3": {
+      "id": "u_bed3",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "name": "Bedroom 3",
+      "kind": "room",
+      "polygon": [
+        {
+          "x": 8200,
+          "y": 200
+        },
+        {
+          "x": 11800,
+          "y": 200
+        },
+        {
+          "x": 11800,
+          "y": 4300
+        },
+        {
+          "x": 8200,
+          "y": 4300
+        }
+      ],
+      "roomType": "bedroom"
+    },
+    "u_stair": {
+      "id": "u_stair",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "name": "Main stair",
+      "kind": "room",
+      "polygon": [
+        {
+          "x": 9000,
+          "y": 200
+        },
+        {
+          "x": 10800,
+          "y": 200
+        },
+        {
+          "x": 10800,
+          "y": 3300
+        },
+        {
+          "x": 9000,
+          "y": 3300
+        }
+      ],
+      "roomType": "stair"
+    },
+    "g_entry": {
+      "id": "g_entry",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "hostId": "g_w_s",
+      "kind": "door",
+      "wallId": "g_w_s",
+      "offsetMm": 4000,
+      "widthMm": 1000,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "single"
+    },
+    "g_suite_entry": {
+      "id": "g_suite_entry",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "hostId": "g_w_w",
+      "kind": "door",
+      "wallId": "g_w_w",
+      "offsetMm": 5000,
+      "widthMm": 900,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "single"
+    },
+    "g_bed_door": {
+      "id": "g_bed_door",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "hostId": "g_w_bath",
+      "kind": "door",
+      "wallId": "g_w_bath",
+      "offsetMm": 2500,
+      "widthMm": 810,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "single"
+    },
+    "g_bath_door": {
+      "id": "g_bath_door",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "hostId": "g_w_kitchen",
+      "kind": "door",
+      "wallId": "g_w_kitchen",
+      "offsetMm": 2500,
+      "widthMm": 810,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "single"
+    },
+    "u_stair_door": {
+      "id": "u_stair_door",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "hostId": "u_w_stair_w",
+      "kind": "door",
+      "wallId": "u_w_stair_w",
+      "offsetMm": 1500,
+      "widthMm": 810,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "single"
+    },
+    "g_stair_door": {
+      "id": "g_stair_door",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "hostId": "g_w_stair_w",
+      "kind": "door",
+      "wallId": "g_w_stair_w",
+      "offsetMm": 1500,
+      "widthMm": 810,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "single"
+    },
+    "u_bed1_door": {
+      "id": "u_bed1_door",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "hostId": "u_w_b1",
+      "kind": "door",
+      "wallId": "u_w_b1",
+      "offsetMm": 2500,
+      "widthMm": 810,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "single"
+    },
+    "u_bed2_door": {
+      "id": "u_bed2_door",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "hostId": "u_w_b2",
+      "kind": "door",
+      "wallId": "u_w_b2",
+      "offsetMm": 2500,
+      "widthMm": 810,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "single"
+    },
+    "g_suite_bed_win": {
+      "id": "g_suite_bed_win",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "hostId": "g_w_w",
+      "kind": "window",
+      "wallId": "g_w_w",
+      "offsetMm": 7500,
+      "widthMm": 1200,
+      "heightMm": 1200,
+      "sillHeightMm": 600
+    },
+    "g_living_win": {
+      "id": "g_living_win",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "hostId": "g_w_n",
+      "kind": "window",
+      "wallId": "g_w_n",
+      "offsetMm": 3500,
+      "widthMm": 2400,
+      "heightMm": 1200,
+      "sillHeightMm": 600
+    },
+    "g_dining_win": {
+      "id": "g_dining_win",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "hostId": "g_w_s",
+      "kind": "window",
+      "wallId": "g_w_s",
+      "offsetMm": 8500,
+      "widthMm": 1800,
+      "heightMm": 1200,
+      "sillHeightMm": 600
+    },
+    "g_suite_kitchen_win": {
+      "id": "g_suite_kitchen_win",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "hostId": "g_w_s",
+      "kind": "window",
+      "wallId": "g_w_s",
+      "offsetMm": 3500,
+      "widthMm": 1200,
+      "heightMm": 1200,
+      "sillHeightMm": 600
+    },
+    "u_bed1_win": {
+      "id": "u_bed1_win",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "hostId": "u_w_n",
+      "kind": "window",
+      "wallId": "u_w_n",
+      "offsetMm": 1800,
+      "widthMm": 1800,
+      "heightMm": 1200,
+      "sillHeightMm": 600
+    },
+    "u_bed2_win": {
+      "id": "u_bed2_win",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "hostId": "u_w_n",
+      "kind": "window",
+      "wallId": "u_w_n",
+      "offsetMm": 5800,
+      "widthMm": 1800,
+      "heightMm": 1200,
+      "sillHeightMm": 600
+    },
+    "u_bed3_win": {
+      "id": "u_bed3_win",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "hostId": "u_w_n",
+      "kind": "window",
+      "wallId": "u_w_n",
+      "offsetMm": 9800,
+      "widthMm": 1800,
+      "heightMm": 1200,
+      "sillHeightMm": 600
+    },
+    "u_lounge_win": {
+      "id": "u_lounge_win",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "hostId": "u_w_w",
+      "kind": "window",
+      "wallId": "u_w_w",
+      "offsetMm": 2500,
+      "widthMm": 1800,
+      "heightMm": 1200,
+      "sillHeightMm": 600
+    },
+    "g_co": {
+      "id": "g_co",
+      "systemId": "electrical",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Ground CO detector",
+      "kind": "electrical.device",
+      "deviceType": "co-detector",
+      "position": {
+        "x": 6000,
+        "y": 6200
+      },
+      "mountHeightMm": 2700,
+      "circuitId": "elcirc_089bd9d8d2",
+      "wattsOrVa": 5,
+      "label": "Ground CO detector"
+    },
+    "u_co": {
+      "id": "u_co",
+      "systemId": "electrical",
+      "levelId": "lvl_9d2f8a1c",
+      "name": "Upper CO detector",
+      "kind": "electrical.device",
+      "deviceType": "co-detector",
+      "position": {
+        "x": 6000,
+        "y": 6000
+      },
+      "mountHeightMm": 2700,
+      "circuitId": "elcirc_089bd9d8d2",
+      "wattsOrVa": 5,
+      "label": "Upper CO detector"
+    },
+    "main_panel": {
+      "id": "main_panel",
+      "systemId": "electrical",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Main electrical panel",
+      "kind": "electrical.panel",
+      "position": {
+        "x": 5200,
+        "y": 8800
+      },
+      "mainAmps": 200,
+      "spaces": 30
+    },
+    "smoke_2": {
+      "id": "smoke_2",
+      "systemId": "electrical",
+      "levelId": "lvl_9d2f8a1c",
+      "name": "Bedroom smoke detector",
+      "kind": "electrical.device",
+      "deviceType": "smoke-detector",
+      "position": {
+        "x": 10000,
+        "y": 2200
+      },
+      "mountHeightMm": 2700,
+      "circuitId": "elcirc_089bd9d8d2",
+      "wattsOrVa": 5,
+      "label": "Bedroom smoke detector"
+    },
+    "smoke_1": {
+      "id": "smoke_1",
+      "systemId": "electrical",
+      "levelId": "lvl_9d2f8a1c",
+      "name": "Bedroom smoke detector",
+      "kind": "electrical.device",
+      "deviceType": "smoke-detector",
+      "position": {
+        "x": 6000,
+        "y": 2200
+      },
+      "mountHeightMm": 2700,
+      "circuitId": "elcirc_089bd9d8d2",
+      "wattsOrVa": 5,
+      "label": "Bedroom smoke detector"
+    },
+    "smoke_3": {
+      "id": "smoke_3",
+      "systemId": "electrical",
+      "levelId": "lvl_9d2f8a1c",
+      "name": "Bedroom smoke detector",
+      "kind": "electrical.device",
+      "deviceType": "smoke-detector",
+      "position": {
+        "x": 2000,
+        "y": 2200
+      },
+      "mountHeightMm": 2700,
+      "circuitId": "elcirc_089bd9d8d2",
+      "wattsOrVa": 5,
+      "label": "Bedroom smoke detector"
+    },
+    "smoke_0": {
+      "id": "smoke_0",
+      "systemId": "electrical",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Bedroom smoke detector",
+      "kind": "electrical.device",
+      "deviceType": "smoke-detector",
+      "position": {
+        "x": 2500,
+        "y": 2000
+      },
+      "mountHeightMm": 2700,
+      "circuitId": "elcirc_089bd9d8d2",
+      "wattsOrVa": 5,
+      "label": "Bedroom smoke detector"
+    },
+    "u2_stair_w": {
+      "id": "u2_stair_w",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "kind": "wall",
+      "a": {
+        "x": 9000,
+        "y": 0
+      },
+      "b": {
+        "x": 9000,
+        "y": 3500
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "u2_stair_s": {
+      "id": "u2_stair_s",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "kind": "wall",
+      "a": {
+        "x": 9000,
+        "y": 3500
+      },
+      "b": {
+        "x": 11000,
+        "y": 3500
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "u2_stair_e": {
+      "id": "u2_stair_e",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "kind": "wall",
+      "a": {
+        "x": 11000,
+        "y": 0
+      },
+      "b": {
+        "x": 11000,
+        "y": 3500
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "partition"
+    },
+    "u2_stair_door": {
+      "id": "u2_stair_door",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "hostId": "u2_stair_w",
+      "kind": "door",
+      "wallId": "u2_stair_w",
+      "offsetMm": 1500,
+      "widthMm": 810,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "single"
+    },
+    "u_bed3_extdoor": {
+      "id": "u_bed3_extdoor",
+      "systemId": "architecture",
+      "levelId": "lvl_9d2f8a1c",
+      "hostId": "u_w_e",
+      "kind": "door",
+      "wallId": "u_w_e",
+      "offsetMm": 2200,
+      "widthMm": 810,
+      "heightMm": 2100,
+      "swing": "left",
+      "doorType": "single"
+    },
+    "hvac_eq_ce317add82": {
+      "id": "hvac_eq_ce317add82",
+      "systemId": "hvac",
+      "levelId": "lvl_9d2f8a1c",
+      "kind": "hvac.equipment",
+      "equipmentType": "exhaust-fan",
+      "position": {
+        "x": 8000,
+        "y": 5500
+      },
+      "rotation": 0,
+      "cfm": 80,
+      "elevationMm": 2620
+    },
+    "hvac_eq_52c9049b12": {
+      "id": "hvac_eq_52c9049b12",
+      "systemId": "hvac",
+      "levelId": "lvl_36c2c2d617",
+      "kind": "hvac.equipment",
+      "equipmentType": "exhaust-fan",
+      "position": {
+        "x": 2500,
+        "y": 5200
+      },
+      "rotation": 0,
+      "cfm": 80,
+      "elevationMm": 2620
+    },
+    "hvac_reg_e92309ce2d": {
+      "id": "hvac_reg_e92309ce2d",
+      "systemId": "hvac",
+      "levelId": "lvl_36c2c2d617",
+      "kind": "hvac.register",
+      "registerType": "return-wall",
+      "position": {
+        "x": 7000,
+        "y": 5000
+      },
+      "sizeMm": [
+        500,
+        250
+      ],
+      "cfmDesign": 100,
+      "roomId": "g_living",
+      "elevationMm": 200
+    },
+    "g_living_win2": {
+      "id": "g_living_win2",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "hostId": "g_w_e",
+      "kind": "window",
+      "wallId": "g_w_e",
+      "offsetMm": 3000,
+      "widthMm": 2400,
+      "heightMm": 1200,
+      "sillHeightMm": 600
+    },
+    "hvac_reg_53600821dc": {
+      "id": "hvac_reg_53600821dc",
+      "systemId": "hvac",
+      "levelId": "lvl_9d2f8a1c",
+      "kind": "hvac.register",
+      "registerType": "return-wall",
+      "position": {
+        "x": 6000,
+        "y": 8000
+      },
+      "sizeMm": [
+        500,
+        250
+      ],
+      "cfmDesign": 100,
+      "elevationMm": 200
+    },
+    "c_general": {
+      "id": "c_general",
+      "systemId": "electrical",
+      "levelId": "lvl_36c2c2d617",
+      "name": "General lighting and life safety",
+      "hostId": "main_panel",
+      "kind": "electrical.circuit",
+      "panelId": "main_panel",
+      "breakerAmps": 15,
+      "poles": 1,
+      "wireGauge": 14,
+      "protection": "none",
+      "label": "General lighting and life safety",
+      "slot": 1
+    },
+    "c_kitchen1": {
+      "id": "c_kitchen1",
+      "systemId": "electrical",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Kitchen small appliance 1",
+      "hostId": "main_panel",
+      "kind": "electrical.circuit",
+      "panelId": "main_panel",
+      "breakerAmps": 20,
+      "poles": 1,
+      "wireGauge": 12,
+      "protection": "none",
+      "label": "Kitchen small appliance 1",
+      "slot": 2
+    },
+    "c_kitchen2": {
+      "id": "c_kitchen2",
+      "systemId": "electrical",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Kitchen small appliance 2",
+      "hostId": "main_panel",
+      "kind": "electrical.circuit",
+      "panelId": "main_panel",
+      "breakerAmps": 20,
+      "poles": 1,
+      "wireGauge": 12,
+      "protection": "none",
+      "label": "Kitchen small appliance 2",
+      "slot": 4
+    },
+    "hvac_reg_eec01c750b": {
+      "id": "hvac_reg_eec01c750b",
+      "systemId": "hvac",
+      "levelId": "lvl_9d2f8a1c",
+      "name": "Bedroom 1 supply",
+      "tags": [
+        "auto"
+      ],
+      "kind": "hvac.register",
+      "registerType": "supply-floor",
+      "position": {
+        "x": 2575.2320478927777,
+        "y": 401.03984605892947
+      },
+      "sizeMm": [
+        300,
+        100
+      ],
+      "cfmDesign": 88,
+      "roomId": "u_bed1",
+      "elevationMm": 0
+    },
+    "hvac_reg_d592ce6bc8": {
+      "id": "hvac_reg_d592ce6bc8",
+      "systemId": "hvac",
+      "levelId": "lvl_9d2f8a1c",
+      "name": "Bedroom 1 supply",
+      "tags": [
+        "auto"
+      ],
+      "kind": "hvac.register",
+      "registerType": "supply-floor",
+      "position": {
+        "x": 2462.346757891005,
+        "y": 763.8854210646276
+      },
+      "sizeMm": [
+        300,
+        100
+      ],
+      "cfmDesign": 88,
+      "roomId": "u_bed1",
+      "elevationMm": 0
+    },
+    "hvac_reg_e4e6d06754": {
+      "id": "hvac_reg_e4e6d06754",
+      "systemId": "hvac",
+      "levelId": "lvl_9d2f8a1c",
+      "name": "Bedroom 2 supply",
+      "tags": [
+        "auto"
+      ],
+      "kind": "hvac.register",
+      "registerType": "supply-floor",
+      "position": {
+        "x": 6575.232047892778,
+        "y": 401.03984605892947
+      },
+      "sizeMm": [
+        300,
+        100
+      ],
+      "cfmDesign": 83,
+      "roomId": "u_bed2",
+      "elevationMm": 0
+    },
+    "hvac_reg_30450b33b4": {
+      "id": "hvac_reg_30450b33b4",
+      "systemId": "hvac",
+      "levelId": "lvl_9d2f8a1c",
+      "name": "Bedroom 2 supply",
+      "tags": [
+        "auto"
+      ],
+      "kind": "hvac.register",
+      "registerType": "supply-floor",
+      "position": {
+        "x": 6462.346757891005,
+        "y": 763.8854210646276
+      },
+      "sizeMm": [
+        300,
+        100
+      ],
+      "cfmDesign": 83,
+      "roomId": "u_bed2",
+      "elevationMm": 0
+    },
+    "hvac_reg_c3b882c00a": {
+      "id": "hvac_reg_c3b882c00a",
+      "systemId": "hvac",
+      "levelId": "lvl_9d2f8a1c",
+      "name": "Bedroom 3 supply",
+      "tags": [
+        "auto"
+      ],
+      "kind": "hvac.register",
+      "registerType": "supply-floor",
+      "position": {
+        "x": 10575.232047892778,
+        "y": 401.03984605892947
+      },
+      "sizeMm": [
+        300,
+        100
+      ],
+      "cfmDesign": 88,
+      "roomId": "u_bed3",
+      "elevationMm": 0
+    },
+    "hvac_reg_c6608cedd2": {
+      "id": "hvac_reg_c6608cedd2",
+      "systemId": "hvac",
+      "levelId": "lvl_9d2f8a1c",
+      "name": "Bedroom 3 supply",
+      "tags": [
+        "auto"
+      ],
+      "kind": "hvac.register",
+      "registerType": "supply-floor",
+      "position": {
+        "x": 10462.346757891004,
+        "y": 763.8854210646276
+      },
+      "sizeMm": [
+        300,
+        100
+      ],
+      "cfmDesign": 88,
+      "roomId": "u_bed3",
+      "elevationMm": 0
+    },
+    "elcirc_9e805abb31": {
+      "id": "elcirc_9e805abb31",
+      "systemId": "electrical",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Kitchen small appliance 1",
+      "hostId": "main_panel",
+      "kind": "electrical.circuit",
+      "panelId": "main_panel",
+      "breakerAmps": 20,
+      "poles": 1,
+      "wireGauge": 12,
+      "protection": "gfci",
+      "label": "Kitchen small appliance 1",
+      "slot": 3
+    },
+    "elcirc_b5287121ae": {
+      "id": "elcirc_b5287121ae",
+      "systemId": "electrical",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Kitchen small appliance 2",
+      "hostId": "main_panel",
+      "kind": "electrical.circuit",
+      "panelId": "main_panel",
+      "breakerAmps": 20,
+      "poles": 1,
+      "wireGauge": 12,
+      "protection": "gfci",
+      "label": "Kitchen small appliance 2",
+      "slot": 5
+    },
+    "elcirc_089bd9d8d2": {
+      "id": "elcirc_089bd9d8d2",
+      "systemId": "electrical",
+      "levelId": "lvl_36c2c2d617",
+      "name": "General lighting 1",
+      "hostId": "main_panel",
+      "kind": "electrical.circuit",
+      "panelId": "main_panel",
+      "breakerAmps": 15,
+      "poles": 1,
+      "wireGauge": 14,
+      "protection": "afci",
+      "label": "General lighting 1",
+      "slot": 6
+    },
+    "hvac_reg_236b28c828": {
+      "id": "hvac_reg_236b28c828",
+      "systemId": "hvac",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Suite bedroom supply",
+      "tags": [
+        "auto"
+      ],
+      "kind": "hvac.register",
+      "registerType": "supply-floor",
+      "position": {
+        "x": 419.6644026631515,
+        "y": 1916.7865761065252
+      },
+      "sizeMm": [
+        300,
+        100
+      ],
+      "cfmDesign": 119,
+      "roomId": "g_suite_bed",
+      "elevationMm": 0
+    },
+    "hvac_reg_c05ca0df57": {
+      "id": "hvac_reg_c05ca0df57",
+      "systemId": "hvac",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Suite bedroom supply",
+      "tags": [
+        "auto"
+      ],
+      "kind": "hvac.register",
+      "registerType": "supply-floor",
+      "position": {
+        "x": 4389.225169173704,
+        "y": 282.52257347845125
+      },
+      "sizeMm": [
+        300,
+        100
+      ],
+      "cfmDesign": 119,
+      "roomId": "g_suite_bed",
+      "elevationMm": 0
+    },
+    "hvac_reg_ba4dc5a3b7": {
+      "id": "hvac_reg_ba4dc5a3b7",
+      "systemId": "hvac",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Suite bathroom supply",
+      "tags": [
+        "auto"
+      ],
+      "kind": "hvac.register",
+      "registerType": "supply-ceiling",
+      "position": {
+        "x": 620,
+        "y": 5250
+      },
+      "sizeMm": [
+        400,
+        200
+      ],
+      "cfmDesign": 79,
+      "roomId": "g_suite_bath",
+      "elevationMm": 2660
+    },
+    "hvac_reg_07a6d350c8": {
+      "id": "hvac_reg_07a6d350c8",
+      "systemId": "hvac",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Suite kitchenette supply",
+      "tags": [
+        "auto"
+      ],
+      "kind": "hvac.register",
+      "registerType": "supply-ceiling",
+      "position": {
+        "x": 2576.0390879738247,
+        "y": 9580.68403954193
+      },
+      "sizeMm": [
+        400,
+        200
+      ],
+      "cfmDesign": 91,
+      "roomId": "g_suite_kitchen",
+      "elevationMm": 2660
+    },
+    "hvac_reg_f76e4aa81f": {
+      "id": "hvac_reg_f76e4aa81f",
+      "systemId": "hvac",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Suite kitchenette supply",
+      "tags": [
+        "auto"
+      ],
+      "kind": "hvac.register",
+      "registerType": "supply-ceiling",
+      "position": {
+        "x": 2554.36016756919,
+        "y": 9201.302932460818
+      },
+      "sizeMm": [
+        400,
+        200
+      ],
+      "cfmDesign": 91,
+      "roomId": "g_suite_kitchen",
+      "elevationMm": 2660
+    },
+    "hvac_reg_78939cd8f4": {
+      "id": "hvac_reg_78939cd8f4",
+      "systemId": "hvac",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Living room supply",
+      "tags": [
+        "auto"
+      ],
+      "kind": "hvac.register",
+      "registerType": "supply-floor",
+      "position": {
+        "x": 8434.300559751611,
+        "y": 2439.8857949551084
+      },
+      "sizeMm": [
+        300,
+        100
+      ],
+      "cfmDesign": 104,
+      "roomId": "g_living",
+      "elevationMm": 0
+    },
+    "hvac_reg_9bf546d417": {
+      "id": "hvac_reg_9bf546d417",
+      "systemId": "hvac",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Living room supply",
+      "tags": [
+        "auto"
+      ],
+      "kind": "hvac.register",
+      "registerType": "supply-floor",
+      "position": {
+        "x": 8434.300559751611,
+        "y": 4060.1142050448907
+      },
+      "sizeMm": [
+        300,
+        100
+      ],
+      "cfmDesign": 104,
+      "roomId": "g_living",
+      "elevationMm": 0
+    },
+    "hvac_reg_e2896b25d9": {
+      "id": "hvac_reg_e2896b25d9",
+      "systemId": "hvac",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Dining and family kitchen supply",
+      "tags": [
+        "auto"
+      ],
+      "kind": "hvac.register",
+      "registerType": "supply-floor",
+      "position": {
+        "x": 7707.91383469928,
+        "y": 9626.499123026379
+      },
+      "sizeMm": [
+        300,
+        100
+      ],
+      "cfmDesign": 138,
+      "roomId": "g_dining",
+      "elevationMm": 0
+    },
+    "main_roof": {
+      "id": "main_roof",
+      "systemId": "architecture",
+      "levelId": "lvl_36c2c2d617",
+      "name": "Main gable roof",
+      "kind": "roof",
+      "polygon": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 12000,
+          "y": 0
+        },
+        {
+          "x": 12000,
+          "y": 10000
+        },
+        {
+          "x": 0,
+          "y": 10000
+        }
+      ],
+      "pitchDeg": 28,
+      "roofType": "gable"
+    }
+  },
+  "settings": {
+    "climate": "mixed",
+    "currency": "USD",
+    "units": "metric"
+  },
+  "createdAt": "2026-09-22T03:26:30.488Z",
+  "updatedAt": "2026-09-22T03:28:46.812Z"
+}

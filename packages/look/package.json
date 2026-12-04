@@ -1,0 +1,29 @@
+{
+  "name": "@hearth/look",
+  "version": "0.0.0",
+  "private": true,
+  "description": "How Hearth looks: what each finish is made of (colour, size of a tile, the picture and its relief, drawn on demand and with no file shipped), the materials built from them, how a face is laid with them, the quality tiers and the light path for a page drawn by the CPU, and the rules for dressing a room. One source for every renderer: three.js and nothing else, no React, nothing of the app.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./ids": "./src/ids.ts",
+    "./textures": "./src/textures/index.ts",
+    "./props": "./src/props/index.ts",
+    "./props/*": "./src/props/*.ts"
+  },
+  "scripts": {
+    "typecheck": "node ../../scripts/typecheck.mjs -p .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "idb-keyval": "^6.3.0",
+    "three": "^0.186.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.2",
+    "@types/three": "^0.186.0",
+    "vitest": "^5.0.0"
+  }
+}

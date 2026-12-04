@@ -1,0 +1,560 @@
+[
+ {
+  "house": "bench:b01-cottage",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.roof.support",
+  "severity": "error",
+  "subject": "roof_main",
+  "reason": "roof-outline-rederived"
+ },
+ {
+  "house": "bench:b02-family",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "u_n",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b02-family",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "u_e",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b02-family",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "u_s",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b02-family",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "u_w",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b02-family",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "g_n",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b02-family",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "g_e",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b02-family",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "g_w",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b02-family",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "g_s",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b02-family",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "g_part1",
+  "reason": "not-required-here"
+ },
+ {
+  "house": "bench:b02-family",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.opening",
+  "severity": "error",
+  "subject": "g_w",
+  "reason": "header-piece-not-bearing"
+ },
+ {
+  "house": "bench:b02-family",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.lateral.bracing",
+  "severity": "warning",
+  "subject": "g_w",
+  "reason": "bracing-line-not-measured"
+ },
+ {
+  "house": "bench:b03-ranch",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "wall_bed2_bed3",
+  "reason": "not-required-here"
+ },
+ {
+  "house": "bench:b03-ranch",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "wall_bath_south",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b03-ranch",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "wall_kitchen_south",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "w_north",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "w_east",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "w_south",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "w_west",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "w_pat_s",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "w_pat_n",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "w_pat_e",
+  "reason": "not-required-here"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "w_pat_w",
+  "reason": "not-required-here"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "w_part_nw",
+  "reason": "not-required-here"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "w_part_ne",
+  "reason": "not-required-here"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "w_part_sw",
+  "reason": "not-required-here"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "w_part_se",
+  "reason": "not-required-here"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "w_bath_w",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "w_bath_s",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "w_bed2_s",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.opening",
+  "severity": "error",
+  "subject": "w_west",
+  "reason": "header-piece-not-bearing"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.opening",
+  "severity": "error",
+  "subject": "w_pat_e",
+  "reason": "header-piece-not-bearing"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.lateral.bracing",
+  "severity": "warning",
+  "subject": "w_pat_s",
+  "reason": "bracing-line-not-measured"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.lateral.bracing",
+  "severity": "warning",
+  "subject": "w_pat_e",
+  "reason": "bracing-line-not-measured"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "struct.roof.support",
+  "severity": "error",
+  "subject": "roof_main",
+  "reason": "roof-span-on-covered-spaces"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "g_kitchen_s",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "g_bath_w",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "g_pantry_s",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.roof.support",
+  "severity": "error",
+  "subject": "roof_wraparound_porch",
+  "reason": "roof-outline-rederived"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "struct.floor.span",
+  "severity": "error",
+  "subject": "g_dining",
+  "reason": "bearing-search-on-building"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "struct.floor.span",
+  "severity": "error",
+  "subject": "g_kitchen",
+  "reason": "bearing-search-on-building"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "struct.floor.span",
+  "severity": "error",
+  "subject": "u0x0",
+  "reason": "bearing-search-on-building"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "struct.floor.span",
+  "severity": "error",
+  "subject": "u0x1",
+  "reason": "bearing-search-on-building"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "struct.floor.span",
+  "severity": "error",
+  "subject": "u0x2",
+  "reason": "bearing-search-on-building"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "struct.floor.span",
+  "severity": "error",
+  "subject": "u0x5",
+  "reason": "bearing-search-on-building"
+ },
+ {
+  "house": "bench:b18-multigen",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "g_w_n",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b18-multigen",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "g_w_e",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b18-multigen",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "g_w_w",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b18-multigen",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "g_w_s",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b18-multigen",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "g_w_stair_w",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b18-multigen",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "g_w_stair_e",
+  "reason": "not-required-here"
+ },
+ {
+  "house": "bench:b18-multigen",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "g_w_stair_s",
+  "reason": "not-required-here"
+ },
+ {
+  "house": "bench:b18-multigen",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "g_w_suite",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "bench:b18-multigen",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.lateral.bracing",
+  "severity": "warning",
+  "subject": "u_w_n",
+  "reason": "bracing-line-not-measured"
+ },
+ {
+  "house": "bench:b18-multigen",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "struct.floor.span",
+  "severity": "error",
+  "subject": "g_living",
+  "reason": "bearing-search-on-building"
+ },
+ {
+  "house": "bench:bulk-layout-garage",
+  "direction": "LOST",
+  "count": 2,
+  "code": "struct.roof.support",
+  "severity": "error",
+  "subject": "roof_main",
+  "reason": "roof-outline-rederived"
+ },
+ {
+  "house": "bench:edit-simple-bath",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.roof.support",
+  "severity": "error",
+  "subject": "roof_main",
+  "reason": "roof-outline-rederived"
+ },
+ {
+  "house": "sample:services",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "mid_g",
+  "reason": "flag-not-declared"
+ },
+ {
+  "house": "fixture:bedroom-window-on-distant-wing",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.wall.bearing.missing",
+  "severity": "error",
+  "subject": "long-exterior",
+  "reason": "not-required-here"
+ },
+ {
+  "house": "fixture:bedroom-window-on-distant-wing",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.roof.support",
+  "severity": "error",
+  "subject": "bedroom-roof",
+  "reason": "roof-outline-rederived"
+ },
+ {
+  "house": "fixture:setback-upper-floor-without-roof",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.floor.span",
+  "severity": "error",
+  "subject": "lower-living",
+  "reason": "room-not-in-building"
+ },
+ {
+  "house": "fixture:setback-upper-floor-without-roof",
+  "direction": "LOST",
+  "count": 1,
+  "code": "struct.roof.support",
+  "severity": "error",
+  "subject": "upper-roof",
+  "reason": "roof-outline-rederived"
+ }
+]

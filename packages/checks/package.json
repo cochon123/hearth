@@ -1,0 +1,28 @@
+{
+  "name": "@hearth/checks",
+  "version": "0.0.0",
+  "private": true,
+  "description": "What is wrong with a resolved building. Architecture first: the same findings today's architecture check reports, read from the building alone.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "node ../../scripts/typecheck.mjs -p .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@hearth/compiler": "workspace:*",
+    "@hearth/engine": "workspace:*",
+    "@hearth/quantities": "workspace:*",
+    "@hearth/rules": "workspace:*",
+    "@hearth/words": "workspace:*"
+  },
+  "devDependencies": {
+    "@hearth/model": "workspace:*",
+    "@types/node": "^22.20.2",
+    "vitest": "^5.0.0"
+  }
+}

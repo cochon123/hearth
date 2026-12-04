@@ -1,0 +1,27 @@
+{
+  "name": "@hearth/ai-loop",
+  "version": "0.0.0",
+  "private": true,
+  "description": "The AI loop's contract: what the studio and the AI say to each other (events and commands, app-owned ids, a provider's own handles kept apart as references), what a provider can do (capabilities), what a provider adapter is, the supervisor that admits, stops and orders turns whatever the provider, and the journal that records every turn event in order, with stores for it (a key-value store over IndexedDB here; files in the host that has a disk). No screen, no process spawning, no provider: those are adapters, in the hosts that can run them.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./testing": "./src/scripted.ts",
+    "./idb": "./src/kv-idb.ts"
+  },
+  "scripts": {
+    "typecheck": "node ../../scripts/typecheck.mjs -p .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@hearth/engine": "workspace:*",
+    "zod": "^4.6.5",
+    "idb-keyval": "^6.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.2",
+    "vitest": "^5.0.0"
+  }
+}

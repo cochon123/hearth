@@ -1,0 +1,996 @@
+{
+ "bench:b01-cottage": [],
+ "bench:b02-family": [
+  {
+   "id": "prun_d0936f39ba",
+   "levelId": "lvl_265d873b5c",
+   "trade": "water",
+   "points": [
+    {
+     "x": 4370,
+     "y": 8000
+    },
+    {
+     "x": 5270,
+     "y": 8000
+    },
+    {
+     "x": 5270,
+     "y": 1200
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "prun_6c466e10d5",
+   "levelId": "lvl_265d873b5c",
+   "trade": "water",
+   "points": [
+    {
+     "x": 4370,
+     "y": 8000
+    },
+    {
+     "x": 7070,
+     "y": 8000
+    },
+    {
+     "x": 7070,
+     "y": 6100
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "prun_fb1c86d760",
+   "levelId": "lvl_265d873b5c",
+   "trade": "water",
+   "points": [
+    {
+     "x": 4300,
+     "y": 8000
+    },
+    {
+     "x": 6800,
+     "y": 8000
+    },
+    {
+     "x": 6800,
+     "y": 6800
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "prun_c92dee557f",
+   "levelId": "lvl_265d873b5c",
+   "trade": "water",
+   "points": [
+    {
+     "x": 4300,
+     "y": 8000
+    },
+    {
+     "x": 8050,
+     "y": 8000
+    },
+    {
+     "x": 8050,
+     "y": 7100
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "prun_31eb7b8588",
+   "levelId": "lvl_upper",
+   "trade": "water",
+   "points": [
+    {
+     "x": 4370,
+     "y": 8000
+    },
+    {
+     "x": 7070,
+     "y": 8000
+    },
+    {
+     "x": 7070,
+     "y": 5600
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "prun_54fbe39a56",
+   "levelId": "lvl_upper",
+   "trade": "water",
+   "points": [
+    {
+     "x": 4300,
+     "y": 8000
+    },
+    {
+     "x": 6800,
+     "y": 8000
+    },
+    {
+     "x": 6800,
+     "y": 6500
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "prun_73f42d8c1a",
+   "levelId": "lvl_upper",
+   "trade": "water",
+   "points": [
+    {
+     "x": 4370,
+     "y": 8000
+    },
+    {
+     "x": 4370,
+     "y": 6500
+    },
+    {
+     "x": 6870,
+     "y": 6500
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "prun_845887980d",
+   "levelId": "lvl_upper",
+   "trade": "water",
+   "points": [
+    {
+     "x": 4300,
+     "y": 8000
+    },
+    {
+     "x": 4300,
+     "y": 6800
+    },
+    {
+     "x": 7050,
+     "y": 6800
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "prun_1dfdbe8bfd",
+   "levelId": "lvl_upper",
+   "trade": "water",
+   "points": [
+    {
+     "x": 4370,
+     "y": 8000
+    },
+    {
+     "x": 7120,
+     "y": 8000
+    },
+    {
+     "x": 7120,
+     "y": 6800
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "prun_ce0617614d",
+   "levelId": "lvl_265d873b5c",
+   "trade": "water",
+   "points": [
+    {
+     "x": 4370,
+     "y": 8000
+    },
+    {
+     "x": 5270,
+     "y": 8000
+    },
+    {
+     "x": 5270,
+     "y": 6600
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  }
+ ],
+ "bench:b03-ranch": [
+  {
+   "id": "elwire_434c589b99",
+   "levelId": "lvl_f6c0e217d1",
+   "trade": "power",
+   "points": [
+    {
+     "x": 14000,
+     "y": 9000
+    },
+    {
+     "x": 8800,
+     "y": 9000
+    },
+    {
+     "x": 8800,
+     "y": 0
+    },
+    {
+     "x": 8800,
+     "y": 2150
+    },
+    {
+     "x": 5200,
+     "y": 2150
+    },
+    {
+     "x": 4000,
+     "y": 2150
+    },
+    {
+     "x": 4000,
+     "y": 4150
+    },
+    {
+     "x": 4000,
+     "y": 6050
+    },
+    {
+     "x": 0,
+     "y": 6050
+    },
+    {
+     "x": 0,
+     "y": 6100
+    },
+    {
+     "x": 0,
+     "y": 4150
+    },
+    {
+     "x": 0,
+     "y": 8300
+    },
+    {
+     "x": 0,
+     "y": 10000
+    },
+    {
+     "x": 2000,
+     "y": 10000
+    }
+   ],
+   "depthMm": 0,
+   "widthMm": null,
+   "terminals": [
+    {
+     "x": 2000,
+     "y": 10000
+    },
+    {
+     "x": 0,
+     "y": 8300
+    },
+    {
+     "x": 4000,
+     "y": 4150
+    },
+    {
+     "x": 4000,
+     "y": 6050
+    },
+    {
+     "x": 0,
+     "y": 6100
+    },
+    {
+     "x": 0,
+     "y": 4150
+    },
+    {
+     "x": 5200,
+     "y": 2150
+    },
+    {
+     "x": 8800,
+     "y": 0
+    }
+   ],
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "elwire_7aae4e33e0",
+   "levelId": "lvl_f6c0e217d1",
+   "trade": "power",
+   "points": [
+    {
+     "x": 14000,
+     "y": 9000
+    },
+    {
+     "x": 14000,
+     "y": 9650
+    },
+    {
+     "x": 14000,
+     "y": 10000
+    },
+    {
+     "x": 10500,
+     "y": 10000
+    },
+    {
+     "x": 6900,
+     "y": 10000
+    },
+    {
+     "x": 6900,
+     "y": 4500
+    },
+    {
+     "x": 5200,
+     "y": 4500
+    },
+    {
+     "x": 8000,
+     "y": 4500
+    },
+    {
+     "x": 8000,
+     "y": 4000
+    },
+    {
+     "x": 8000,
+     "y": 4025
+    },
+    {
+     "x": 11200,
+     "y": 4025
+    },
+    {
+     "x": 11200,
+     "y": 2150
+    },
+    {
+     "x": 11200,
+     "y": 3300
+    },
+    {
+     "x": 2000,
+     "y": 3300
+    }
+   ],
+   "depthMm": 0,
+   "widthMm": null,
+   "terminals": [
+    {
+     "x": 8000,
+     "y": 4000
+    },
+    {
+     "x": 10500,
+     "y": 10000
+    },
+    {
+     "x": 6900,
+     "y": 10000
+    },
+    {
+     "x": 5200,
+     "y": 4500
+    },
+    {
+     "x": 2000,
+     "y": 3300
+    },
+    {
+     "x": 14000,
+     "y": 9650
+    },
+    {
+     "x": 11200,
+     "y": 2150
+    },
+    {
+     "x": 11200,
+     "y": 4025
+    }
+   ],
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "elwire_8e8959de79",
+   "levelId": "lvl_f6c0e217d1",
+   "trade": "power",
+   "points": [
+    {
+     "x": 14000,
+     "y": 9000
+    },
+    {
+     "x": 10800,
+     "y": 9000
+    },
+    {
+     "x": 10800,
+     "y": 7950
+    },
+    {
+     "x": 10800,
+     "y": 6100
+    },
+    {
+     "x": 10800,
+     "y": 4250
+    },
+    {
+     "x": 10800,
+     "y": 4000
+    },
+    {
+     "x": 9150,
+     "y": 4000
+    },
+    {
+     "x": 11200,
+     "y": 4000
+    },
+    {
+     "x": 11200,
+     "y": 275
+    },
+    {
+     "x": 11200,
+     "y": 8050
+    },
+    {
+     "x": 5200,
+     "y": 8050
+    }
+   ],
+   "depthMm": 0,
+   "widthMm": null,
+   "terminals": [
+    {
+     "x": 11200,
+     "y": 275
+    },
+    {
+     "x": 9150,
+     "y": 4000
+    },
+    {
+     "x": 10800,
+     "y": 6100
+    },
+    {
+     "x": 5200,
+     "y": 8050
+    },
+    {
+     "x": 10800,
+     "y": 4250
+    },
+    {
+     "x": 10800,
+     "y": 7950
+    }
+   ],
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "elwire_1e15ee079e",
+   "levelId": "lvl_f6c0e217d1",
+   "trade": "power",
+   "points": [
+    {
+     "x": 14000,
+     "y": 9000
+    },
+    {
+     "x": 6600,
+     "y": 9000
+    },
+    {
+     "x": 6600,
+     "y": 1500
+    },
+    {
+     "x": 6600,
+     "y": 700
+    },
+    {
+     "x": 7000,
+     "y": 700
+    }
+   ],
+   "depthMm": 0,
+   "widthMm": null,
+   "terminals": [
+    {
+     "x": 6600,
+     "y": 1500
+    },
+    {
+     "x": 7000,
+     "y": 700
+    }
+   ],
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "prun_5ca4168b78",
+   "levelId": "lvl_f6c0e217d1",
+   "trade": "water",
+   "points": [
+    {
+     "x": 12570,
+     "y": 8500
+    },
+    {
+     "x": 6070,
+     "y": 8500
+    },
+    {
+     "x": 6070,
+     "y": 1300
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "prun_49575c3689",
+   "levelId": "lvl_f6c0e217d1",
+   "trade": "water",
+   "points": [
+    {
+     "x": 12570,
+     "y": 8500
+    },
+    {
+     "x": 6070,
+     "y": 8500
+    },
+    {
+     "x": 6070,
+     "y": 2000
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "prun_f93051c1be",
+   "levelId": "lvl_f6c0e217d1",
+   "trade": "water",
+   "points": [
+    {
+     "x": 12570,
+     "y": 8500
+    },
+    {
+     "x": 6070,
+     "y": 8500
+    },
+    {
+     "x": 6070,
+     "y": 200
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  }
+ ],
+ "bench:b09-courtyard": [],
+ "bench:b11-farmhouse": [
+  {
+   "id": "prun_df15fd15c7",
+   "levelId": "lvl_bd8c313006",
+   "trade": "drain",
+   "points": [
+    {
+     "x": 3500,
+     "y": 800
+    },
+    {
+     "x": 14500,
+     "y": 800
+    },
+    {
+     "x": 14500,
+     "y": 8500
+    }
+   ],
+   "depthMm": 50,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "prun_d699ef833b",
+   "levelId": "lvl_up_4bed",
+   "trade": "drain",
+   "points": [
+    {
+     "x": 7000,
+     "y": 5200
+    },
+    {
+     "x": 7090,
+     "y": 5200
+    },
+    {
+     "x": 14500,
+     "y": 5200
+    },
+    {
+     "x": 14500,
+     "y": 8500
+    }
+   ],
+   "depthMm": 75,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "prun_de4400817e",
+   "levelId": "lvl_up_4bed",
+   "trade": "drain",
+   "points": [
+    {
+     "x": 8500,
+     "y": 5200
+    },
+    {
+     "x": 14500,
+     "y": 5200
+    },
+    {
+     "x": 14500,
+     "y": 8500
+    }
+   ],
+   "depthMm": 38,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "prun_dfd15bfb26",
+   "levelId": "lvl_up_4bed",
+   "trade": "drain",
+   "points": [
+    {
+     "x": 8500,
+     "y": 6500
+    },
+    {
+     "x": 8500,
+     "y": 6410
+    },
+    {
+     "x": 14500,
+     "y": 6410
+    },
+    {
+     "x": 14500,
+     "y": 8500
+    }
+   ],
+   "depthMm": 38,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "prun_4aad835d08",
+   "levelId": "lvl_bd8c313006",
+   "trade": "water",
+   "points": [
+    {
+     "x": 14500,
+     "y": 6500
+    },
+    {
+     "x": 14500,
+     "y": 800
+    },
+    {
+     "x": 3500,
+     "y": 800
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": [
+    "outside"
+   ]
+  },
+  {
+   "id": "prun_5031e49f37",
+   "levelId": "lvl_up_4bed",
+   "trade": "water",
+   "points": [
+    {
+     "x": 14570,
+     "y": 6500
+    },
+    {
+     "x": 7070,
+     "y": 6500
+    },
+    {
+     "x": 7070,
+     "y": 5200
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": []
+  },
+  {
+   "id": "prun_0568280dd5",
+   "levelId": "lvl_up_4bed",
+   "trade": "water",
+   "points": [
+    {
+     "x": 14500,
+     "y": 6500
+    },
+    {
+     "x": 14500,
+     "y": 5200
+    },
+    {
+     "x": 8500,
+     "y": 5200
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": []
+  },
+  {
+   "id": "prun_8eecf9d2d4",
+   "levelId": "lvl_up_4bed",
+   "trade": "water",
+   "points": [
+    {
+     "x": 14570,
+     "y": 6500
+    },
+    {
+     "x": 8570,
+     "y": 6500
+    },
+    {
+     "x": 8570,
+     "y": 5200
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": []
+  },
+  {
+   "id": "prun_eb66c347ce",
+   "levelId": "lvl_up_4bed",
+   "trade": "water",
+   "points": [
+    {
+     "x": 14500,
+     "y": 6500
+    },
+    {
+     "x": 8500,
+     "y": 6500
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": []
+  },
+  {
+   "id": "prun_77853f4b8d",
+   "levelId": "lvl_up_4bed",
+   "trade": "water",
+   "points": [
+    {
+     "x": 14570,
+     "y": 6500
+    },
+    {
+     "x": 8570,
+     "y": 6500
+    }
+   ],
+   "depthMm": 12.7,
+   "widthMm": null,
+   "terminals": null,
+   "was": [
+    "outside"
+   ],
+   "clears": []
+  }
+ ],
+ "bench:b12-tiny": [],
+ "bench:b18-multigen": [],
+ "bench:bulk-layout-garage": [],
+ "bench:edit-simple-bath": [],
+ "bench:finishes-walkthrough-coloured": [],
+ "sample:two-storey": [],
+ "sample:not-a-square": [],
+ "sample:sample": [],
+ "sample:default": [],
+ "sample:services": [],
+ "fixture:bedroom-window-on-distant-wing": [],
+ "fixture:setback-upper-floor-without-roof": []
+}

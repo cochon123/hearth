@@ -1,0 +1,65 @@
+appId: ai.hearth.desktop
+productName: Hearth
+copyright: Hearth
+asar: true
+npmRebuild: false
+nodeGypRebuild: false
+afterPack: desktop/scripts/windows-upgrade-paths.mjs
+directories:
+  output: release
+extraMetadata:
+  main: desktop/dist/main.cjs
+  dependencies: {}
+  devDependencies: {}
+files:
+  - desktop/dist/*.cjs
+  - package.json
+  - "!**/node_modules/**"
+  - "!desktop/dist/**/*.map"
+extraResources:
+  # The built studio: static files the app serves itself.
+  - from: desktop/dist/studio
+    to: studio
+    filter:
+      - "**/*"
+  - from: desktop/dist/hearth-daemon.cjs
+    to: hearth-daemon.cjs
+  - from: public/hearth-logo.png
+    to: hearth-logo.png
+# Installed copies check this public feed for new versions. The source repo is
+# private; this repo only holds installers and the latest*.yml update files.
+publish:
+  provider: github
+  owner: cochon123
+  repo: hearth-releases
+  releaseType: release
+win:
+  target:
+    - nsis
+  icon: public/hearth-logo.png
+  artifactName: Hearth-Setup-${version}.${ext}
+nsis:
+  include: desktop/windows-installer.nsh
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+linux:
+  target:
+    - AppImage
+    - deb
+  category: Graphics
+  icon: public/hearth-logo.png
+  artifactName: Hearth-${version}-${arch}.${ext}
+  maintainer: Hearth <hearth@localhost>
+  executableName: hearth
+  desktop:
+    entry:
+      PrefersNonDefaultGPU: "true"
+mac:
+  target:
+    - dmg
+    - zip
+  category: public.app-category.graphics-design
+  icon: public/hearth-logo.png
+  artifactName: Hearth-${version}-${arch}.${ext}
+  notarize: true

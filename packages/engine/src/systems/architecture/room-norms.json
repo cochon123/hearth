@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "homes": 42703,
+  "sources": [
+    {
+      "name": "ResPlan",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/m-agour/ResPlan",
+      "homes": 16317
+    },
+    {
+      "name": "Swiss Dwellings",
+      "license": "CC BY 4.0",
+      "url": "https://zenodo.org/records/7788422",
+      "homes": 26386
+    }
+  ],
+  "rooms": {
+    "bedroom": {
+      "samples": 99538,
+      "areaM2": {
+        "low": 6.36,
+        "typical": 15.33,
+        "high": 39.49
+      },
+      "clearWidthM": {
+        "low": 2.13,
+        "typical": 3.52,
+        "high": 5.52
+      },
+      "elongation": {
+        "low": 1.0,
+        "typical": 1.27,
+        "high": 2.32
+      }
+    },
+    "bathroom": {
+      "samples": 79296,
+      "areaM2": {
+        "low": 1.16,
+        "typical": 4.1,
+        "high": 13.64
+      },
+      "clearWidthM": {
+        "low": 0.81,
+        "typical": 1.64,
+        "high": 2.9
+      }
+    },
+    "kitchen": {
+      "samples": 41939,
+      "areaM2": {
+        "low": 2.78,
+        "typical": 8.54,
+        "high": 27.85
+      },
+      "clearWidthM": {
+        "low": 1.22,
+        "typical": 2.48,
+        "high": 4.62
+      },
+      "elongation": {
+        "low": 1.0,
+        "typical": 1.37,
+        "high": 3.46
+      }
+    },
+    "living": {
+      "samples": 19776,
+      "areaM2": {
+        "low": 13.31,
+        "typical": 27.6,
+        "high": 55.23
+      },
+      "clearWidthM": {
+        "low": 2.85,
+        "typical": 4.06,
+        "high": 5.68
+      },
+      "elongation": {
+        "low": 1.01,
+        "typical": 1.58,
+        "high": 3.2
+      }
+    },
+    "dining": {
+      "samples": 787,
+      "areaM2": {
+        "low": 3.9,
+        "typical": 10.49,
+        "high": 35.87
+      },
+      "clearWidthM": {
+        "low": 1.54,
+        "typical": 2.75,
+        "high": 5.05
+      },
+      "elongation": {
+        "low": 1.01,
+        "typical": 1.31,
+        "high": 2.72
+      }
+    },
+    "hall": {
+      "samples": 31773,
+      "clearWidthM": {
+        "low": 0.89,
+        "typical": 1.78,
+        "high": 3.48
+      }
+    }
+  }
+}

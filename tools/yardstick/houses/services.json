@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "id": "house",
+  "name": "Test",
+  "levels": [
+    {
+      "id": "g",
+      "name": "Ground",
+      "elevationMm": 0,
+      "heightMm": 2700,
+      "order": 0
+    },
+    {
+      "id": "u",
+      "name": "Upper",
+      "elevationMm": 2700,
+      "heightMm": 2700,
+      "order": 1
+    }
+  ],
+  "elements": {
+    "n_g": {
+      "id": "n_g",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "g",
+      "a": {
+        "x": 0,
+        "y": 0
+      },
+      "b": {
+        "x": 8000,
+        "y": 0
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "e_g": {
+      "id": "e_g",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "g",
+      "a": {
+        "x": 8000,
+        "y": 0
+      },
+      "b": {
+        "x": 8000,
+        "y": 6000
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "s_g": {
+      "id": "s_g",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "g",
+      "a": {
+        "x": 8000,
+        "y": 6000
+      },
+      "b": {
+        "x": 0,
+        "y": 6000
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "w_g": {
+      "id": "w_g",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "g",
+      "a": {
+        "x": 0,
+        "y": 6000
+      },
+      "b": {
+        "x": 0,
+        "y": 0
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "mid_g": {
+      "id": "mid_g",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "g",
+      "a": {
+        "x": 4000,
+        "y": 0
+      },
+      "b": {
+        "x": 4000,
+        "y": 6000
+      },
+      "thicknessMm": 100,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "internal"
+    },
+    "Living_g": {
+      "id": "Living_g",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "g",
+      "name": "Living",
+      "roomType": "living",
+      "polygon": [
+        {
+          "x": 100,
+          "y": 100
+        },
+        {
+          "x": 3950,
+          "y": 100
+        },
+        {
+          "x": 3950,
+          "y": 5900
+        },
+        {
+          "x": 100,
+          "y": 5900
+        }
+      ]
+    },
+    "Stair_g": {
+      "id": "Stair_g",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "g",
+      "name": "Stair",
+      "roomType": "stair",
+      "polygon": [
+        {
+          "x": 4050,
+          "y": 100
+        },
+        {
+          "x": 5500,
+          "y": 100
+        },
+        {
+          "x": 5500,
+          "y": 3000
+        },
+        {
+          "x": 4050,
+          "y": 3000
+        }
+      ]
+    },
+    "Hall_g": {
+      "id": "Hall_g",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "g",
+      "name": "Hall",
+      "roomType": "hall",
+      "polygon": [
+        {
+          "x": 5500,
+          "y": 100
+        },
+        {
+          "x": 7900,
+          "y": 100
+        },
+        {
+          "x": 7900,
+          "y": 3000
+        },
+        {
+          "x": 5500,
+          "y": 3000
+        }
+      ]
+    },
+    "Kitchen_g": {
+      "id": "Kitchen_g",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "g",
+      "name": "Kitchen",
+      "roomType": "kitchen",
+      "polygon": [
+        {
+          "x": 4050,
+          "y": 3000
+        },
+        {
+          "x": 7900,
+          "y": 3000
+        },
+        {
+          "x": 7900,
+          "y": 5900
+        },
+        {
+          "x": 4050,
+          "y": 5900
+        }
+      ]
+    },
+    "n_u": {
+      "id": "n_u",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "u",
+      "a": {
+        "x": 0,
+        "y": 0
+      },
+      "b": {
+        "x": 8000,
+        "y": 0
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "e_u": {
+      "id": "e_u",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "u",
+      "a": {
+        "x": 8000,
+        "y": 0
+      },
+      "b": {
+        "x": 8000,
+        "y": 6000
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "s_u": {
+      "id": "s_u",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "u",
+      "a": {
+        "x": 8000,
+        "y": 6000
+      },
+      "b": {
+        "x": 0,
+        "y": 6000
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "w_u": {
+      "id": "w_u",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "u",
+      "a": {
+        "x": 0,
+        "y": 6000
+      },
+      "b": {
+        "x": 0,
+        "y": 0
+      },
+      "thicknessMm": 200,
+      "heightMm": 2700,
+      "isLoadBearing": true,
+      "wallRole": "external"
+    },
+    "mid_u": {
+      "id": "mid_u",
+      "kind": "wall",
+      "systemId": "architecture",
+      "levelId": "u",
+      "a": {
+        "x": 4000,
+        "y": 0
+      },
+      "b": {
+        "x": 4000,
+        "y": 6000
+      },
+      "thicknessMm": 100,
+      "heightMm": 2700,
+      "isLoadBearing": false,
+      "wallRole": "internal"
+    },
+    "Living_u": {
+      "id": "Living_u",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "u",
+      "name": "Living",
+      "roomType": "living",
+      "polygon": [
+        {
+          "x": 100,
+          "y": 100
+        },
+        {
+          "x": 3950,
+          "y": 100
+        },
+        {
+          "x": 3950,
+          "y": 5900
+        },
+        {
+          "x": 100,
+          "y": 5900
+        }
+      ]
+    },
+    "Stair_u": {
+      "id": "Stair_u",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "u",
+      "name": "Stair",
+      "roomType": "stair",
+      "polygon": [
+        {
+          "x": 4050,
+          "y": 100
+        },
+        {
+          "x": 5500,
+          "y": 100
+        },
+        {
+          "x": 5500,
+          "y": 3000
+        },
+        {
+          "x": 4050,
+          "y": 3000
+        }
+      ]
+    },
+    "Hall_u": {
+      "id": "Hall_u",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "u",
+      "name": "Hall",
+      "roomType": "hall",
+      "polygon": [
+        {
+          "x": 5500,
+          "y": 100
+        },
+        {
+          "x": 7900,
+          "y": 100
+        },
+        {
+          "x": 7900,
+          "y": 3000
+        },
+        {
+          "x": 5500,
+          "y": 3000
+        }
+      ]
+    },
+    "Kitchen_u": {
+      "id": "Kitchen_u",
+      "kind": "room",
+      "systemId": "architecture",
+      "levelId": "u",
+      "name": "Kitchen",
+      "roomType": "kitchen",
+      "polygon": [
+        {
+          "x": 4050,
+          "y": 3000
+        },
+        {
+          "x": 7900,
+          "y": 3000
+        },
+        {
+          "x": 7900,
+          "y": 5900
+        },
+        {
+          "x": 4050,
+          "y": 5900
+        }
+      ]
+    }
+  },
+  "settings": {
+    "climate": "mixed"
+  },
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

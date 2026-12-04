@@ -1,0 +1,23 @@
+{
+  "rule": "no-raw-button",
+  "state": "on",
+  "files": {
+    "src/editor/chat/AgentSession.isolation.test.tsx": {
+      "8b0827fc1cfcb224": 1
+    },
+    "src/editor/chat/composer/ComposerPromptEditor.test.tsx": {
+      "340fcbf0624bc5c6": 1
+    },
+    "src/editor/painted-model.test.tsx": {
+      "0e6b0d762ee9b5c3": 1,
+      "8c9b2f3d781db9f7": 1
+    },
+    "src/editor/panels/IntentBar.test.tsx": {
+      "b9133a7dacc33ea6": 1
+    },
+    "src/explore/qa/Study.tsx": {
+      "241a60382e50f81a": 1,
+      "2898b406e52b59b9": 1
+    }
+  }
+}

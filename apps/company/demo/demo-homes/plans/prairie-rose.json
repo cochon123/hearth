@@ -1,0 +1,5731 @@
+{
+  "slug": "prairie-rose",
+  "name": "The Prairie Rose",
+  "summary": "A spacious three-bedroom home with a private primary suite and an open great room.",
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "areaSqft": 1536,
+  "sortOrder": 1,
+  "house": {
+    "schemaVersion": 1,
+    "id": "house_prairie-rose",
+    "name": "The Prairie Rose",
+    "description": "A three-bedroom home with a generous central great room and a private primary suite.",
+    "levels": [
+      {
+        "id": "ground",
+        "name": "Ground",
+        "elevationMm": 0,
+        "heightMm": 2438.4,
+        "order": 0
+      }
+    ],
+    "elements": {
+      "north": {
+        "id": "north",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "north",
+        "kind": "wall",
+        "a": {
+          "x": 82.55,
+          "y": 82.55
+        },
+        "b": {
+          "x": 14547.85,
+          "y": 82.55
+        },
+        "thicknessMm": 165.1,
+        "heightMm": 2438.4,
+        "isLoadBearing": true,
+        "wallRole": "external"
+      },
+      "east": {
+        "id": "east",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "east",
+        "kind": "wall",
+        "a": {
+          "x": 14547.85,
+          "y": 82.55
+        },
+        "b": {
+          "x": 14547.85,
+          "y": 9671.05
+        },
+        "thicknessMm": 165.1,
+        "heightMm": 2438.4,
+        "isLoadBearing": true,
+        "wallRole": "external"
+      },
+      "south": {
+        "id": "south",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "south",
+        "kind": "wall",
+        "a": {
+          "x": 82.55,
+          "y": 9671.05
+        },
+        "b": {
+          "x": 14547.85,
+          "y": 9671.05
+        },
+        "thicknessMm": 165.1,
+        "heightMm": 2438.4,
+        "isLoadBearing": true,
+        "wallRole": "external"
+      },
+      "west": {
+        "id": "west",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "west",
+        "kind": "wall",
+        "a": {
+          "x": 82.55,
+          "y": 9671.05
+        },
+        "b": {
+          "x": 82.55,
+          "y": 82.55
+        },
+        "thicknessMm": 165.1,
+        "heightMm": 2438.4,
+        "isLoadBearing": true,
+        "wallRole": "external"
+      },
+      "primary_e": {
+        "id": "primary_e",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "primary_e",
+        "kind": "wall",
+        "a": {
+          "x": 4301.595833333334,
+          "y": 82.55
+        },
+        "b": {
+          "x": 4301.595833333334,
+          "y": 7273.925
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "primary_s": {
+        "id": "primary_s",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "primary_s",
+        "kind": "wall",
+        "a": {
+          "x": 82.55,
+          "y": 4277.518749999999
+        },
+        "b": {
+          "x": 4301.595833333334,
+          "y": 4277.518749999999
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": true,
+        "wallRole": "internal"
+      },
+      "suite_split": {
+        "id": "suite_split",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "suite_split",
+        "kind": "wall",
+        "a": {
+          "x": 2493.4333333333334,
+          "y": 4277.518749999999
+        },
+        "b": {
+          "x": 2493.4333333333334,
+          "y": 7273.925
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "closet_s": {
+        "id": "closet_s",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "closet_s",
+        "kind": "wall",
+        "a": {
+          "x": 2493.4333333333334,
+          "y": 6375.003125
+        },
+        "b": {
+          "x": 4301.595833333334,
+          "y": 6375.003125
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "ensuite_s": {
+        "id": "ensuite_s",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "ensuite_s",
+        "kind": "wall",
+        "a": {
+          "x": 82.55,
+          "y": 7273.925
+        },
+        "b": {
+          "x": 2493.4333333333334,
+          "y": 7273.925
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "laundry_w": {
+        "id": "laundry_w",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "laundry_w",
+        "kind": "wall",
+        "a": {
+          "x": 8822.002083333333,
+          "y": 82.55
+        },
+        "b": {
+          "x": 8822.002083333333,
+          "y": 2479.675
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "laundry_s": {
+        "id": "laundry_s",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "laundry_s",
+        "kind": "wall",
+        "a": {
+          "x": 8822.002083333333,
+          "y": 2479.675
+        },
+        "b": {
+          "x": 10931.525,
+          "y": 2479.675
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": true,
+        "wallRole": "internal"
+      },
+      "laundry_e": {
+        "id": "laundry_e",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "laundry_e",
+        "kind": "wall",
+        "a": {
+          "x": 10931.525,
+          "y": 82.55
+        },
+        "b": {
+          "x": 10931.525,
+          "y": 2479.675
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "bed2_w": {
+        "id": "bed2_w",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "bed2_w",
+        "kind": "wall",
+        "a": {
+          "x": 11232.885416666666,
+          "y": 82.55
+        },
+        "b": {
+          "x": 11232.885416666666,
+          "y": 3378.596875
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "bed2_s": {
+        "id": "bed2_s",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "bed2_s",
+        "kind": "wall",
+        "a": {
+          "x": 11232.885416666666,
+          "y": 3378.596875
+        },
+        "b": {
+          "x": 14547.85,
+          "y": 3378.596875
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": true,
+        "wallRole": "internal"
+      },
+      "bed3_w": {
+        "id": "bed3_w",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "bed3_w",
+        "kind": "wall",
+        "a": {
+          "x": 11232.885416666666,
+          "y": 6375.003125
+        },
+        "b": {
+          "x": 11232.885416666666,
+          "y": 9671.05
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "bed3_n": {
+        "id": "bed3_n",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "bed3_n",
+        "kind": "wall",
+        "a": {
+          "x": 11232.885416666666,
+          "y": 6375.003125
+        },
+        "b": {
+          "x": 14547.85,
+          "y": 6375.003125
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "great_opening": {
+        "id": "great_opening",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "great_opening",
+        "kind": "wall",
+        "a": {
+          "x": 4301.595833333334,
+          "y": 4577.159375
+        },
+        "b": {
+          "x": 10328.804166666665,
+          "y": 4577.159375
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": true,
+        "wallRole": "internal"
+      },
+      "hall_entry": {
+        "id": "hall_entry",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "hall_entry",
+        "kind": "wall",
+        "a": {
+          "x": 11232.885416666666,
+          "y": 3378.596875
+        },
+        "b": {
+          "x": 11232.885416666666,
+          "y": 6375.003125
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "service_w": {
+        "id": "service_w",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "service_w",
+        "kind": "wall",
+        "a": {
+          "x": 12438.327083333334,
+          "y": 3378.596875
+        },
+        "b": {
+          "x": 12438.327083333334,
+          "y": 6375.003125
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "service_split": {
+        "id": "service_split",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "service_split",
+        "kind": "wall",
+        "a": {
+          "x": 12438.327083333334,
+          "y": 5176.440625
+        },
+        "b": {
+          "x": 14547.85,
+          "y": 5176.440625
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "bed2_closet_n": {
+        "id": "bed2_closet_n",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "bed2_closet_n",
+        "kind": "wall",
+        "a": {
+          "x": 13342.408333333333,
+          "y": 2479.675
+        },
+        "b": {
+          "x": 14547.85,
+          "y": 2479.675
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "bed2_closet_w": {
+        "id": "bed2_closet_w",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "bed2_closet_w",
+        "kind": "wall",
+        "a": {
+          "x": 13342.408333333333,
+          "y": 2479.675
+        },
+        "b": {
+          "x": 13342.408333333333,
+          "y": 3378.596875
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "bed3_closet_s": {
+        "id": "bed3_closet_s",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "bed3_closet_s",
+        "kind": "wall",
+        "a": {
+          "x": 13342.408333333333,
+          "y": 7273.925
+        },
+        "b": {
+          "x": 14547.85,
+          "y": 7273.925
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "bed3_closet_w": {
+        "id": "bed3_closet_w",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "bed3_closet_w",
+        "kind": "wall",
+        "a": {
+          "x": 13342.408333333333,
+          "y": 6375.003125
+        },
+        "b": {
+          "x": 13342.408333333333,
+          "y": 7273.925
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "coat_n": {
+        "id": "coat_n",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "coat_n",
+        "kind": "wall",
+        "a": {
+          "x": 5808.397916666666,
+          "y": 8772.128125
+        },
+        "b": {
+          "x": 7013.839583333334,
+          "y": 8772.128125
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "coat_w": {
+        "id": "coat_w",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "coat_w",
+        "kind": "wall",
+        "a": {
+          "x": 5808.397916666666,
+          "y": 8772.128125
+        },
+        "b": {
+          "x": 5808.397916666666,
+          "y": 9671.05
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "coat_e": {
+        "id": "coat_e",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "coat_e",
+        "kind": "wall",
+        "a": {
+          "x": 7013.839583333334,
+          "y": 8772.128125
+        },
+        "b": {
+          "x": 7013.839583333334,
+          "y": 9671.05
+        },
+        "thicknessMm": 114.3,
+        "heightMm": 2438.4,
+        "isLoadBearing": false,
+        "wallRole": "internal"
+      },
+      "primary": {
+        "id": "primary",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Primary bedroom",
+        "kind": "room",
+        "polygon": [
+          {
+            "x": 82.55,
+            "y": 82.55
+          },
+          {
+            "x": 4301.595833333334,
+            "y": 82.55
+          },
+          {
+            "x": 4301.595833333334,
+            "y": 4277.518749999999
+          },
+          {
+            "x": 82.55,
+            "y": 4277.518749999999
+          }
+        ],
+        "roomType": "bedroom"
+      },
+      "ensuite": {
+        "id": "ensuite",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Ensuite",
+        "kind": "room",
+        "polygon": [
+          {
+            "x": 82.55,
+            "y": 4277.518749999999
+          },
+          {
+            "x": 2493.4333333333334,
+            "y": 4277.518749999999
+          },
+          {
+            "x": 2493.4333333333334,
+            "y": 7273.925
+          },
+          {
+            "x": 82.55,
+            "y": 7273.925
+          }
+        ],
+        "roomType": "bathroom"
+      },
+      "wic": {
+        "id": "wic",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Walk-in closet",
+        "kind": "room",
+        "polygon": [
+          {
+            "x": 2493.4333333333334,
+            "y": 4277.518749999999
+          },
+          {
+            "x": 4301.595833333334,
+            "y": 4277.518749999999
+          },
+          {
+            "x": 4301.595833333334,
+            "y": 6375.003125
+          },
+          {
+            "x": 2493.4333333333334,
+            "y": 6375.003125
+          }
+        ],
+        "roomType": "closet"
+      },
+      "kitchen": {
+        "id": "kitchen",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Kitchen and dining",
+        "kind": "room",
+        "polygon": [
+          {
+            "x": 4301.595833333334,
+            "y": 82.55
+          },
+          {
+            "x": 8822.002083333333,
+            "y": 82.55
+          },
+          {
+            "x": 8822.002083333333,
+            "y": 2479.675
+          },
+          {
+            "x": 10931.525,
+            "y": 2479.675
+          },
+          {
+            "x": 10931.525,
+            "y": 82.55
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 82.55
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 4577.159375
+          },
+          {
+            "x": 4301.595833333334,
+            "y": 4577.159375
+          }
+        ],
+        "roomType": "kitchen"
+      },
+      "living": {
+        "id": "living",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Living and entry",
+        "kind": "room",
+        "polygon": [
+          {
+            "x": 82.55,
+            "y": 7273.925
+          },
+          {
+            "x": 4301.595833333334,
+            "y": 7273.925
+          },
+          {
+            "x": 4301.595833333334,
+            "y": 4577.159375
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 4577.159375
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 9671.05
+          },
+          {
+            "x": 7013.839583333334,
+            "y": 9671.05
+          },
+          {
+            "x": 7013.839583333334,
+            "y": 8772.128125
+          },
+          {
+            "x": 5808.397916666666,
+            "y": 8772.128125
+          },
+          {
+            "x": 5808.397916666666,
+            "y": 9671.05
+          },
+          {
+            "x": 82.55,
+            "y": 9671.05
+          }
+        ],
+        "roomType": "living"
+      },
+      "coat": {
+        "id": "coat",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Coat closet",
+        "kind": "room",
+        "polygon": [
+          {
+            "x": 5808.397916666666,
+            "y": 8772.128125
+          },
+          {
+            "x": 7013.839583333334,
+            "y": 8772.128125
+          },
+          {
+            "x": 7013.839583333334,
+            "y": 9671.05
+          },
+          {
+            "x": 5808.397916666666,
+            "y": 9671.05
+          }
+        ],
+        "roomType": "closet"
+      },
+      "laundry": {
+        "id": "laundry",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Laundry and mudroom",
+        "kind": "room",
+        "polygon": [
+          {
+            "x": 8822.002083333333,
+            "y": 82.55
+          },
+          {
+            "x": 10931.525,
+            "y": 82.55
+          },
+          {
+            "x": 10931.525,
+            "y": 2479.675
+          },
+          {
+            "x": 8822.002083333333,
+            "y": 2479.675
+          }
+        ],
+        "roomType": "laundry"
+      },
+      "bed2": {
+        "id": "bed2",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Bedroom 2",
+        "kind": "room",
+        "polygon": [
+          {
+            "x": 11232.885416666666,
+            "y": 82.55
+          },
+          {
+            "x": 14547.85,
+            "y": 82.55
+          },
+          {
+            "x": 14547.85,
+            "y": 2479.675
+          },
+          {
+            "x": 13342.408333333333,
+            "y": 2479.675
+          },
+          {
+            "x": 13342.408333333333,
+            "y": 3378.596875
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 3378.596875
+          }
+        ],
+        "roomType": "bedroom"
+      },
+      "bed2_closet": {
+        "id": "bed2_closet",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Bedroom 2 closet",
+        "kind": "room",
+        "polygon": [
+          {
+            "x": 13342.408333333333,
+            "y": 2479.675
+          },
+          {
+            "x": 14547.85,
+            "y": 2479.675
+          },
+          {
+            "x": 14547.85,
+            "y": 3378.596875
+          },
+          {
+            "x": 13342.408333333333,
+            "y": 3378.596875
+          }
+        ],
+        "roomType": "closet"
+      },
+      "bed3": {
+        "id": "bed3",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Bedroom 3",
+        "kind": "room",
+        "polygon": [
+          {
+            "x": 11232.885416666666,
+            "y": 6375.003125
+          },
+          {
+            "x": 13342.408333333333,
+            "y": 6375.003125
+          },
+          {
+            "x": 13342.408333333333,
+            "y": 7273.925
+          },
+          {
+            "x": 14547.85,
+            "y": 7273.925
+          },
+          {
+            "x": 14547.85,
+            "y": 9671.05
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 9671.05
+          }
+        ],
+        "roomType": "bedroom"
+      },
+      "bed3_closet": {
+        "id": "bed3_closet",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Bedroom 3 closet",
+        "kind": "room",
+        "polygon": [
+          {
+            "x": 13342.408333333333,
+            "y": 6375.003125
+          },
+          {
+            "x": 14547.85,
+            "y": 6375.003125
+          },
+          {
+            "x": 14547.85,
+            "y": 7273.925
+          },
+          {
+            "x": 13342.408333333333,
+            "y": 7273.925
+          }
+        ],
+        "roomType": "closet"
+      },
+      "hall": {
+        "id": "hall",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Bedroom hall",
+        "kind": "room",
+        "polygon": [
+          {
+            "x": 11232.885416666666,
+            "y": 3378.596875
+          },
+          {
+            "x": 12438.327083333334,
+            "y": 3378.596875
+          },
+          {
+            "x": 12438.327083333334,
+            "y": 6375.003125
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 6375.003125
+          }
+        ],
+        "roomType": "hall"
+      },
+      "bath": {
+        "id": "bath",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Main bathroom",
+        "kind": "room",
+        "polygon": [
+          {
+            "x": 12438.327083333334,
+            "y": 3378.596875
+          },
+          {
+            "x": 14547.85,
+            "y": 3378.596875
+          },
+          {
+            "x": 14547.85,
+            "y": 5176.440625
+          },
+          {
+            "x": 12438.327083333334,
+            "y": 5176.440625
+          }
+        ],
+        "roomType": "bathroom"
+      },
+      "mechanical": {
+        "id": "mechanical",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Mechanical room",
+        "kind": "room",
+        "polygon": [
+          {
+            "x": 12438.327083333334,
+            "y": 5176.440625
+          },
+          {
+            "x": 14547.85,
+            "y": 5176.440625
+          },
+          {
+            "x": 14547.85,
+            "y": 6375.003125
+          },
+          {
+            "x": 12438.327083333334,
+            "y": 6375.003125
+          }
+        ],
+        "roomType": "other"
+      },
+      "great_room_opening": {
+        "id": "great_room_opening",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Open great room",
+        "hostId": "great_opening",
+        "kind": "door",
+        "wallId": "great_opening",
+        "offsetMm": 304.8,
+        "widthMm": 4267.2,
+        "heightMm": 2032,
+        "swing": "left",
+        "doorType": "opening",
+        "lintel": {
+          "material": "lvl",
+          "depthMm": 370,
+          "bearingMm": 150
+        }
+      },
+      "hall_opening": {
+        "id": "hall_opening",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Open passage to bedrooms",
+        "hostId": "hall_entry",
+        "kind": "door",
+        "wallId": "hall_entry",
+        "offsetMm": 609.6,
+        "widthMm": 1828.8000000000002,
+        "heightMm": 2032,
+        "swing": "left",
+        "doorType": "opening"
+      },
+      "front": {
+        "id": "front",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Front door",
+        "hostId": "south",
+        "kind": "door",
+        "wallId": "south",
+        "offsetMm": 7620,
+        "widthMm": 914.4000000000001,
+        "heightMm": 2032,
+        "swing": "left",
+        "doorType": "single"
+      },
+      "back": {
+        "id": "back",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Back door",
+        "hostId": "north",
+        "kind": "door",
+        "wallId": "north",
+        "offsetMm": 9753.6,
+        "widthMm": 914.4000000000001,
+        "heightMm": 2032,
+        "swing": "left",
+        "doorType": "single"
+      },
+      "primary_door": {
+        "id": "primary_door",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Primary bedroom",
+        "hostId": "primary_e",
+        "kind": "door",
+        "wallId": "primary_e",
+        "offsetMm": 1524,
+        "widthMm": 914.4000000000001,
+        "heightMm": 2032,
+        "swing": "left",
+        "doorType": "single"
+      },
+      "ensuite_door": {
+        "id": "ensuite_door",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Ensuite",
+        "hostId": "primary_s",
+        "kind": "door",
+        "wallId": "primary_s",
+        "offsetMm": 304.8,
+        "widthMm": 812.9016,
+        "heightMm": 2032,
+        "swing": "left",
+        "doorType": "single"
+      },
+      "wic_door": {
+        "id": "wic_door",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Walk-in closet",
+        "hostId": "primary_s",
+        "kind": "door",
+        "wallId": "primary_s",
+        "offsetMm": 3048,
+        "widthMm": 812.9016,
+        "heightMm": 2032,
+        "swing": "left",
+        "doorType": "single"
+      },
+      "laundry_door": {
+        "id": "laundry_door",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Laundry",
+        "hostId": "laundry_s",
+        "kind": "door",
+        "wallId": "laundry_s",
+        "offsetMm": 609.6,
+        "widthMm": 914.4000000000001,
+        "heightMm": 2032,
+        "swing": "left",
+        "doorType": "single"
+      },
+      "bed2_door": {
+        "id": "bed2_door",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Bedroom 2",
+        "hostId": "bed2_s",
+        "kind": "door",
+        "wallId": "bed2_s",
+        "offsetMm": 152.4,
+        "widthMm": 812.9016,
+        "heightMm": 2032,
+        "swing": "right",
+        "doorType": "single"
+      },
+      "bed3_door": {
+        "id": "bed3_door",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Bedroom 3",
+        "hostId": "bed3_n",
+        "kind": "door",
+        "wallId": "bed3_n",
+        "offsetMm": 152.4,
+        "widthMm": 812.9016,
+        "heightMm": 2032,
+        "swing": "left",
+        "doorType": "single"
+      },
+      "bath_door": {
+        "id": "bath_door",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Main bathroom",
+        "hostId": "service_w",
+        "kind": "door",
+        "wallId": "service_w",
+        "offsetMm": 152.4,
+        "widthMm": 812.9016,
+        "heightMm": 2032,
+        "swing": "left",
+        "doorType": "single"
+      },
+      "mech_door": {
+        "id": "mech_door",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Mechanical room",
+        "hostId": "service_w",
+        "kind": "door",
+        "wallId": "service_w",
+        "offsetMm": 1981.2,
+        "widthMm": 812.9016,
+        "heightMm": 2032,
+        "swing": "right",
+        "doorType": "single"
+      },
+      "bed2_closet_door": {
+        "id": "bed2_closet_door",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Bedroom 2 closet",
+        "hostId": "bed2_closet_n",
+        "kind": "door",
+        "wallId": "bed2_closet_n",
+        "offsetMm": 152.4,
+        "widthMm": 812.9016,
+        "heightMm": 2032,
+        "swing": "left",
+        "doorType": "sliding"
+      },
+      "bed3_closet_door": {
+        "id": "bed3_closet_door",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Bedroom 3 closet",
+        "hostId": "bed3_closet_s",
+        "kind": "door",
+        "wallId": "bed3_closet_s",
+        "offsetMm": 152.4,
+        "widthMm": 812.9016,
+        "heightMm": 2032,
+        "swing": "left",
+        "doorType": "sliding"
+      },
+      "coat_door": {
+        "id": "coat_door",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Coat closet",
+        "hostId": "coat_n",
+        "kind": "door",
+        "wallId": "coat_n",
+        "offsetMm": 152.4,
+        "widthMm": 812.9016,
+        "heightMm": 2032,
+        "swing": "left",
+        "doorType": "sliding"
+      },
+      "primary_window": {
+        "id": "primary_window",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Primary bedroom window",
+        "hostId": "north",
+        "kind": "window",
+        "wallId": "north",
+        "offsetMm": 1219.2,
+        "widthMm": 1219.2,
+        "heightMm": 1219.2,
+        "sillHeightMm": 609.6,
+        "lintel": {
+          "material": "lvl",
+          "depthMm": 140,
+          "bearingMm": 150
+        }
+      },
+      "bed2_window": {
+        "id": "bed2_window",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Bedroom 2 window",
+        "hostId": "north",
+        "kind": "window",
+        "wallId": "north",
+        "offsetMm": 12192,
+        "widthMm": 1219.2,
+        "heightMm": 1219.2,
+        "sillHeightMm": 609.6,
+        "lintel": {
+          "material": "lvl",
+          "depthMm": 140,
+          "bearingMm": 150
+        }
+      },
+      "bed3_window": {
+        "id": "bed3_window",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Bedroom 3 window",
+        "hostId": "south",
+        "kind": "window",
+        "wallId": "south",
+        "offsetMm": 12192,
+        "widthMm": 1219.2,
+        "heightMm": 1219.2,
+        "sillHeightMm": 609.6,
+        "lintel": {
+          "material": "lvl",
+          "depthMm": 140,
+          "bearingMm": 150
+        }
+      },
+      "living_window": {
+        "id": "living_window",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Living window",
+        "hostId": "south",
+        "kind": "window",
+        "wallId": "south",
+        "offsetMm": 8839.2,
+        "widthMm": 1828.8000000000002,
+        "heightMm": 1219.2,
+        "sillHeightMm": 609.6,
+        "lintel": {
+          "material": "lvl",
+          "depthMm": 170,
+          "bearingMm": 150
+        }
+      },
+      "kitchen_window": {
+        "id": "kitchen_window",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Kitchen window",
+        "hostId": "north",
+        "kind": "window",
+        "wallId": "north",
+        "offsetMm": 6096,
+        "widthMm": 1219.2,
+        "heightMm": 914.4000000000001,
+        "sillHeightMm": 914.4000000000001,
+        "lintel": {
+          "material": "lvl",
+          "depthMm": 140,
+          "bearingMm": 150
+        }
+      },
+      "bed2_side_window": {
+        "id": "bed2_side_window",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Bedroom 2 side window",
+        "hostId": "east",
+        "kind": "window",
+        "wallId": "east",
+        "offsetMm": 304.8,
+        "widthMm": 914.4000000000001,
+        "heightMm": 1219.2,
+        "sillHeightMm": 609.6
+      },
+      "kitchen_window2": {
+        "id": "kitchen_window2",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Kitchen window east",
+        "hostId": "north",
+        "kind": "window",
+        "wallId": "north",
+        "offsetMm": 7620,
+        "widthMm": 914.4000000000001,
+        "heightMm": 914.4000000000001,
+        "sillHeightMm": 914.4000000000001
+      },
+      "living_west": {
+        "id": "living_west",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Living west window",
+        "hostId": "west",
+        "kind": "window",
+        "wallId": "west",
+        "offsetMm": 609.6,
+        "widthMm": 1219.2,
+        "heightMm": 1219.2,
+        "sillHeightMm": 609.6,
+        "lintel": {
+          "material": "lvl",
+          "depthMm": 140,
+          "bearingMm": 150
+        }
+      },
+      "living_south": {
+        "id": "living_south",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Living south window",
+        "hostId": "south",
+        "kind": "window",
+        "wallId": "south",
+        "offsetMm": 2438.4,
+        "widthMm": 1524,
+        "heightMm": 1219.2,
+        "sillHeightMm": 609.6,
+        "lintel": {
+          "material": "lvl",
+          "depthMm": 140,
+          "bearingMm": 150
+        }
+      },
+      "ensuite_window": {
+        "id": "ensuite_window",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Ensuite window",
+        "hostId": "west",
+        "kind": "window",
+        "wallId": "west",
+        "offsetMm": 3048,
+        "widthMm": 609.6,
+        "heightMm": 609.6,
+        "sillHeightMm": 1524
+      },
+      "bath_window": {
+        "id": "bath_window",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Bathroom window",
+        "hostId": "east",
+        "kind": "window",
+        "wallId": "east",
+        "offsetMm": 3657.6000000000004,
+        "widthMm": 609.6,
+        "heightMm": 609.6,
+        "sillHeightMm": 1524
+      },
+      "primary_bed": {
+        "id": "primary_bed",
+        "systemId": "furnishings",
+        "levelId": "ground",
+        "name": "Queen bed",
+        "kind": "furnishings.object",
+        "objectType": "bed-queen",
+        "position": {
+          "x": 1890.7125,
+          "y": 1580.753125
+        },
+        "rotation": 0,
+        "widthMm": 1600,
+        "depthMm": 2100,
+        "heightMm": 950,
+        "elevationMm": 0
+      },
+      "bed2_bed": {
+        "id": "bed2_bed",
+        "systemId": "furnishings",
+        "levelId": "ground",
+        "name": "Twin bed",
+        "kind": "furnishings.object",
+        "objectType": "bed-twin",
+        "position": {
+          "x": 12438.327083333334,
+          "y": 1281.1125
+        },
+        "rotation": 0,
+        "widthMm": 1000,
+        "depthMm": 2000,
+        "heightMm": 900,
+        "elevationMm": 0
+      },
+      "bed3_bed": {
+        "id": "bed3_bed",
+        "systemId": "furnishings",
+        "levelId": "ground",
+        "name": "Twin bed",
+        "kind": "furnishings.object",
+        "objectType": "bed-twin",
+        "position": {
+          "x": 12438.327083333334,
+          "y": 8472.487499999997
+        },
+        "rotation": 0,
+        "widthMm": 1000,
+        "depthMm": 2000,
+        "heightMm": 900,
+        "elevationMm": 0
+      },
+      "sofa": {
+        "id": "sofa",
+        "systemId": "furnishings",
+        "levelId": "ground",
+        "name": "Three-seat sofa",
+        "kind": "furnishings.object",
+        "objectType": "sofa-3",
+        "position": {
+          "x": 6712.479166666667,
+          "y": 6974.284375
+        },
+        "rotation": 0,
+        "widthMm": 2200,
+        "depthMm": 900,
+        "heightMm": 850,
+        "elevationMm": 0
+      },
+      "coffee": {
+        "id": "coffee",
+        "systemId": "furnishings",
+        "levelId": "ground",
+        "name": "Coffee table",
+        "kind": "furnishings.object",
+        "objectType": "coffee-table",
+        "position": {
+          "x": 6712.479166666667,
+          "y": 5775.721874999999
+        },
+        "rotation": 0,
+        "widthMm": 1200,
+        "depthMm": 600,
+        "heightMm": 420,
+        "elevationMm": 0
+      },
+      "dining_table": {
+        "id": "dining_table",
+        "systemId": "furnishings",
+        "levelId": "ground",
+        "name": "Dining table (6)",
+        "kind": "furnishings.object",
+        "objectType": "dining-table-6",
+        "position": {
+          "x": 9726.083333333332,
+          "y": 6075.3625
+        },
+        "rotation": 0,
+        "widthMm": 2000,
+        "depthMm": 1000,
+        "heightMm": 750,
+        "elevationMm": 0
+      },
+      "island": {
+        "id": "island",
+        "systemId": "furnishings",
+        "levelId": "ground",
+        "name": "Kitchen island",
+        "kind": "furnishings.object",
+        "objectType": "kitchen-island",
+        "position": {
+          "x": 6712.479166666667,
+          "y": 2779.315625
+        },
+        "rotation": 0,
+        "widthMm": 1800,
+        "depthMm": 900,
+        "heightMm": 900,
+        "elevationMm": 0
+      },
+      "fridge": {
+        "id": "fridge",
+        "systemId": "furnishings",
+        "levelId": "ground",
+        "name": "Refrigerator",
+        "kind": "furnishings.object",
+        "objectType": "refrigerator",
+        "position": {
+          "x": 4904.316666666667,
+          "y": 681.83125
+        },
+        "rotation": 0,
+        "widthMm": 900,
+        "depthMm": 700,
+        "heightMm": 1800,
+        "elevationMm": 0
+      },
+      "range": {
+        "id": "range",
+        "systemId": "furnishings",
+        "levelId": "ground",
+        "name": "Range",
+        "kind": "furnishings.object",
+        "objectType": "range",
+        "position": {
+          "x": 5808.397916666666,
+          "y": 681.83125
+        },
+        "rotation": 0,
+        "widthMm": 760,
+        "depthMm": 650,
+        "heightMm": 900,
+        "elevationMm": 0
+      },
+      "ensuite_shower": {
+        "id": "ensuite_shower",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Shower",
+        "kind": "plumbing.fixture",
+        "fixtureType": "shower",
+        "position": {
+          "x": 685.2708333333333,
+          "y": 6674.64375
+        },
+        "rotation": 0,
+        "dfu": 2,
+        "sfu": 1.5,
+        "hot": true,
+        "cold": true,
+        "heightMm": 2100,
+        "elevationMm": 0
+      },
+      "ensuite_toilet": {
+        "id": "ensuite_toilet",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Toilet",
+        "kind": "plumbing.fixture",
+        "fixtureType": "toilet",
+        "position": {
+          "x": 1890.7125,
+          "y": 6674.64375
+        },
+        "rotation": 0,
+        "dfu": 4,
+        "sfu": 3,
+        "hot": false,
+        "cold": true,
+        "heightMm": 400,
+        "elevationMm": 0
+      },
+      "ensuite_sink1": {
+        "id": "ensuite_sink1",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Lavatory",
+        "kind": "plumbing.fixture",
+        "fixtureType": "lavatory",
+        "position": {
+          "x": 1287.9916666666666,
+          "y": 5386.1890625
+        },
+        "rotation": 0,
+        "dfu": 1,
+        "sfu": 1,
+        "hot": true,
+        "cold": true,
+        "heightMm": 850,
+        "elevationMm": 0
+      },
+      "ensuite_sink2": {
+        "id": "ensuite_sink2",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Lavatory",
+        "kind": "plumbing.fixture",
+        "fixtureType": "lavatory",
+        "position": {
+          "x": 1890.7125,
+          "y": 5386.1890625
+        },
+        "rotation": 0,
+        "dfu": 1,
+        "sfu": 1,
+        "hot": true,
+        "cold": true,
+        "heightMm": 850,
+        "elevationMm": 0
+      },
+      "bath_tub": {
+        "id": "bath_tub",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Bathtub",
+        "kind": "plumbing.fixture",
+        "fixtureType": "bathtub",
+        "position": {
+          "x": 13493.088541666666,
+          "y": 3858.021875
+        },
+        "rotation": 90,
+        "dfu": 2,
+        "sfu": 4,
+        "hot": true,
+        "cold": true,
+        "heightMm": 600,
+        "elevationMm": 0
+      },
+      "bath_wc": {
+        "id": "bath_wc",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Toilet",
+        "kind": "plumbing.fixture",
+        "fixtureType": "toilet",
+        "position": {
+          "x": 14095.809375,
+          "y": 4726.9796875
+        },
+        "rotation": 90,
+        "dfu": 4,
+        "sfu": 3,
+        "hot": false,
+        "cold": true,
+        "heightMm": 400,
+        "elevationMm": 0
+      },
+      "bath_sink": {
+        "id": "bath_sink",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Lavatory",
+        "kind": "plumbing.fixture",
+        "fixtureType": "lavatory",
+        "position": {
+          "x": 13041.047916666666,
+          "y": 4726.9796875
+        },
+        "rotation": 90,
+        "dfu": 1,
+        "sfu": 1,
+        "hot": true,
+        "cold": true,
+        "heightMm": 850,
+        "elevationMm": 0
+      },
+      "kitchen_sink": {
+        "id": "kitchen_sink",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Kitchen sink",
+        "kind": "plumbing.fixture",
+        "fixtureType": "kitchen-sink",
+        "position": {
+          "x": 6712.479166666667,
+          "y": 591.9390625
+        },
+        "rotation": 0,
+        "dfu": 2,
+        "sfu": 1.5,
+        "hot": true,
+        "cold": true,
+        "heightMm": 900,
+        "elevationMm": 0
+      },
+      "washer": {
+        "id": "washer",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Washing machine",
+        "kind": "plumbing.fixture",
+        "fixtureType": "washing-machine",
+        "position": {
+          "x": 9274.042708333332,
+          "y": 681.83125
+        },
+        "rotation": 0,
+        "dfu": 2,
+        "sfu": 2,
+        "hot": true,
+        "cold": true,
+        "heightMm": 850,
+        "elevationMm": 0
+      },
+      "water_heater": {
+        "id": "water_heater",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Water heater",
+        "kind": "plumbing.fixture",
+        "fixtureType": "water-heater",
+        "position": {
+          "x": 14095.809375,
+          "y": 5476.08125
+        },
+        "rotation": 0,
+        "dfu": 0,
+        "sfu": 0,
+        "hot": true,
+        "cold": true,
+        "heightMm": 1400,
+        "elevationMm": 0
+      },
+      "roof": {
+        "id": "roof",
+        "systemId": "architecture",
+        "levelId": "ground",
+        "name": "Gable roof",
+        "kind": "roof",
+        "polygon": [
+          {
+            "x": 82.55,
+            "y": 82.55
+          },
+          {
+            "x": 14547.85,
+            "y": 82.55
+          },
+          {
+            "x": 14547.85,
+            "y": 9671.05
+          },
+          {
+            "x": 82.55,
+            "y": 9671.05
+          }
+        ],
+        "pitchDeg": 22.619864948040426,
+        "roofType": "gable"
+      },
+      "demo_service_0167": {
+        "id": "demo_service_0167",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Ensuite stack",
+        "kind": "plumbing.stack",
+        "position": {
+          "x": 2493.4333333333334,
+          "y": 5775.721875000001
+        },
+        "diameterMm": 100,
+        "servesLevelIds": [
+          "ground"
+        ],
+        "heightMm": 2438.4
+      },
+      "demo_service_0168": {
+        "id": "demo_service_0168",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Main bathroom stack",
+        "kind": "plumbing.stack",
+        "position": {
+          "x": 13493.088541666664,
+          "y": 3378.596875
+        },
+        "diameterMm": 100,
+        "servesLevelIds": [
+          "ground"
+        ],
+        "heightMm": 2438.4
+      },
+      "demo_service_0129": {
+        "id": "demo_service_0129",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Water service",
+        "kind": "plumbing.fixture",
+        "fixtureType": "water-service",
+        "position": {
+          "x": 14365.300000000001,
+          "y": 6676.08125
+        },
+        "rotation": 180,
+        "wallId": "east",
+        "offsetMm": 6593.53125,
+        "dfu": 0,
+        "sfu": 0,
+        "hot": false,
+        "cold": false,
+        "heightMm": 600,
+        "elevationMm": 0
+      },
+      "demo_service_0128": {
+        "id": "demo_service_0128",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Sewer connection",
+        "kind": "plumbing.fixture",
+        "fixtureType": "sewer-connection",
+        "position": {
+          "x": 15547.85,
+          "y": 5775.721875000001
+        },
+        "rotation": 0,
+        "dfu": 0,
+        "sfu": 0,
+        "hot": false,
+        "cold": false,
+        "heightMm": 100,
+        "elevationMm": 0
+      },
+      "demo_service_0148": {
+        "id": "demo_service_0148",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Drain · Kitchen sink",
+        "kind": "plumbing.run",
+        "runType": "drain",
+        "points": [
+          {
+            "x": 6712.479166666667,
+            "y": 591.9390625
+          },
+          {
+            "x": 6712.479166666667,
+            "y": 5775.721875000001
+          },
+          {
+            "x": 2493.4333333333334,
+            "y": 5775.721875000001
+          }
+        ],
+        "diameterMm": 50,
+        "material": "PVC",
+        "fromId": "kitchen_sink",
+        "toId": "demo_service_0167",
+        "slopePercent": 2,
+        "elevationMm": -120
+      },
+      "demo_service_0155": {
+        "id": "demo_service_0155",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Drain · Washing machine",
+        "kind": "plumbing.run",
+        "runType": "drain",
+        "points": [
+          {
+            "x": 9274.042708333332,
+            "y": 681.83125
+          },
+          {
+            "x": 9274.042708333332,
+            "y": 3378.596875
+          },
+          {
+            "x": 13493.088541666664,
+            "y": 3378.596875
+          }
+        ],
+        "diameterMm": 50,
+        "material": "PVC",
+        "fromId": "washer",
+        "toId": "demo_service_0168",
+        "slopePercent": 2,
+        "elevationMm": -120
+      },
+      "demo_service_0152": {
+        "id": "demo_service_0152",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Drain · Shower",
+        "kind": "plumbing.run",
+        "runType": "drain",
+        "points": [
+          {
+            "x": 685.2708333333333,
+            "y": 6674.64375
+          },
+          {
+            "x": 685.2708333333333,
+            "y": 5775.721875000001
+          },
+          {
+            "x": 1287.9916666666666,
+            "y": 5775.721875000001
+          }
+        ],
+        "diameterMm": 38,
+        "material": "PVC",
+        "fromId": "ensuite_shower",
+        "slopePercent": 2,
+        "elevationMm": -120
+      },
+      "demo_service_0153": {
+        "id": "demo_service_0153",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Drain · Toilet",
+        "kind": "plumbing.run",
+        "runType": "drain",
+        "points": [
+          {
+            "x": 14095.809375,
+            "y": 4726.9796875
+          },
+          {
+            "x": 14095.809375,
+            "y": 4426.9796875
+          }
+        ],
+        "diameterMm": 75,
+        "material": "PVC",
+        "fromId": "bath_wc",
+        "slopePercent": 2,
+        "elevationMm": -120
+      },
+      "demo_service_0133": {
+        "id": "demo_service_0133",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Branch drain · Main bathroom stack",
+        "kind": "plumbing.run",
+        "runType": "drain",
+        "points": [
+          {
+            "x": 14095.809375,
+            "y": 4426.9796875
+          },
+          {
+            "x": 14095.809375,
+            "y": 3378.596875
+          },
+          {
+            "x": 13493.088541666664,
+            "y": 3378.596875
+          }
+        ],
+        "diameterMm": 75,
+        "material": "PVC",
+        "toId": "demo_service_0168",
+        "slopePercent": 2,
+        "elevationMm": -126
+      },
+      "demo_service_0150": {
+        "id": "demo_service_0150",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Drain · Lavatory",
+        "kind": "plumbing.run",
+        "runType": "drain",
+        "points": [
+          {
+            "x": 13041.047916666666,
+            "y": 4726.9796875
+          },
+          {
+            "x": 14095.809375,
+            "y": 4726.9796875
+          },
+          {
+            "x": 14095.809375,
+            "y": 4426.9796875
+          }
+        ],
+        "diameterMm": 38,
+        "material": "PVC",
+        "fromId": "bath_sink",
+        "slopePercent": 2,
+        "elevationMm": -120
+      },
+      "demo_service_0130": {
+        "id": "demo_service_0130",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Branch drain · Ensuite stack",
+        "kind": "plumbing.run",
+        "runType": "drain",
+        "points": [
+          {
+            "x": 1287.9916666666666,
+            "y": 5775.721875000001
+          },
+          {
+            "x": 1590.7125,
+            "y": 5775.721875000001
+          }
+        ],
+        "diameterMm": 38,
+        "material": "PVC",
+        "slopePercent": 2,
+        "elevationMm": -150.03285416666665
+      },
+      "demo_service_0149": {
+        "id": "demo_service_0149",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Drain · Lavatory",
+        "kind": "plumbing.run",
+        "runType": "drain",
+        "points": [
+          {
+            "x": 1287.9916666666666,
+            "y": 5386.1890625
+          },
+          {
+            "x": 1287.9916666666666,
+            "y": 5775.721875000001
+          }
+        ],
+        "diameterMm": 38,
+        "material": "PVC",
+        "fromId": "ensuite_sink1",
+        "slopePercent": 2,
+        "elevationMm": -120
+      },
+      "demo_service_0132": {
+        "id": "demo_service_0132",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Branch drain · Ensuite stack",
+        "kind": "plumbing.run",
+        "runType": "drain",
+        "points": [
+          {
+            "x": 1890.7125,
+            "y": 5775.721875000001
+          },
+          {
+            "x": 2493.4333333333334,
+            "y": 5775.721875000001
+          }
+        ],
+        "diameterMm": 75,
+        "material": "PVC",
+        "toId": "demo_service_0167",
+        "slopePercent": 2,
+        "elevationMm": -162.08727083333332
+      },
+      "demo_service_0154": {
+        "id": "demo_service_0154",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Drain · Toilet",
+        "kind": "plumbing.run",
+        "runType": "drain",
+        "points": [
+          {
+            "x": 1890.7125,
+            "y": 6674.64375
+          },
+          {
+            "x": 1890.7125,
+            "y": 5775.721875000001
+          }
+        ],
+        "diameterMm": 75,
+        "material": "PVC",
+        "fromId": "ensuite_toilet",
+        "slopePercent": 2,
+        "elevationMm": -120
+      },
+      "demo_service_0131": {
+        "id": "demo_service_0131",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Branch drain · Ensuite stack",
+        "kind": "plumbing.run",
+        "runType": "drain",
+        "points": [
+          {
+            "x": 1590.7125,
+            "y": 5775.721875000001
+          },
+          {
+            "x": 1890.7125,
+            "y": 5775.721875000001
+          }
+        ],
+        "diameterMm": 50,
+        "material": "PVC",
+        "slopePercent": 2,
+        "elevationMm": -156.08727083333332
+      },
+      "demo_service_0151": {
+        "id": "demo_service_0151",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Drain · Lavatory",
+        "kind": "plumbing.run",
+        "runType": "drain",
+        "points": [
+          {
+            "x": 1890.7125,
+            "y": 5386.1890625
+          },
+          {
+            "x": 1590.7125,
+            "y": 5386.1890625
+          },
+          {
+            "x": 1590.7125,
+            "y": 5775.721875000001
+          }
+        ],
+        "diameterMm": 38,
+        "material": "PVC",
+        "fromId": "ensuite_sink2",
+        "slopePercent": 2,
+        "elevationMm": -120
+      },
+      "demo_service_0147": {
+        "id": "demo_service_0147",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Drain · Bathtub",
+        "kind": "plumbing.run",
+        "runType": "drain",
+        "points": [
+          {
+            "x": 13493.088541666666,
+            "y": 3858.021875
+          },
+          {
+            "x": 13493.088541666666,
+            "y": 3378.596875
+          }
+        ],
+        "diameterMm": 38,
+        "material": "PVC",
+        "fromId": "bath_tub",
+        "toId": "demo_service_0168",
+        "slopePercent": 2,
+        "elevationMm": -120
+      },
+      "demo_service_0165": {
+        "id": "demo_service_0165",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Vent · Shower",
+        "kind": "plumbing.run",
+        "runType": "vent",
+        "points": [
+          {
+            "x": 685.2708333333333,
+            "y": 6674.64375
+          },
+          {
+            "x": 685.2708333333333,
+            "y": 5775.721875000001
+          },
+          {
+            "x": 2493.4333333333334,
+            "y": 5775.721875000001
+          }
+        ],
+        "diameterMm": 38,
+        "material": "PVC",
+        "fromId": "ensuite_shower",
+        "toId": "demo_service_0167",
+        "elevationMm": 2188.4
+      },
+      "demo_service_0164": {
+        "id": "demo_service_0164",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Vent · Lavatory",
+        "kind": "plumbing.run",
+        "runType": "vent",
+        "points": [
+          {
+            "x": 13041.047916666666,
+            "y": 4726.9796875
+          },
+          {
+            "x": 13493.088541666664,
+            "y": 4726.9796875
+          },
+          {
+            "x": 13493.088541666664,
+            "y": 3378.596875
+          }
+        ],
+        "diameterMm": 38,
+        "material": "PVC",
+        "fromId": "bath_sink",
+        "toId": "demo_service_0168",
+        "elevationMm": 2188.4
+      },
+      "demo_service_0163": {
+        "id": "demo_service_0163",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Vent · Kitchen sink",
+        "kind": "plumbing.run",
+        "runType": "vent",
+        "points": [
+          {
+            "x": 6712.479166666667,
+            "y": 591.9390625
+          },
+          {
+            "x": 6712.479166666667,
+            "y": 5775.721875000001
+          },
+          {
+            "x": 2493.4333333333334,
+            "y": 5775.721875000001
+          }
+        ],
+        "diameterMm": 38,
+        "material": "PVC",
+        "fromId": "kitchen_sink",
+        "toId": "demo_service_0167",
+        "elevationMm": 2188.4
+      },
+      "demo_service_0166": {
+        "id": "demo_service_0166",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Vent · Washing machine",
+        "kind": "plumbing.run",
+        "runType": "vent",
+        "points": [
+          {
+            "x": 9274.042708333332,
+            "y": 681.83125
+          },
+          {
+            "x": 6712.479166666667,
+            "y": 681.83125
+          },
+          {
+            "x": 6712.479166666667,
+            "y": 891.9390625
+          }
+        ],
+        "diameterMm": 38,
+        "material": "PVC",
+        "fromId": "washer",
+        "elevationMm": 2188.4
+      },
+      "demo_service_0135": {
+        "id": "demo_service_0135",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Building drain · Main bathroom stack",
+        "kind": "plumbing.run",
+        "runType": "drain",
+        "points": [
+          {
+            "x": 13493.088541666664,
+            "y": 3378.596875
+          },
+          {
+            "x": 13493.088541666664,
+            "y": 5775.721875000001
+          }
+        ],
+        "diameterMm": 100,
+        "material": "PVC",
+        "fromId": "demo_service_0168",
+        "slopePercent": 2,
+        "elevationMm": -320
+      },
+      "demo_service_0136": {
+        "id": "demo_service_0136",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Building drain",
+        "kind": "plumbing.run",
+        "runType": "drain",
+        "points": [
+          {
+            "x": 13493.088541666664,
+            "y": 5775.721875000001
+          },
+          {
+            "x": 15547.85,
+            "y": 5775.721875000001
+          }
+        ],
+        "diameterMm": 100,
+        "material": "PVC",
+        "toId": "demo_service_0128",
+        "slopePercent": 2,
+        "elevationMm": -367.9425
+      },
+      "demo_service_0134": {
+        "id": "demo_service_0134",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Building drain · Ensuite stack",
+        "kind": "plumbing.run",
+        "runType": "drain",
+        "points": [
+          {
+            "x": 2493.4333333333334,
+            "y": 5775.721875000001
+          },
+          {
+            "x": 13493.088541666664,
+            "y": 5775.721875000001
+          }
+        ],
+        "diameterMm": 100,
+        "material": "PVC",
+        "fromId": "demo_service_0167",
+        "slopePercent": 2,
+        "elevationMm": -320
+      },
+      "demo_service_0146": {
+        "id": "demo_service_0146",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Cold · water main",
+        "kind": "plumbing.run",
+        "runType": "supply-cold",
+        "points": [
+          {
+            "x": 14365.300000000001,
+            "y": 6676.08125
+          },
+          {
+            "x": 14365.300000000001,
+            "y": 5476.08125
+          },
+          {
+            "x": 14165.809375,
+            "y": 5476.08125
+          }
+        ],
+        "diameterMm": 25,
+        "material": "PEX",
+        "fromId": "demo_service_0129",
+        "toId": "water_heater",
+        "elevationMm": -60
+      },
+      "demo_service_0161": {
+        "id": "demo_service_0161",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Hot · Shower",
+        "kind": "plumbing.run",
+        "runType": "supply-hot",
+        "points": [
+          {
+            "x": 14095.809375,
+            "y": 5476.08125
+          },
+          {
+            "x": 685.2708333333333,
+            "y": 5476.08125
+          },
+          {
+            "x": 685.2708333333333,
+            "y": 6674.64375
+          }
+        ],
+        "diameterMm": 12.7,
+        "material": "PEX",
+        "fromId": "water_heater",
+        "toId": "ensuite_shower",
+        "elevationMm": -60
+      },
+      "demo_service_0142": {
+        "id": "demo_service_0142",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Cold · Shower",
+        "kind": "plumbing.run",
+        "runType": "supply-cold",
+        "points": [
+          {
+            "x": 14165.809375,
+            "y": 5476.08125
+          },
+          {
+            "x": 755.2708333333333,
+            "y": 5476.08125
+          },
+          {
+            "x": 755.2708333333333,
+            "y": 6674.64375
+          }
+        ],
+        "diameterMm": 12.7,
+        "material": "PEX",
+        "fromId": "water_heater",
+        "toId": "ensuite_shower",
+        "elevationMm": -60
+      },
+      "demo_service_0144": {
+        "id": "demo_service_0144",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Cold · Toilet",
+        "kind": "plumbing.run",
+        "runType": "supply-cold",
+        "points": [
+          {
+            "x": 14165.809375,
+            "y": 5476.08125
+          },
+          {
+            "x": 1960.7125,
+            "y": 5476.08125
+          },
+          {
+            "x": 1960.7125,
+            "y": 6674.64375
+          }
+        ],
+        "diameterMm": 12.7,
+        "material": "PEX",
+        "fromId": "water_heater",
+        "toId": "ensuite_toilet",
+        "elevationMm": -60
+      },
+      "demo_service_0158": {
+        "id": "demo_service_0158",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Hot · Lavatory",
+        "kind": "plumbing.run",
+        "runType": "supply-hot",
+        "points": [
+          {
+            "x": 14095.809375,
+            "y": 5476.08125
+          },
+          {
+            "x": 1287.9916666666666,
+            "y": 5476.08125
+          },
+          {
+            "x": 1287.9916666666666,
+            "y": 5386.1890625
+          }
+        ],
+        "diameterMm": 12.7,
+        "material": "PEX",
+        "fromId": "water_heater",
+        "toId": "ensuite_sink1",
+        "elevationMm": -60
+      },
+      "demo_service_0140": {
+        "id": "demo_service_0140",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Cold · Lavatory",
+        "kind": "plumbing.run",
+        "runType": "supply-cold",
+        "points": [
+          {
+            "x": 14165.809375,
+            "y": 5476.08125
+          },
+          {
+            "x": 1357.9916666666666,
+            "y": 5476.08125
+          },
+          {
+            "x": 1357.9916666666666,
+            "y": 5386.1890625
+          }
+        ],
+        "diameterMm": 12.7,
+        "material": "PEX",
+        "fromId": "water_heater",
+        "toId": "ensuite_sink1",
+        "elevationMm": -60
+      },
+      "demo_service_0160": {
+        "id": "demo_service_0160",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Hot · Lavatory",
+        "kind": "plumbing.run",
+        "runType": "supply-hot",
+        "points": [
+          {
+            "x": 14095.809375,
+            "y": 5476.08125
+          },
+          {
+            "x": 1890.7125,
+            "y": 5476.08125
+          },
+          {
+            "x": 1890.7125,
+            "y": 5386.1890625
+          }
+        ],
+        "diameterMm": 12.7,
+        "material": "PEX",
+        "fromId": "water_heater",
+        "toId": "ensuite_sink2",
+        "elevationMm": -60
+      },
+      "demo_service_0141": {
+        "id": "demo_service_0141",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Cold · Lavatory",
+        "kind": "plumbing.run",
+        "runType": "supply-cold",
+        "points": [
+          {
+            "x": 14165.809375,
+            "y": 5476.08125
+          },
+          {
+            "x": 1960.7125,
+            "y": 5476.08125
+          },
+          {
+            "x": 1960.7125,
+            "y": 5386.1890625
+          }
+        ],
+        "diameterMm": 12.7,
+        "material": "PEX",
+        "fromId": "water_heater",
+        "toId": "ensuite_sink2",
+        "elevationMm": -60
+      },
+      "demo_service_0156": {
+        "id": "demo_service_0156",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Hot · Bathtub",
+        "kind": "plumbing.run",
+        "runType": "supply-hot",
+        "points": [
+          {
+            "x": 14095.809375,
+            "y": 5476.08125
+          },
+          {
+            "x": 13493.088541666666,
+            "y": 5476.08125
+          },
+          {
+            "x": 13493.088541666666,
+            "y": 3858.021875
+          }
+        ],
+        "diameterMm": 12.7,
+        "material": "PEX",
+        "fromId": "water_heater",
+        "toId": "bath_tub",
+        "elevationMm": -60
+      },
+      "demo_service_0137": {
+        "id": "demo_service_0137",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Cold · Bathtub",
+        "kind": "plumbing.run",
+        "runType": "supply-cold",
+        "points": [
+          {
+            "x": 14165.809375,
+            "y": 5476.08125
+          },
+          {
+            "x": 13563.088541666666,
+            "y": 5476.08125
+          },
+          {
+            "x": 13563.088541666666,
+            "y": 3858.021875
+          }
+        ],
+        "diameterMm": 12.7,
+        "material": "PEX",
+        "fromId": "water_heater",
+        "toId": "bath_tub",
+        "elevationMm": -60
+      },
+      "demo_service_0143": {
+        "id": "demo_service_0143",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Cold · Toilet",
+        "kind": "plumbing.run",
+        "runType": "supply-cold",
+        "points": [
+          {
+            "x": 14165.809375,
+            "y": 5476.08125
+          },
+          {
+            "x": 14165.809375,
+            "y": 4726.9796875
+          }
+        ],
+        "diameterMm": 12.7,
+        "material": "PEX",
+        "fromId": "water_heater",
+        "toId": "bath_wc",
+        "elevationMm": -60
+      },
+      "demo_service_0159": {
+        "id": "demo_service_0159",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Hot · Lavatory",
+        "kind": "plumbing.run",
+        "runType": "supply-hot",
+        "points": [
+          {
+            "x": 14095.809375,
+            "y": 5476.08125
+          },
+          {
+            "x": 14095.809375,
+            "y": 4726.9796875
+          },
+          {
+            "x": 13041.047916666666,
+            "y": 4726.9796875
+          }
+        ],
+        "diameterMm": 12.7,
+        "material": "PEX",
+        "fromId": "water_heater",
+        "toId": "bath_sink",
+        "elevationMm": -60
+      },
+      "demo_service_0139": {
+        "id": "demo_service_0139",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Cold · Lavatory",
+        "kind": "plumbing.run",
+        "runType": "supply-cold",
+        "points": [
+          {
+            "x": 14165.809375,
+            "y": 5476.08125
+          },
+          {
+            "x": 13111.047916666666,
+            "y": 5476.08125
+          },
+          {
+            "x": 13111.047916666666,
+            "y": 4726.9796875
+          }
+        ],
+        "diameterMm": 12.7,
+        "material": "PEX",
+        "fromId": "water_heater",
+        "toId": "bath_sink",
+        "elevationMm": -60
+      },
+      "demo_service_0157": {
+        "id": "demo_service_0157",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Hot · Kitchen sink",
+        "kind": "plumbing.run",
+        "runType": "supply-hot",
+        "points": [
+          {
+            "x": 14095.809375,
+            "y": 5476.08125
+          },
+          {
+            "x": 14095.809375,
+            "y": 591.9390625
+          },
+          {
+            "x": 6712.479166666667,
+            "y": 591.9390625
+          }
+        ],
+        "diameterMm": 12.7,
+        "material": "PEX",
+        "fromId": "water_heater",
+        "toId": "kitchen_sink",
+        "elevationMm": -60
+      },
+      "demo_service_0138": {
+        "id": "demo_service_0138",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Cold · Kitchen sink",
+        "kind": "plumbing.run",
+        "runType": "supply-cold",
+        "points": [
+          {
+            "x": 14165.809375,
+            "y": 5476.08125
+          },
+          {
+            "x": 6782.479166666667,
+            "y": 5476.08125
+          },
+          {
+            "x": 6782.479166666667,
+            "y": 591.9390625
+          }
+        ],
+        "diameterMm": 12.7,
+        "material": "PEX",
+        "fromId": "water_heater",
+        "toId": "kitchen_sink",
+        "elevationMm": -60
+      },
+      "demo_service_0162": {
+        "id": "demo_service_0162",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Hot · Washing machine",
+        "kind": "plumbing.run",
+        "runType": "supply-hot",
+        "points": [
+          {
+            "x": 14095.809375,
+            "y": 5476.08125
+          },
+          {
+            "x": 14095.809375,
+            "y": 681.83125
+          },
+          {
+            "x": 9274.042708333332,
+            "y": 681.83125
+          }
+        ],
+        "diameterMm": 12.7,
+        "material": "PEX",
+        "fromId": "water_heater",
+        "toId": "washer",
+        "elevationMm": -60
+      },
+      "demo_service_0145": {
+        "id": "demo_service_0145",
+        "systemId": "plumbing",
+        "levelId": "ground",
+        "name": "Cold · Washing machine",
+        "kind": "plumbing.run",
+        "runType": "supply-cold",
+        "points": [
+          {
+            "x": 14165.809375,
+            "y": 5476.08125
+          },
+          {
+            "x": 14165.809375,
+            "y": 681.83125
+          },
+          {
+            "x": 9344.042708333332,
+            "y": 681.83125
+          }
+        ],
+        "diameterMm": 12.7,
+        "material": "PEX",
+        "fromId": "water_heater",
+        "toId": "washer",
+        "elevationMm": -60
+      },
+      "demo_service_0096": {
+        "id": "demo_service_0096",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Main panel",
+        "hostId": "bed3_n",
+        "kind": "electrical.panel",
+        "position": {
+          "x": 13492.885416666666,
+          "y": 6257.853125000001
+        },
+        "wallId": "bed3_n",
+        "offsetMm": 2260,
+        "mainAmps": 200,
+        "spaces": 40
+      },
+      "demo_service_0002": {
+        "id": "demo_service_0002",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 1",
+        "hostId": "demo_service_0096",
+        "kind": "electrical.circuit",
+        "panelId": "demo_service_0096",
+        "breakerAmps": 15,
+        "poles": 1,
+        "wireGauge": 14,
+        "protection": "afci",
+        "label": "General lighting 1",
+        "slot": 1
+      },
+      "demo_service_0005": {
+        "id": "demo_service_0005",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 2",
+        "hostId": "demo_service_0096",
+        "kind": "electrical.circuit",
+        "panelId": "demo_service_0096",
+        "breakerAmps": 15,
+        "poles": 1,
+        "wireGauge": 14,
+        "protection": "afci",
+        "label": "General lighting 2",
+        "slot": 2
+      },
+      "demo_service_0007": {
+        "id": "demo_service_0007",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 3",
+        "hostId": "demo_service_0096",
+        "kind": "electrical.circuit",
+        "panelId": "demo_service_0096",
+        "breakerAmps": 15,
+        "poles": 1,
+        "wireGauge": 14,
+        "protection": "afci",
+        "label": "General lighting 3",
+        "slot": 3
+      },
+      "demo_service_0009": {
+        "id": "demo_service_0009",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 4",
+        "hostId": "demo_service_0096",
+        "kind": "electrical.circuit",
+        "panelId": "demo_service_0096",
+        "breakerAmps": 15,
+        "poles": 1,
+        "wireGauge": 14,
+        "protection": "afci",
+        "label": "General lighting 4",
+        "slot": 4
+      },
+      "demo_service_0010": {
+        "id": "demo_service_0010",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 5",
+        "hostId": "demo_service_0096",
+        "kind": "electrical.circuit",
+        "panelId": "demo_service_0096",
+        "breakerAmps": 15,
+        "poles": 1,
+        "wireGauge": 14,
+        "protection": "afci",
+        "label": "General lighting 5",
+        "slot": 5
+      },
+      "demo_service_0011": {
+        "id": "demo_service_0011",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 6",
+        "hostId": "demo_service_0096",
+        "kind": "electrical.circuit",
+        "panelId": "demo_service_0096",
+        "breakerAmps": 15,
+        "poles": 1,
+        "wireGauge": 14,
+        "protection": "afci",
+        "label": "General lighting 6",
+        "slot": 6
+      },
+      "demo_service_0053": {
+        "id": "demo_service_0053",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "north",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 382.55,
+          "y": 82.55
+        },
+        "wallId": "north",
+        "offsetMm": 300,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0002",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0055": {
+        "id": "demo_service_0055",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "north",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 3982.55,
+          "y": 82.55
+        },
+        "wallId": "north",
+        "offsetMm": 3900,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0002",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0036": {
+        "id": "demo_service_0036",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "primary_e",
+        "kind": "electrical.device",
+        "deviceType": "gfci-receptacle",
+        "position": {
+          "x": 4301.595833333334,
+          "y": 3399.234375
+        },
+        "wallId": "primary_e",
+        "offsetMm": 3316.684375,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0002",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0056": {
+        "id": "demo_service_0056",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "primary_s",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 4001.5958333333338,
+          "y": 4277.518749999999
+        },
+        "wallId": "primary_s",
+        "offsetMm": 3919.045833333334,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0002",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0060": {
+        "id": "demo_service_0060",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "west",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 82.55,
+          "y": 3977.5187499999993
+        },
+        "wallId": "west",
+        "offsetMm": 5693.53125,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0002",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0090": {
+        "id": "demo_service_0090",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Primary bedroom light",
+        "kind": "electrical.device",
+        "deviceType": "ceiling-light",
+        "position": {
+          "x": 2192.072916666667,
+          "y": 2180.034375
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0003",
+        "wattsOrVa": 60,
+        "label": "Primary bedroom light"
+      },
+      "demo_service_0094": {
+        "id": "demo_service_0094",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Primary bedroom switch",
+        "hostId": "primary_e",
+        "kind": "electrical.device",
+        "deviceType": "three-way-switch",
+        "position": {
+          "x": 4184.445833333334,
+          "y": 2690.05
+        },
+        "wallId": "primary_e",
+        "offsetMm": 2607.5,
+        "mountHeightMm": 1200,
+        "circuitId": "demo_service_0003",
+        "wattsOrVa": 0,
+        "controlledByIds": [
+          "demo_service_0090"
+        ],
+        "label": "Primary bedroom switch"
+      },
+      "demo_service_0092": {
+        "id": "demo_service_0092",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Primary bedroom switch",
+        "hostId": "primary_s",
+        "kind": "electrical.device",
+        "deviceType": "three-way-switch",
+        "position": {
+          "x": 1390.05,
+          "y": 4160.36875
+        },
+        "wallId": "primary_s",
+        "offsetMm": 1307.5,
+        "mountHeightMm": 1200,
+        "circuitId": "demo_service_0003",
+        "wattsOrVa": 0,
+        "controlledByIds": [
+          "demo_service_0090"
+        ],
+        "label": "Primary bedroom switch"
+      },
+      "demo_service_0093": {
+        "id": "demo_service_0093",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Primary bedroom switch",
+        "hostId": "primary_s",
+        "kind": "electrical.device",
+        "deviceType": "three-way-switch",
+        "position": {
+          "x": 2990.05,
+          "y": 4160.36875
+        },
+        "wallId": "primary_s",
+        "offsetMm": 2907.5,
+        "mountHeightMm": 1200,
+        "circuitId": "demo_service_0003",
+        "wattsOrVa": 0,
+        "controlledByIds": [
+          "demo_service_0090"
+        ],
+        "label": "Primary bedroom switch"
+      },
+      "demo_service_0017": {
+        "id": "demo_service_0017",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Bath GFCI",
+        "hostId": "primary_s",
+        "kind": "electrical.device",
+        "deviceType": "gfci-receptacle",
+        "position": {
+          "x": 1287.55,
+          "y": 4394.668749999999
+        },
+        "wallId": "primary_s",
+        "offsetMm": 1205,
+        "mountHeightMm": 1100,
+        "circuitId": "demo_service_0002",
+        "wattsOrVa": 180,
+        "label": "Bath GFCI"
+      },
+      "demo_service_0063": {
+        "id": "demo_service_0063",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Ensuite light",
+        "kind": "electrical.device",
+        "deviceType": "ceiling-light",
+        "position": {
+          "x": 1287.9916666666668,
+          "y": 5775.721875000001
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0001",
+        "wattsOrVa": 60,
+        "label": "Ensuite light"
+      },
+      "demo_service_0070": {
+        "id": "demo_service_0070",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "GFCI receptacle",
+        "hostId": "north",
+        "kind": "electrical.device",
+        "deviceType": "gfci-receptacle",
+        "position": {
+          "x": 4901.595833333334,
+          "y": 82.55
+        },
+        "wallId": "north",
+        "offsetMm": 4819.045833333334,
+        "mountHeightMm": 1100,
+        "circuitId": "demo_service_0002",
+        "wattsOrVa": 180,
+        "label": "GFCI receptacle"
+      },
+      "demo_service_0071": {
+        "id": "demo_service_0071",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "GFCI receptacle",
+        "hostId": "north",
+        "kind": "electrical.device",
+        "deviceType": "gfci-receptacle",
+        "position": {
+          "x": 6101.595833333334,
+          "y": 82.55
+        },
+        "wallId": "north",
+        "offsetMm": 6019.045833333334,
+        "mountHeightMm": 1100,
+        "circuitId": "demo_service_0002",
+        "wattsOrVa": 180,
+        "label": "GFCI receptacle"
+      },
+      "demo_service_0073": {
+        "id": "demo_service_0073",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "GFCI receptacle",
+        "hostId": "laundry_w",
+        "kind": "electrical.device",
+        "deviceType": "gfci-receptacle",
+        "position": {
+          "x": 8822.002083333333,
+          "y": 682.55
+        },
+        "wallId": "laundry_w",
+        "offsetMm": 600,
+        "mountHeightMm": 1100,
+        "circuitId": "demo_service_0005",
+        "wattsOrVa": 180,
+        "label": "GFCI receptacle"
+      },
+      "demo_service_0072": {
+        "id": "demo_service_0072",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "GFCI receptacle",
+        "hostId": "laundry_w",
+        "kind": "electrical.device",
+        "deviceType": "gfci-receptacle",
+        "position": {
+          "x": 8822.002083333333,
+          "y": 1879.675
+        },
+        "wallId": "laundry_w",
+        "offsetMm": 1797.125,
+        "mountHeightMm": 1100,
+        "circuitId": "demo_service_0005",
+        "wattsOrVa": 180,
+        "label": "GFCI receptacle"
+      },
+      "demo_service_0074": {
+        "id": "demo_service_0074",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "GFCI receptacle",
+        "hostId": "laundry_s",
+        "kind": "electrical.device",
+        "deviceType": "gfci-receptacle",
+        "position": {
+          "x": 9126.802083333332,
+          "y": 2479.675
+        },
+        "wallId": "laundry_s",
+        "offsetMm": 304.7999999999993,
+        "mountHeightMm": 1100,
+        "circuitId": "demo_service_0005",
+        "wattsOrVa": 180,
+        "label": "GFCI receptacle"
+      },
+      "demo_service_0064": {
+        "id": "demo_service_0064",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "GFCI receptacle",
+        "hostId": "laundry_s",
+        "kind": "electrical.device",
+        "deviceType": "gfci-receptacle",
+        "position": {
+          "x": 10638.763541666667,
+          "y": 2479.675
+        },
+        "wallId": "laundry_s",
+        "offsetMm": 1816.7614583333345,
+        "mountHeightMm": 1100,
+        "circuitId": "demo_service_0005",
+        "wattsOrVa": 180,
+        "label": "GFCI receptacle"
+      },
+      "demo_service_0065": {
+        "id": "demo_service_0065",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "GFCI receptacle",
+        "hostId": "laundry_e",
+        "kind": "electrical.device",
+        "deviceType": "gfci-receptacle",
+        "position": {
+          "x": 10931.525,
+          "y": 682.5500000000002
+        },
+        "wallId": "laundry_e",
+        "offsetMm": 600.0000000000002,
+        "mountHeightMm": 1100,
+        "circuitId": "demo_service_0005",
+        "wattsOrVa": 180,
+        "label": "GFCI receptacle"
+      },
+      "demo_service_0066": {
+        "id": "demo_service_0066",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "GFCI receptacle",
+        "hostId": "north",
+        "kind": "electrical.device",
+        "deviceType": "gfci-receptacle",
+        "position": {
+          "x": 11082.205208333333,
+          "y": 82.55
+        },
+        "wallId": "north",
+        "offsetMm": 10999.655208333334,
+        "mountHeightMm": 1100,
+        "circuitId": "demo_service_0005",
+        "wattsOrVa": 180,
+        "label": "GFCI receptacle"
+      },
+      "demo_service_0067": {
+        "id": "demo_service_0067",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "GFCI receptacle",
+        "hostId": "bed2_w",
+        "kind": "electrical.device",
+        "deviceType": "gfci-receptacle",
+        "position": {
+          "x": 11232.885416666666,
+          "y": 1882.5499999999997
+        },
+        "wallId": "bed2_w",
+        "offsetMm": 1799.9999999999998,
+        "mountHeightMm": 1100,
+        "circuitId": "demo_service_0005",
+        "wattsOrVa": 180,
+        "label": "GFCI receptacle"
+      },
+      "demo_service_0068": {
+        "id": "demo_service_0068",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "GFCI receptacle",
+        "hostId": "bed2_w",
+        "kind": "electrical.device",
+        "deviceType": "gfci-receptacle",
+        "position": {
+          "x": 11232.885416666666,
+          "y": 2778.5968749999997
+        },
+        "wallId": "bed2_w",
+        "offsetMm": 2696.0468749999995,
+        "mountHeightMm": 1100,
+        "circuitId": "demo_service_0005",
+        "wattsOrVa": 180,
+        "label": "GFCI receptacle"
+      },
+      "demo_service_0075": {
+        "id": "demo_service_0075",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "GFCI receptacle",
+        "hostId": "great_opening",
+        "kind": "electrical.device",
+        "deviceType": "gfci-receptacle",
+        "position": {
+          "x": 9728.804166666665,
+          "y": 4577.159375
+        },
+        "wallId": "great_opening",
+        "offsetMm": 5427.208333333331,
+        "mountHeightMm": 1100,
+        "circuitId": "demo_service_0007",
+        "wattsOrVa": 180,
+        "label": "GFCI receptacle"
+      },
+      "demo_service_0069": {
+        "id": "demo_service_0069",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "GFCI receptacle",
+        "hostId": "primary_e",
+        "kind": "electrical.device",
+        "deviceType": "gfci-receptacle",
+        "position": {
+          "x": 4301.595833333334,
+          "y": 1006.5500000000002
+        },
+        "wallId": "primary_e",
+        "offsetMm": 924.0000000000003,
+        "mountHeightMm": 1100,
+        "circuitId": "demo_service_0007",
+        "wattsOrVa": 180,
+        "label": "GFCI receptacle"
+      },
+      "demo_service_0077": {
+        "id": "demo_service_0077",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Kitchen and dining light",
+        "kind": "electrical.device",
+        "deviceType": "ceiling-light",
+        "position": {
+          "x": 7358.474938725491,
+          "y": 2533.0711667387545
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0003",
+        "wattsOrVa": 60,
+        "label": "Kitchen and dining light"
+      },
+      "demo_service_0079": {
+        "id": "demo_service_0079",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Kitchen and dining switch",
+        "hostId": "great_opening",
+        "kind": "electrical.device",
+        "deviceType": "three-way-switch",
+        "position": {
+          "x": 9009.095833333333,
+          "y": 4460.009375000001
+        },
+        "wallId": "great_opening",
+        "offsetMm": 4707.5,
+        "mountHeightMm": 1200,
+        "circuitId": "demo_service_0003",
+        "wattsOrVa": 0,
+        "controlledByIds": [
+          "demo_service_0077"
+        ],
+        "label": "Kitchen and dining switch"
+      },
+      "demo_service_0078": {
+        "id": "demo_service_0078",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Kitchen and dining switch",
+        "hostId": "hall_entry",
+        "kind": "electrical.device",
+        "deviceType": "three-way-switch",
+        "position": {
+          "x": 11115.735416666666,
+          "y": 3786.096875
+        },
+        "wallId": "hall_entry",
+        "offsetMm": 407.5,
+        "mountHeightMm": 1200,
+        "circuitId": "demo_service_0003",
+        "wattsOrVa": 0,
+        "controlledByIds": [
+          "demo_service_0077"
+        ],
+        "label": "Kitchen and dining switch"
+      },
+      "demo_service_0080": {
+        "id": "demo_service_0080",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Kitchen and dining switch",
+        "hostId": "laundry_s",
+        "kind": "electrical.device",
+        "deviceType": "three-way-switch",
+        "position": {
+          "x": 9229.502083333333,
+          "y": 2596.8250000000003
+        },
+        "wallId": "laundry_s",
+        "offsetMm": 407.5,
+        "mountHeightMm": 1200,
+        "circuitId": "demo_service_0003",
+        "wattsOrVa": 0,
+        "controlledByIds": [
+          "demo_service_0077"
+        ],
+        "label": "Kitchen and dining switch"
+      },
+      "demo_service_0034": {
+        "id": "demo_service_0034",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "ensuite_s",
+        "kind": "electrical.device",
+        "deviceType": "gfci-receptacle",
+        "position": {
+          "x": 1287.9916666666666,
+          "y": 7273.925
+        },
+        "wallId": "ensuite_s",
+        "offsetMm": 1205.4416666666666,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0007",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0037": {
+        "id": "demo_service_0037",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "bed3_w",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 11232.885416666666,
+          "y": 8023.026562499999
+        },
+        "wallId": "bed3_w",
+        "offsetMm": 1648.023437499999,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0007",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0062": {
+        "id": "demo_service_0062",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "south",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 9924.917708333332,
+          "y": 9671.05
+        },
+        "wallId": "south",
+        "offsetMm": 9842.367708333333,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0007",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0059": {
+        "id": "demo_service_0059",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "south",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 7358.194791666667,
+          "y": 9671.05
+        },
+        "wallId": "south",
+        "offsetMm": 7275.644791666667,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0007",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0058": {
+        "id": "demo_service_0058",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "coat_w",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 5808.397916666666,
+          "y": 9221.5890625
+        },
+        "wallId": "coat_w",
+        "offsetMm": 449.4609375,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0007",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0049": {
+        "id": "demo_service_0049",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "south",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 1908.3979166666659,
+          "y": 9671.05
+        },
+        "wallId": "south",
+        "offsetMm": 1825.8479166666657,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0007",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0061": {
+        "id": "demo_service_0061",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "west",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 82.55,
+          "y": 8472.4875
+        },
+        "wallId": "west",
+        "offsetMm": 1198.5625,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0009",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0083": {
+        "id": "demo_service_0083",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Living and entry light",
+        "kind": "electrical.device",
+        "deviceType": "ceiling-light",
+        "position": {
+          "x": 6528.655450186694,
+          "y": 7380.416423752545
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0003",
+        "wattsOrVa": 60,
+        "label": "Living and entry light"
+      },
+      "demo_service_0085": {
+        "id": "demo_service_0085",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Living and entry switch",
+        "hostId": "primary_e",
+        "kind": "electrical.device",
+        "deviceType": "three-way-switch",
+        "position": {
+          "x": 4418.745833333333,
+          "y": 4590.05
+        },
+        "wallId": "primary_e",
+        "offsetMm": 4507.5,
+        "mountHeightMm": 1200,
+        "circuitId": "demo_service_0003",
+        "wattsOrVa": 0,
+        "controlledByIds": [
+          "demo_service_0083"
+        ],
+        "label": "Living and entry switch"
+      },
+      "demo_service_0084": {
+        "id": "demo_service_0084",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Living and entry switch",
+        "hostId": "hall_entry",
+        "kind": "electrical.device",
+        "deviceType": "three-way-switch",
+        "position": {
+          "x": 11115.735416666666,
+          "y": 5986.096875
+        },
+        "wallId": "hall_entry",
+        "offsetMm": 2607.5,
+        "mountHeightMm": 1200,
+        "circuitId": "demo_service_0006",
+        "wattsOrVa": 0,
+        "controlledByIds": [
+          "demo_service_0083"
+        ],
+        "label": "Living and entry switch"
+      },
+      "demo_service_0087": {
+        "id": "demo_service_0087",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Living and entry switch",
+        "hostId": "south",
+        "kind": "electrical.device",
+        "deviceType": "three-way-switch",
+        "position": {
+          "x": 7490.049999999999,
+          "y": 9528.5
+        },
+        "wallId": "south",
+        "offsetMm": 7407.5,
+        "mountHeightMm": 1200,
+        "circuitId": "demo_service_0006",
+        "wattsOrVa": 0,
+        "controlledByIds": [
+          "demo_service_0083"
+        ],
+        "label": "Living and entry switch"
+      },
+      "demo_service_0086": {
+        "id": "demo_service_0086",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Living and entry switch",
+        "hostId": "coat_e",
+        "kind": "electrical.device",
+        "deviceType": "three-way-switch",
+        "position": {
+          "x": 7130.989583333334,
+          "y": 8879.628125
+        },
+        "wallId": "coat_e",
+        "offsetMm": 107.5,
+        "mountHeightMm": 1200,
+        "circuitId": "demo_service_0006",
+        "wattsOrVa": 0,
+        "controlledByIds": [
+          "demo_service_0083"
+        ],
+        "label": "Living and entry switch"
+      },
+      "demo_service_0081": {
+        "id": "demo_service_0081",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Laundry and mudroom light",
+        "kind": "electrical.device",
+        "deviceType": "ceiling-light",
+        "position": {
+          "x": 9876.763541666667,
+          "y": 1281.1125000000002
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0016",
+        "wattsOrVa": 60,
+        "label": "Laundry and mudroom light"
+      },
+      "demo_service_0082": {
+        "id": "demo_service_0082",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Laundry and mudroom switch",
+        "hostId": "north",
+        "kind": "electrical.device",
+        "deviceType": "three-way-switch",
+        "position": {
+          "x": 9690.05,
+          "y": 225.10000000000002
+        },
+        "wallId": "north",
+        "offsetMm": 9607.5,
+        "mountHeightMm": 1200,
+        "circuitId": "demo_service_0016",
+        "wattsOrVa": 0,
+        "controlledByIds": [
+          "demo_service_0081"
+        ],
+        "label": "Laundry and mudroom switch"
+      },
+      "demo_service_0041": {
+        "id": "demo_service_0041",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "north",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 12890.367708333333,
+          "y": 82.55
+        },
+        "wallId": "north",
+        "offsetMm": 12807.817708333334,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0009",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0046": {
+        "id": "demo_service_0046",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "east",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 14547.85,
+          "y": 1281.1125
+        },
+        "wallId": "east",
+        "offsetMm": 1198.5625,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0009",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0043": {
+        "id": "demo_service_0043",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "bed2_closet_w",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 13342.408333333333,
+          "y": 2929.1359375
+        },
+        "wallId": "bed2_closet_w",
+        "offsetMm": 449.4609375,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0009",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0020": {
+        "id": "demo_service_0020",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Bedroom 2 light",
+        "kind": "electrical.device",
+        "deviceType": "ceiling-light",
+        "position": {
+          "x": 12774.247180810398,
+          "y": 1598.6216026376153
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0006",
+        "wattsOrVa": 60,
+        "label": "Bedroom 2 light"
+      },
+      "demo_service_0022": {
+        "id": "demo_service_0022",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Bedroom 2 switch",
+        "hostId": "bed2_s",
+        "kind": "electrical.device",
+        "deviceType": "three-way-switch",
+        "position": {
+          "x": 12340.385416666666,
+          "y": 3261.446875
+        },
+        "wallId": "bed2_s",
+        "offsetMm": 1107.5,
+        "mountHeightMm": 1200,
+        "circuitId": "demo_service_0006",
+        "wattsOrVa": 0,
+        "controlledByIds": [
+          "demo_service_0020"
+        ],
+        "label": "Bedroom 2 switch"
+      },
+      "demo_service_0023": {
+        "id": "demo_service_0023",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Bedroom 2 switch",
+        "hostId": "bed2_closet_w",
+        "kind": "electrical.device",
+        "deviceType": "three-way-switch",
+        "position": {
+          "x": 13225.258333333333,
+          "y": 2587.175
+        },
+        "wallId": "bed2_closet_w",
+        "offsetMm": 107.5,
+        "mountHeightMm": 1200,
+        "circuitId": "demo_service_0006",
+        "wattsOrVa": 0,
+        "controlledByIds": [
+          "demo_service_0020"
+        ],
+        "label": "Bedroom 2 switch"
+      },
+      "demo_service_0039": {
+        "id": "demo_service_0039",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "bed3_n",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 12287.646874999999,
+          "y": 6375.003125
+        },
+        "wallId": "bed3_n",
+        "offsetMm": 1054.7614583333325,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0009",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0044": {
+        "id": "demo_service_0044",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "bed3_closet_w",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 13342.408333333333,
+          "y": 6824.4640625
+        },
+        "wallId": "bed3_closet_w",
+        "offsetMm": 449.4609375,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0009",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0048": {
+        "id": "demo_service_0048",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "east",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 14547.85,
+          "y": 8472.4875
+        },
+        "wallId": "east",
+        "offsetMm": 8389.9375,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0009",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0042": {
+        "id": "demo_service_0042",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "south",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 12890.367708333333,
+          "y": 9671.05
+        },
+        "wallId": "south",
+        "offsetMm": 12807.817708333334,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0009",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0025": {
+        "id": "demo_service_0025",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Bedroom 3 light",
+        "kind": "electrical.device",
+        "deviceType": "ceiling-light",
+        "position": {
+          "x": 12774.247180810386,
+          "y": 8154.978397362378
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0006",
+        "wattsOrVa": 60,
+        "label": "Bedroom 3 light"
+      },
+      "demo_service_0027": {
+        "id": "demo_service_0027",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Bedroom 3 switch",
+        "hostId": "bed3_n",
+        "kind": "electrical.device",
+        "deviceType": "three-way-switch",
+        "position": {
+          "x": 12340.385416666666,
+          "y": 6492.153125
+        },
+        "wallId": "bed3_n",
+        "offsetMm": 1107.5,
+        "mountHeightMm": 1200,
+        "circuitId": "demo_service_0006",
+        "wattsOrVa": 0,
+        "controlledByIds": [
+          "demo_service_0025"
+        ],
+        "label": "Bedroom 3 switch"
+      },
+      "demo_service_0028": {
+        "id": "demo_service_0028",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Bedroom 3 switch",
+        "hostId": "bed3_closet_w",
+        "kind": "electrical.device",
+        "deviceType": "three-way-switch",
+        "position": {
+          "x": 13225.258333333333,
+          "y": 7082.503125
+        },
+        "wallId": "bed3_closet_w",
+        "offsetMm": 707.5,
+        "mountHeightMm": 1200,
+        "circuitId": "demo_service_0006",
+        "wattsOrVa": 0,
+        "controlledByIds": [
+          "demo_service_0025"
+        ],
+        "label": "Bedroom 3 switch"
+      },
+      "demo_service_0029": {
+        "id": "demo_service_0029",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Bedroom hall light",
+        "kind": "electrical.device",
+        "deviceType": "ceiling-light",
+        "position": {
+          "x": 11835.606250000012,
+          "y": 4876.800000000004
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0006",
+        "wattsOrVa": 60,
+        "label": "Bedroom hall light"
+      },
+      "demo_service_0030": {
+        "id": "demo_service_0030",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Bedroom hall switch",
+        "hostId": "service_w",
+        "kind": "electrical.device",
+        "deviceType": "three-way-switch",
+        "position": {
+          "x": 12321.177083333334,
+          "y": 4486.096875
+        },
+        "wallId": "service_w",
+        "offsetMm": 1107.5,
+        "mountHeightMm": 1200,
+        "circuitId": "demo_service_0008",
+        "wattsOrVa": 0,
+        "controlledByIds": [
+          "demo_service_0029"
+        ],
+        "label": "Bedroom hall switch"
+      },
+      "demo_service_0031": {
+        "id": "demo_service_0031",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Bedroom hall switch",
+        "hostId": "service_w",
+        "kind": "electrical.device",
+        "deviceType": "three-way-switch",
+        "position": {
+          "x": 12321.177083333334,
+          "y": 5186.096875
+        },
+        "wallId": "service_w",
+        "offsetMm": 1807.5,
+        "mountHeightMm": 1200,
+        "circuitId": "demo_service_0008",
+        "wattsOrVa": 0,
+        "controlledByIds": [
+          "demo_service_0029"
+        ],
+        "label": "Bedroom hall switch"
+      },
+      "demo_service_0018": {
+        "id": "demo_service_0018",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Bath GFCI",
+        "hostId": "service_split",
+        "kind": "electrical.device",
+        "deviceType": "gfci-receptacle",
+        "position": {
+          "x": 13043.327083333334,
+          "y": 5059.290625000001
+        },
+        "wallId": "service_split",
+        "offsetMm": 605,
+        "mountHeightMm": 1100,
+        "circuitId": "demo_service_0010",
+        "wattsOrVa": 180,
+        "label": "Bath GFCI"
+      },
+      "demo_service_0088": {
+        "id": "demo_service_0088",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Main bathroom light",
+        "kind": "electrical.device",
+        "deviceType": "ceiling-light",
+        "position": {
+          "x": 13493.088541666664,
+          "y": 4277.518749999995
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0001",
+        "wattsOrVa": 60,
+        "label": "Main bathroom light"
+      },
+      "demo_service_0047": {
+        "id": "demo_service_0047",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "east",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 14547.85,
+          "y": 5775.721875
+        },
+        "wallId": "east",
+        "offsetMm": 5693.171875,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0010",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0089": {
+        "id": "demo_service_0089",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Mechanical room light",
+        "kind": "electrical.device",
+        "deviceType": "ceiling-light",
+        "position": {
+          "x": 13493.088541666664,
+          "y": 5775.721874999997
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0008",
+        "wattsOrVa": 60,
+        "label": "Mechanical room light"
+      },
+      "demo_service_0091": {
+        "id": "demo_service_0091",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Primary bedroom smoke",
+        "kind": "electrical.device",
+        "deviceType": "smoke-detector",
+        "position": {
+          "x": 2192.072916666667,
+          "y": 2180.034375
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0008",
+        "wattsOrVa": 5,
+        "label": "Primary bedroom smoke"
+      },
+      "demo_service_0021": {
+        "id": "demo_service_0021",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Bedroom 2 smoke",
+        "kind": "electrical.device",
+        "deviceType": "smoke-detector",
+        "position": {
+          "x": 12774.247180810398,
+          "y": 1598.6216026376153
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0008",
+        "wattsOrVa": 5,
+        "label": "Bedroom 2 smoke"
+      },
+      "demo_service_0026": {
+        "id": "demo_service_0026",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Bedroom 3 smoke",
+        "kind": "electrical.device",
+        "deviceType": "smoke-detector",
+        "position": {
+          "x": 12774.247180810386,
+          "y": 8154.978397362378
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0008",
+        "wattsOrVa": 5,
+        "label": "Bedroom 3 smoke"
+      },
+      "demo_service_0076": {
+        "id": "demo_service_0076",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Hall smoke",
+        "kind": "electrical.device",
+        "deviceType": "smoke-detector",
+        "position": {
+          "x": 11835.606250000012,
+          "y": 4876.800000000004
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0008",
+        "wattsOrVa": 5,
+        "label": "Hall smoke"
+      },
+      "demo_service_0032": {
+        "id": "demo_service_0032",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "CO detector",
+        "kind": "electrical.device",
+        "deviceType": "co-detector",
+        "position": {
+          "x": 12235.606250000012,
+          "y": 4876.800000000004
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0008",
+        "wattsOrVa": 5,
+        "label": "CO detector"
+      },
+      "demo_service_0050": {
+        "id": "demo_service_0050",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "primary_s",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 2090.05,
+          "y": 4160.36875
+        },
+        "wallId": "primary_s",
+        "offsetMm": 2007.5,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0010",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0051": {
+        "id": "demo_service_0051",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "west",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 225.10000000000002,
+          "y": 2063.5499999999993
+        },
+        "wallId": "west",
+        "offsetMm": 7607.5,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0010",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0057": {
+        "id": "demo_service_0057",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "primary_e",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 4418.745833333333,
+          "y": 5890.05
+        },
+        "wallId": "primary_e",
+        "offsetMm": 5807.5,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0010",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0054": {
+        "id": "demo_service_0054",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "south",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 3890.05,
+          "y": 9528.5
+        },
+        "wallId": "south",
+        "offsetMm": 3807.5,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0010",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0052": {
+        "id": "demo_service_0052",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "west",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 225.10000000000002,
+          "y": 9563.55
+        },
+        "wallId": "west",
+        "offsetMm": 107.5,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0010",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0038": {
+        "id": "demo_service_0038",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "bed2_w",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 11350.035416666666,
+          "y": 3190.05
+        },
+        "wallId": "bed2_w",
+        "offsetMm": 3107.5,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0010",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0035": {
+        "id": "demo_service_0035",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "service_split",
+        "kind": "electrical.device",
+        "deviceType": "gfci-receptacle",
+        "position": {
+          "x": 13445.827083333334,
+          "y": 5293.590625
+        },
+        "wallId": "service_split",
+        "offsetMm": 1007.5,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0011",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0045": {
+        "id": "demo_service_0045",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "bed3_n",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 13540.385416666666,
+          "y": 6257.853125000001
+        },
+        "wallId": "bed3_n",
+        "offsetMm": 2307.5,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0011",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0040": {
+        "id": "demo_service_0040",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Duplex receptacle",
+        "hostId": "bed3_n",
+        "kind": "electrical.device",
+        "deviceType": "receptacle",
+        "position": {
+          "x": 12440.385416666666,
+          "y": 6257.853125000001
+        },
+        "wallId": "bed3_n",
+        "offsetMm": 1207.5,
+        "mountHeightMm": 300,
+        "circuitId": "demo_service_0011",
+        "wattsOrVa": 180,
+        "label": "Duplex receptacle"
+      },
+      "demo_service_0012": {
+        "id": "demo_service_0012",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Kitchen small appliance 1",
+        "hostId": "demo_service_0096",
+        "kind": "electrical.circuit",
+        "panelId": "demo_service_0096",
+        "breakerAmps": 20,
+        "poles": 1,
+        "wireGauge": 12,
+        "protection": "gfci",
+        "label": "Kitchen small appliance 1",
+        "slot": 7
+      },
+      "demo_service_0014": {
+        "id": "demo_service_0014",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Kitchen small appliance 2",
+        "hostId": "demo_service_0096",
+        "kind": "electrical.circuit",
+        "panelId": "demo_service_0096",
+        "breakerAmps": 20,
+        "poles": 1,
+        "wireGauge": 12,
+        "protection": "gfci",
+        "label": "Kitchen small appliance 2",
+        "slot": 8
+      },
+      "demo_service_0001": {
+        "id": "demo_service_0001",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Bathroom",
+        "hostId": "demo_service_0096",
+        "kind": "electrical.circuit",
+        "panelId": "demo_service_0096",
+        "breakerAmps": 20,
+        "poles": 1,
+        "wireGauge": 12,
+        "protection": "gfci",
+        "label": "Bathroom",
+        "slot": 9
+      },
+      "demo_service_0016": {
+        "id": "demo_service_0016",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Laundry",
+        "hostId": "demo_service_0096",
+        "kind": "electrical.circuit",
+        "panelId": "demo_service_0096",
+        "breakerAmps": 20,
+        "poles": 1,
+        "wireGauge": 12,
+        "protection": "gfci",
+        "label": "Laundry",
+        "slot": 10
+      },
+      "demo_service_0003": {
+        "id": "demo_service_0003",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 1",
+        "hostId": "demo_service_0096",
+        "kind": "electrical.circuit",
+        "panelId": "demo_service_0096",
+        "breakerAmps": 15,
+        "poles": 1,
+        "wireGauge": 14,
+        "protection": "dual",
+        "label": "General lighting 1",
+        "slot": 11
+      },
+      "demo_service_0006": {
+        "id": "demo_service_0006",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 2",
+        "hostId": "demo_service_0096",
+        "kind": "electrical.circuit",
+        "panelId": "demo_service_0096",
+        "breakerAmps": 15,
+        "poles": 1,
+        "wireGauge": 14,
+        "protection": "afci",
+        "label": "General lighting 2",
+        "slot": 12
+      },
+      "demo_service_0008": {
+        "id": "demo_service_0008",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 3",
+        "hostId": "demo_service_0096",
+        "kind": "electrical.circuit",
+        "panelId": "demo_service_0096",
+        "breakerAmps": 15,
+        "poles": 1,
+        "wireGauge": 14,
+        "protection": "afci",
+        "label": "General lighting 3",
+        "slot": 13
+      },
+      "demo_service_0126": {
+        "id": "demo_service_0126",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Primary bedroom supply",
+        "tags": [
+          "auto"
+        ],
+        "kind": "hvac.register",
+        "registerType": "supply-floor",
+        "position": {
+          "x": 3062.55,
+          "y": 562.55
+        },
+        "sizeMm": [
+          300,
+          100
+        ],
+        "cfmDesign": 89,
+        "roomId": "primary",
+        "elevationMm": 0
+      },
+      "demo_service_0127": {
+        "id": "demo_service_0127",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Primary bedroom supply",
+        "tags": [
+          "auto"
+        ],
+        "kind": "hvac.register",
+        "registerType": "supply-floor",
+        "position": {
+          "x": 812.55,
+          "y": 562.55
+        },
+        "sizeMm": [
+          300,
+          100
+        ],
+        "cfmDesign": 89,
+        "roomId": "primary",
+        "elevationMm": 0
+      },
+      "demo_service_0115": {
+        "id": "demo_service_0115",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Ensuite supply",
+        "tags": [
+          "auto"
+        ],
+        "kind": "hvac.register",
+        "registerType": "supply-ceiling",
+        "position": {
+          "x": 362.55,
+          "y": 6057.518749999999
+        },
+        "sizeMm": [
+          400,
+          200
+        ],
+        "cfmDesign": 69,
+        "roomId": "ensuite",
+        "elevationMm": 2398.4
+      },
+      "demo_service_0116": {
+        "id": "demo_service_0116",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Kitchen and dining supply",
+        "tags": [
+          "auto"
+        ],
+        "kind": "hvac.register",
+        "registerType": "supply-ceiling",
+        "position": {
+          "x": 6831.595833333334,
+          "y": 612.55
+        },
+        "sizeMm": [
+          400,
+          200
+        ],
+        "cfmDesign": 118,
+        "roomId": "kitchen",
+        "elevationMm": 2398.4
+      },
+      "demo_service_0117": {
+        "id": "demo_service_0117",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Kitchen and dining supply",
+        "tags": [
+          "auto"
+        ],
+        "kind": "hvac.register",
+        "registerType": "supply-ceiling",
+        "position": {
+          "x": 8331.595833333333,
+          "y": 2112.55
+        },
+        "sizeMm": [
+          400,
+          200
+        ],
+        "cfmDesign": 118,
+        "roomId": "kitchen",
+        "elevationMm": 2398.4
+      },
+      "demo_service_0123": {
+        "id": "demo_service_0123",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Living and entry supply",
+        "tags": [
+          "auto"
+        ],
+        "kind": "hvac.register",
+        "registerType": "supply-floor",
+        "position": {
+          "x": 9562.55,
+          "y": 9307.159375
+        },
+        "sizeMm": [
+          300,
+          100
+        ],
+        "cfmDesign": 130,
+        "roomId": "living",
+        "elevationMm": 0
+      },
+      "demo_service_0121": {
+        "id": "demo_service_0121",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Living and entry supply",
+        "tags": [
+          "auto"
+        ],
+        "kind": "hvac.register",
+        "registerType": "supply-floor",
+        "position": {
+          "x": 562.55,
+          "y": 8307.159375
+        },
+        "sizeMm": [
+          300,
+          100
+        ],
+        "cfmDesign": 130,
+        "roomId": "living",
+        "elevationMm": 0
+      },
+      "demo_service_0120": {
+        "id": "demo_service_0120",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Living and entry supply",
+        "tags": [
+          "auto"
+        ],
+        "kind": "hvac.register",
+        "registerType": "supply-floor",
+        "position": {
+          "x": 3562.55,
+          "y": 9307.159375
+        },
+        "sizeMm": [
+          300,
+          100
+        ],
+        "cfmDesign": 130,
+        "roomId": "living",
+        "elevationMm": 0
+      },
+      "demo_service_0122": {
+        "id": "demo_service_0122",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Living and entry supply",
+        "tags": [
+          "auto"
+        ],
+        "kind": "hvac.register",
+        "registerType": "supply-floor",
+        "position": {
+          "x": 7312.55,
+          "y": 9307.159375
+        },
+        "sizeMm": [
+          300,
+          100
+        ],
+        "cfmDesign": 130,
+        "roomId": "living",
+        "elevationMm": 0
+      },
+      "demo_service_0118": {
+        "id": "demo_service_0118",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Laundry and mudroom supply",
+        "tags": [
+          "auto"
+        ],
+        "kind": "hvac.register",
+        "registerType": "supply-floor",
+        "position": {
+          "x": 9052.002083333333,
+          "y": 1312.55
+        },
+        "sizeMm": [
+          300,
+          100
+        ],
+        "cfmDesign": 40,
+        "roomId": "laundry",
+        "elevationMm": 0
+      },
+      "demo_service_0111": {
+        "id": "demo_service_0111",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Bedroom 2 supply",
+        "tags": [
+          "auto"
+        ],
+        "kind": "hvac.register",
+        "registerType": "supply-floor",
+        "position": {
+          "x": 13212.885416666666,
+          "y": 562.55
+        },
+        "sizeMm": [
+          300,
+          100
+        ],
+        "cfmDesign": 139,
+        "roomId": "bed2",
+        "elevationMm": 0
+      },
+      "demo_service_0112": {
+        "id": "demo_service_0112",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Bedroom 3 supply",
+        "tags": [
+          "auto"
+        ],
+        "kind": "hvac.register",
+        "registerType": "supply-floor",
+        "position": {
+          "x": 13212.885416666666,
+          "y": 9355.003125
+        },
+        "sizeMm": [
+          300,
+          100
+        ],
+        "cfmDesign": 124,
+        "roomId": "bed3",
+        "elevationMm": 0
+      },
+      "demo_service_0114": {
+        "id": "demo_service_0114",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Bedroom hall supply",
+        "tags": [
+          "auto"
+        ],
+        "kind": "hvac.register",
+        "registerType": "supply-floor",
+        "position": {
+          "x": 11462.885416666666,
+          "y": 3608.596875
+        },
+        "sizeMm": [
+          300,
+          100
+        ],
+        "cfmDesign": 40,
+        "roomId": "hall",
+        "elevationMm": 0
+      },
+      "demo_service_0124": {
+        "id": "demo_service_0124",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Main bathroom supply",
+        "tags": [
+          "auto"
+        ],
+        "kind": "hvac.register",
+        "registerType": "supply-ceiling",
+        "position": {
+          "x": 14218.327083333334,
+          "y": 4158.596875
+        },
+        "sizeMm": [
+          400,
+          200
+        ],
+        "cfmDesign": 46,
+        "roomId": "bath",
+        "elevationMm": 2398.4
+      },
+      "demo_service_0125": {
+        "id": "demo_service_0125",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Mechanical room supply",
+        "tags": [
+          "auto"
+        ],
+        "kind": "hvac.register",
+        "registerType": "supply-floor",
+        "position": {
+          "x": 12668.327083333334,
+          "y": 5406.440625
+        },
+        "sizeMm": [
+          300,
+          100
+        ],
+        "cfmDesign": 40,
+        "roomId": "mechanical",
+        "elevationMm": 0
+      },
+      "demo_service_0113": {
+        "id": "demo_service_0113",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Bedroom hall return",
+        "tags": [
+          "auto",
+          "return"
+        ],
+        "kind": "hvac.register",
+        "registerType": "return-wall",
+        "position": {
+          "x": 12321.177083333334,
+          "y": 4888.596875
+        },
+        "sizeMm": [
+          500,
+          300
+        ],
+        "cfmDesign": 716,
+        "roomId": "hall",
+        "elevationMm": 350
+      },
+      "demo_service_0119": {
+        "id": "demo_service_0119",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Living and entry return",
+        "tags": [
+          "auto",
+          "return"
+        ],
+        "kind": "hvac.register",
+        "registerType": "return-ceiling",
+        "position": {
+          "x": 7382.55,
+          "y": 9277.159375
+        },
+        "sizeMm": [
+          500,
+          300
+        ],
+        "cfmDesign": 716,
+        "roomId": "living",
+        "elevationMm": 2398.4
+      },
+      "demo_service_0109": {
+        "id": "demo_service_0109",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Ensuite exhaust",
+        "kind": "hvac.equipment",
+        "equipmentType": "exhaust-fan",
+        "position": {
+          "x": 1287.9916666666668,
+          "y": 5775.721875000001
+        },
+        "rotation": 0,
+        "cfm": 80,
+        "elevationMm": 2248.4
+      },
+      "demo_service_0095": {
+        "id": "demo_service_0095",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Walk-in closet light",
+        "kind": "electrical.device",
+        "deviceType": "ceiling-light",
+        "position": {
+          "x": 3397.5145833333336,
+          "y": 5326.260937499997
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0004",
+        "wattsOrVa": 60,
+        "label": "Walk-in closet light"
+      },
+      "demo_service_0033": {
+        "id": "demo_service_0033",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Coat closet light",
+        "kind": "electrical.device",
+        "deviceType": "ceiling-light",
+        "position": {
+          "x": 6411.118749999999,
+          "y": 9221.5890625
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0004",
+        "wattsOrVa": 60,
+        "label": "Coat closet light"
+      },
+      "demo_service_0019": {
+        "id": "demo_service_0019",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Bedroom 2 closet light",
+        "kind": "electrical.device",
+        "deviceType": "ceiling-light",
+        "position": {
+          "x": 13945.129166666688,
+          "y": 2929.135937500002
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0004",
+        "wattsOrVa": 60,
+        "label": "Bedroom 2 closet light"
+      },
+      "demo_service_0024": {
+        "id": "demo_service_0024",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Bedroom 3 closet light",
+        "kind": "electrical.device",
+        "deviceType": "ceiling-light",
+        "position": {
+          "x": 13945.129166666688,
+          "y": 6824.464062500013
+        },
+        "mountHeightMm": 2438.4,
+        "circuitId": "demo_service_0004",
+        "wattsOrVa": 60,
+        "label": "Bedroom 3 closet light"
+      },
+      "demo_service_0110": {
+        "id": "demo_service_0110",
+        "systemId": "hvac",
+        "levelId": "ground",
+        "name": "Main bathroom exhaust",
+        "kind": "hvac.equipment",
+        "equipmentType": "exhaust-fan",
+        "position": {
+          "x": 13493.088541666664,
+          "y": 4277.518749999995
+        },
+        "rotation": 0,
+        "cfm": 80,
+        "elevationMm": 2248.4
+      },
+      "demo_service_0013": {
+        "id": "demo_service_0013",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Kitchen small appliance 1",
+        "hostId": "demo_service_0096",
+        "kind": "electrical.circuit",
+        "panelId": "demo_service_0096",
+        "breakerAmps": 20,
+        "poles": 1,
+        "wireGauge": 12,
+        "protection": "gfci",
+        "label": "Kitchen small appliance 1",
+        "slot": 14
+      },
+      "demo_service_0015": {
+        "id": "demo_service_0015",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Kitchen small appliance 2",
+        "hostId": "demo_service_0096",
+        "kind": "electrical.circuit",
+        "panelId": "demo_service_0096",
+        "breakerAmps": 20,
+        "poles": 1,
+        "wireGauge": 12,
+        "protection": "gfci",
+        "label": "Kitchen small appliance 2",
+        "slot": 15
+      },
+      "demo_service_0004": {
+        "id": "demo_service_0004",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 1",
+        "hostId": "demo_service_0096",
+        "kind": "electrical.circuit",
+        "panelId": "demo_service_0096",
+        "breakerAmps": 15,
+        "poles": 1,
+        "wireGauge": 14,
+        "protection": "none",
+        "label": "General lighting 1",
+        "slot": 16
+      },
+      "demo_service_0100": {
+        "id": "demo_service_0100",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 1 home run",
+        "hostId": "demo_service_0002",
+        "kind": "electrical.wire-run",
+        "points": [
+          {
+            "x": 13492.885416666666,
+            "y": 6375.003125
+          },
+          {
+            "x": 4301.595833333334,
+            "y": 6375.003125
+          },
+          {
+            "x": 4301.595833333334,
+            "y": 3399.234375
+          },
+          {
+            "x": 4001.595833333334,
+            "y": 3399.234375
+          },
+          {
+            "x": 4001.595833333334,
+            "y": 4277.518749999999
+          },
+          {
+            "x": 1287.55,
+            "y": 4277.518749999999
+          },
+          {
+            "x": 82.55,
+            "y": 4277.518749999999
+          },
+          {
+            "x": 82.55,
+            "y": 3977.5187499999993
+          },
+          {
+            "x": 82.55,
+            "y": 82.55
+          },
+          {
+            "x": 382.55,
+            "y": 82.55
+          },
+          {
+            "x": 3982.55,
+            "y": 82.55
+          },
+          {
+            "x": 4901.595833333334,
+            "y": 82.55
+          },
+          {
+            "x": 6101.595833333334,
+            "y": 82.55
+          }
+        ],
+        "circuitId": "demo_service_0002",
+        "gauge": 14,
+        "cableType": "NM-B 14/2",
+        "fromId": "demo_service_0096",
+        "toId": "demo_service_0071"
+      },
+      "demo_service_0101": {
+        "id": "demo_service_0101",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 2 home run",
+        "hostId": "demo_service_0005",
+        "kind": "electrical.wire-run",
+        "points": [
+          {
+            "x": 13492.885416666666,
+            "y": 6375.003125
+          },
+          {
+            "x": 13492.885416666666,
+            "y": 2778.5968749999997
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 2778.5968749999997
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 2479.675
+          },
+          {
+            "x": 10638.763541666667,
+            "y": 2479.675
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 2479.675
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 1882.5499999999997
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 682.5500000000002
+          },
+          {
+            "x": 10931.525,
+            "y": 682.5500000000002
+          },
+          {
+            "x": 10931.525,
+            "y": 82.55
+          },
+          {
+            "x": 11082.205208333333,
+            "y": 82.55
+          },
+          {
+            "x": 8822.002083333333,
+            "y": 82.55
+          },
+          {
+            "x": 8822.002083333333,
+            "y": 682.55
+          },
+          {
+            "x": 8822.002083333333,
+            "y": 1879.675
+          },
+          {
+            "x": 8822.002083333333,
+            "y": 2479.675
+          },
+          {
+            "x": 9126.802083333332,
+            "y": 2479.675
+          }
+        ],
+        "circuitId": "demo_service_0005",
+        "gauge": 14,
+        "cableType": "NM-B 14/2",
+        "fromId": "demo_service_0096",
+        "toId": "demo_service_0074"
+      },
+      "demo_service_0103": {
+        "id": "demo_service_0103",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 3 home run",
+        "hostId": "demo_service_0007",
+        "kind": "electrical.wire-run",
+        "points": [
+          {
+            "x": 13492.885416666666,
+            "y": 6375.003125
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 6375.003125
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 8023.026562499999
+          },
+          {
+            "x": 9924.917708333332,
+            "y": 8023.026562499999
+          },
+          {
+            "x": 9924.917708333332,
+            "y": 9671.05
+          },
+          {
+            "x": 7358.194791666667,
+            "y": 9671.05
+          },
+          {
+            "x": 5808.397916666666,
+            "y": 9671.05
+          },
+          {
+            "x": 5808.397916666666,
+            "y": 9221.5890625
+          },
+          {
+            "x": 1908.3979166666657,
+            "y": 9221.5890625
+          },
+          {
+            "x": 1908.3979166666657,
+            "y": 9671.05
+          },
+          {
+            "x": 1908.3979166666657,
+            "y": 7273.925
+          },
+          {
+            "x": 1287.9916666666666,
+            "y": 7273.925
+          },
+          {
+            "x": 1287.9916666666666,
+            "y": 1006.5500000000003
+          },
+          {
+            "x": 4301.595833333334,
+            "y": 1006.5500000000003
+          },
+          {
+            "x": 4301.595833333334,
+            "y": 4577.159375
+          },
+          {
+            "x": 9728.804166666665,
+            "y": 4577.159375
+          }
+        ],
+        "circuitId": "demo_service_0007",
+        "gauge": 14,
+        "cableType": "NM-B 14/2",
+        "fromId": "demo_service_0096",
+        "toId": "demo_service_0075"
+      },
+      "demo_service_0105": {
+        "id": "demo_service_0105",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 4 home run",
+        "hostId": "demo_service_0009",
+        "kind": "electrical.wire-run",
+        "points": [
+          {
+            "x": 13492.885416666666,
+            "y": 6375.003125
+          },
+          {
+            "x": 13492.885416666666,
+            "y": 6824.4640625
+          },
+          {
+            "x": 13342.408333333333,
+            "y": 6824.4640625
+          },
+          {
+            "x": 12287.646874999999,
+            "y": 6824.4640625
+          },
+          {
+            "x": 12287.646874999999,
+            "y": 6375.003125
+          },
+          {
+            "x": 14547.85,
+            "y": 6375.003125
+          },
+          {
+            "x": 14547.85,
+            "y": 8472.4875
+          },
+          {
+            "x": 12890.367708333333,
+            "y": 8472.4875
+          },
+          {
+            "x": 12890.367708333333,
+            "y": 9671.05
+          },
+          {
+            "x": 13342.408333333333,
+            "y": 9671.05
+          },
+          {
+            "x": 13342.408333333333,
+            "y": 2929.1359375
+          },
+          {
+            "x": 13342.408333333333,
+            "y": 1281.1125
+          },
+          {
+            "x": 14547.85,
+            "y": 1281.1125
+          },
+          {
+            "x": 12890.367708333333,
+            "y": 1281.1125
+          },
+          {
+            "x": 12890.367708333333,
+            "y": 82.55
+          },
+          {
+            "x": 82.55,
+            "y": 82.55
+          },
+          {
+            "x": 82.55,
+            "y": 8472.4875
+          }
+        ],
+        "circuitId": "demo_service_0009",
+        "gauge": 14,
+        "cableType": "NM-B 14/2",
+        "fromId": "demo_service_0096",
+        "toId": "demo_service_0061"
+      },
+      "demo_service_0106": {
+        "id": "demo_service_0106",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 5 home run",
+        "hostId": "demo_service_0010",
+        "kind": "electrical.wire-run",
+        "points": [
+          {
+            "x": 13492.885416666666,
+            "y": 6375.003125
+          },
+          {
+            "x": 14547.85,
+            "y": 6375.003125
+          },
+          {
+            "x": 14547.85,
+            "y": 5775.721875
+          },
+          {
+            "x": 14547.85,
+            "y": 5176.440625
+          },
+          {
+            "x": 13043.327083333334,
+            "y": 5176.440625
+          },
+          {
+            "x": 13043.327083333334,
+            "y": 3190.05
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 3190.05
+          },
+          {
+            "x": 4301.595833333334,
+            "y": 3190.05
+          },
+          {
+            "x": 4301.595833333334,
+            "y": 5890.05
+          },
+          {
+            "x": 4301.595833333334,
+            "y": 4277.518749999999
+          },
+          {
+            "x": 2090.05,
+            "y": 4277.518749999999
+          },
+          {
+            "x": 82.55,
+            "y": 4277.518749999999
+          },
+          {
+            "x": 82.55,
+            "y": 2063.5499999999993
+          },
+          {
+            "x": 82.55,
+            "y": 9563.55
+          },
+          {
+            "x": 3890.05,
+            "y": 9563.55
+          },
+          {
+            "x": 3890.05,
+            "y": 9671.05
+          }
+        ],
+        "circuitId": "demo_service_0010",
+        "gauge": 14,
+        "cableType": "NM-B 14/2",
+        "fromId": "demo_service_0096",
+        "toId": "demo_service_0054"
+      },
+      "demo_service_0107": {
+        "id": "demo_service_0107",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 6 home run",
+        "hostId": "demo_service_0011",
+        "kind": "electrical.wire-run",
+        "points": [
+          {
+            "x": 13492.885416666666,
+            "y": 6375.003125
+          },
+          {
+            "x": 13540.385416666666,
+            "y": 6375.003125
+          },
+          {
+            "x": 12440.385416666666,
+            "y": 6375.003125
+          },
+          {
+            "x": 13445.827083333334,
+            "y": 6375.003125
+          },
+          {
+            "x": 13445.827083333334,
+            "y": 5176.440625
+          }
+        ],
+        "circuitId": "demo_service_0011",
+        "gauge": 14,
+        "cableType": "NM-B 14/2",
+        "fromId": "demo_service_0096",
+        "toId": "demo_service_0035"
+      },
+      "demo_service_0097": {
+        "id": "demo_service_0097",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Bathroom home run",
+        "hostId": "demo_service_0001",
+        "kind": "electrical.wire-run",
+        "points": [
+          {
+            "x": 13492.885416666666,
+            "y": 6375.003125
+          },
+          {
+            "x": 13492.885416666666,
+            "y": 4277.518749999995
+          },
+          {
+            "x": 1287.9916666666668,
+            "y": 4277.518749999995
+          },
+          {
+            "x": 1287.9916666666668,
+            "y": 5775.721875000001
+          }
+        ],
+        "circuitId": "demo_service_0001",
+        "gauge": 12,
+        "cableType": "NM-B 12/2",
+        "fromId": "demo_service_0096",
+        "toId": "demo_service_0063"
+      },
+      "demo_service_0108": {
+        "id": "demo_service_0108",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "Laundry home run",
+        "hostId": "demo_service_0016",
+        "kind": "electrical.wire-run",
+        "points": [
+          {
+            "x": 13492.885416666666,
+            "y": 6375.003125
+          },
+          {
+            "x": 13492.885416666666,
+            "y": 1281.1125000000002
+          },
+          {
+            "x": 9876.763541666667,
+            "y": 1281.1125000000002
+          },
+          {
+            "x": 9876.763541666667,
+            "y": 82.55
+          },
+          {
+            "x": 9690.05,
+            "y": 82.55
+          }
+        ],
+        "circuitId": "demo_service_0016",
+        "gauge": 12,
+        "cableType": "NM-B 12/2",
+        "fromId": "demo_service_0096",
+        "toId": "demo_service_0082"
+      },
+      "demo_service_0098": {
+        "id": "demo_service_0098",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 1 home run",
+        "hostId": "demo_service_0003",
+        "kind": "electrical.wire-run",
+        "points": [
+          {
+            "x": 13492.885416666666,
+            "y": 6375.003125
+          },
+          {
+            "x": 13492.885416666666,
+            "y": 3786.096875
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 3786.096875
+          },
+          {
+            "x": 9009.095833333333,
+            "y": 3786.096875
+          },
+          {
+            "x": 9009.095833333333,
+            "y": 4577.159375
+          },
+          {
+            "x": 9009.095833333333,
+            "y": 2479.675
+          },
+          {
+            "x": 9229.502083333333,
+            "y": 2479.675
+          },
+          {
+            "x": 7358.474938725491,
+            "y": 2479.675
+          },
+          {
+            "x": 7358.474938725491,
+            "y": 2533.0711667387545
+          },
+          {
+            "x": 4301.595833333334,
+            "y": 2533.0711667387545
+          },
+          {
+            "x": 4301.595833333334,
+            "y": 2690.05
+          },
+          {
+            "x": 4301.595833333334,
+            "y": 4590.05
+          },
+          {
+            "x": 2990.05,
+            "y": 4590.05
+          },
+          {
+            "x": 2990.05,
+            "y": 4277.518749999999
+          },
+          {
+            "x": 1390.05,
+            "y": 4277.518749999999
+          },
+          {
+            "x": 2192.072916666667,
+            "y": 4277.518749999999
+          },
+          {
+            "x": 2192.072916666667,
+            "y": 2180.034375
+          },
+          {
+            "x": 2192.072916666667,
+            "y": 7380.416423752545
+          },
+          {
+            "x": 6528.655450186694,
+            "y": 7380.416423752545
+          }
+        ],
+        "circuitId": "demo_service_0003",
+        "gauge": 14,
+        "cableType": "NM-B 14/2",
+        "fromId": "demo_service_0096",
+        "toId": "demo_service_0083"
+      },
+      "demo_service_0102": {
+        "id": "demo_service_0102",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 2 home run",
+        "hostId": "demo_service_0006",
+        "kind": "electrical.wire-run",
+        "points": [
+          {
+            "x": 13492.885416666666,
+            "y": 6375.003125
+          },
+          {
+            "x": 13492.885416666666,
+            "y": 7082.503125
+          },
+          {
+            "x": 13342.408333333333,
+            "y": 7082.503125
+          },
+          {
+            "x": 12774.247180810386,
+            "y": 7082.503125
+          },
+          {
+            "x": 12774.247180810386,
+            "y": 8154.978397362378
+          },
+          {
+            "x": 12774.247180810386,
+            "y": 6375.003125
+          },
+          {
+            "x": 12340.385416666666,
+            "y": 6375.003125
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 6375.003125
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 5986.096875
+          },
+          {
+            "x": 11232.885416666666,
+            "y": 4876.800000000004
+          },
+          {
+            "x": 11835.606250000012,
+            "y": 4876.800000000004
+          },
+          {
+            "x": 11835.606250000012,
+            "y": 3378.596875
+          },
+          {
+            "x": 12340.385416666666,
+            "y": 3378.596875
+          },
+          {
+            "x": 12340.385416666666,
+            "y": 2587.175
+          },
+          {
+            "x": 13342.408333333333,
+            "y": 2587.175
+          },
+          {
+            "x": 13342.408333333333,
+            "y": 1598.6216026376153
+          },
+          {
+            "x": 12774.247180810398,
+            "y": 1598.6216026376153
+          },
+          {
+            "x": 7013.839583333334,
+            "y": 1598.6216026376153
+          },
+          {
+            "x": 7013.839583333334,
+            "y": 8879.628125
+          },
+          {
+            "x": 7013.839583333334,
+            "y": 9671.05
+          },
+          {
+            "x": 7490.049999999999,
+            "y": 9671.05
+          }
+        ],
+        "circuitId": "demo_service_0006",
+        "gauge": 14,
+        "cableType": "NM-B 14/2",
+        "fromId": "demo_service_0096",
+        "toId": "demo_service_0087"
+      },
+      "demo_service_0104": {
+        "id": "demo_service_0104",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 3 home run",
+        "hostId": "demo_service_0008",
+        "kind": "electrical.wire-run",
+        "points": [
+          {
+            "x": 13492.885416666666,
+            "y": 6375.003125
+          },
+          {
+            "x": 13492.885416666666,
+            "y": 5775.721874999997
+          },
+          {
+            "x": 12438.327083333334,
+            "y": 5775.721874999997
+          },
+          {
+            "x": 12438.327083333334,
+            "y": 5186.096875
+          },
+          {
+            "x": 12438.327083333334,
+            "y": 4876.800000000004
+          },
+          {
+            "x": 12235.606250000012,
+            "y": 4876.800000000004
+          },
+          {
+            "x": 11835.606250000012,
+            "y": 4876.800000000004
+          },
+          {
+            "x": 12438.327083333334,
+            "y": 4876.800000000004
+          },
+          {
+            "x": 12438.327083333334,
+            "y": 4486.096875
+          },
+          {
+            "x": 12438.327083333334,
+            "y": 1598.6216026376153
+          },
+          {
+            "x": 12774.247180810398,
+            "y": 1598.6216026376153
+          },
+          {
+            "x": 12774.247180810398,
+            "y": 8154.978397362378
+          },
+          {
+            "x": 12774.247180810386,
+            "y": 2180.034375
+          },
+          {
+            "x": 2192.072916666667,
+            "y": 2180.034375
+          }
+        ],
+        "circuitId": "demo_service_0008",
+        "gauge": 14,
+        "cableType": "NM-B 14/2",
+        "fromId": "demo_service_0096",
+        "toId": "demo_service_0091"
+      },
+      "demo_service_0099": {
+        "id": "demo_service_0099",
+        "systemId": "electrical",
+        "levelId": "ground",
+        "name": "General lighting 1 home run",
+        "hostId": "demo_service_0004",
+        "kind": "electrical.wire-run",
+        "points": [
+          {
+            "x": 13492.885416666666,
+            "y": 6375.003125
+          },
+          {
+            "x": 13492.885416666666,
+            "y": 6824.464062500013
+          },
+          {
+            "x": 13945.129166666688,
+            "y": 6824.464062500013
+          },
+          {
+            "x": 13945.129166666688,
+            "y": 2929.135937500002
+          },
+          {
+            "x": 13945.129166666688,
+            "y": 9221.5890625
+          },
+          {
+            "x": 6411.118749999999,
+            "y": 9221.5890625
+          },
+          {
+            "x": 6411.118749999999,
+            "y": 5326.260937499997
+          },
+          {
+            "x": 3397.5145833333336,
+            "y": 5326.260937499997
+          }
+        ],
+        "circuitId": "demo_service_0004",
+        "gauge": 14,
+        "cableType": "NM-B 14/2",
+        "fromId": "demo_service_0096",
+        "toId": "demo_service_0095"
+      }
+    },
+    "settings": {
+      "climate": "mixed",
+      "currency": "CAD",
+      "units": "imperial"
+    },
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  "storeys": 1,
+  "frontDesign": null,
+  "rules": {
+    "setting": "options-interior",
+    "locked": {
+      "exteriorWalls": true,
+      "roof": true,
+      "stairs": true,
+      "windows": false,
+      "exteriorDoors": true
+    },
+    "limits": {
+      "maxWidthMm": 9753.6,
+      "maxDepthMm": 14630.400000000001,
+      "maxFloorAreaM2": 142.69906944000002
+    },
+    "notes": [
+      "Homes ship from the factory in sections, so the outside size can't grow.",
+      "Kitchens and bathrooms stay along the plumbing wall.",
+      "Confirm all changes with the factory before ordering."
+    ]
+  }
+}

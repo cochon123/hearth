@@ -1,0 +1,5 @@
+{
+  "rule": "no-desktop-bridge",
+  "state": "on",
+  "files": {}
+}

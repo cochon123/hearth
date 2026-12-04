@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" class="h-full antialiased">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Hearth</title>
+    <meta name="description" content="Design the whole house. Every system, one model." />
+    <link rel="icon" href="/hearth-logo.png" />
+    <link rel="apple-touch-icon" href="/hearth-logo.png" />
+    <!--theme-bootstrap-->
+    <!-- The first screen, painted from this file alone: what the studio looks like while it opens (its bar, its chat column and its house panel), in the studio's colours for the person's theme. -->
+    <style>
+      :root { --b: oklch(1 0 0); --f: oklch(0.145 0 0); --m: oklch(0.556 0 0); --l: oklch(0.922 0 0); --c: oklch(0.985 0 0); }
+      .dark { --b: oklch(0.145 0 0); --f: oklch(0.985 0 0); --m: oklch(0.708 0 0); --l: oklch(1 0 0 / 10%); --c: oklch(0.205 0 0); }
+      html, body { margin: 0; height: 100%; background: var(--b); color: var(--f); font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+      .shell { display: flex; flex-direction: column; height: 100dvh; }
+      .bar { display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 14px; border-bottom: 1px solid var(--l); flex: none; }
+      .bar img { width: 24px; height: 24px; border-radius: 6px; }
+      .bar b { font-family: Idiqlat, Georgia, "Times New Roman", serif; font-weight: 400; font-size: 20px; letter-spacing: 0.01em; }
+      .body { display: flex; flex: 1; min-height: 0; }
+      .chat { flex: 0 0 min(38%, 460px); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; border-right: 1px solid var(--l); background: var(--c); }
+      .chat img { width: 64px; height: 64px; border-radius: 14px; }
+      .chat .line { width: min(70%, 280px); height: 10px; border-radius: 5px; background: var(--l); }
+      .chat .box { width: calc(100% - 32px); height: 44px; margin: 0 16px 16px; border: 1px solid var(--l); border-radius: 12px; align-self: stretch; }
+      .house { flex: 1; display: flex; align-items: center; justify-content: center; background-image: radial-gradient(var(--l) 1px, transparent 1px); background-size: 24px 24px; }
+      .note { margin: 0; font-size: 14px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--m); animation: breathe 1.6s ease-in-out infinite; }
+      @keyframes breathe { 50% { opacity: 0.45; } }
+      @media (max-width: 760px) { .chat { display: none; } }
+      @media (prefers-reduced-motion: reduce) { .note { animation: none; } }
+    </style>
+  </head>
+  <body class="min-h-full bg-background font-sans text-foreground">
+    <!-- React replaces everything inside #root when the page has loaded. A company's page has its own mark and name where `data-brand-*` are (apps/company/server/page.mts). -->
+    <div id="root">
+      <div class="shell" role="status" aria-label="Opening the house">
+        <div class="bar"><img data-brand-mark="24" src="/hearth-logo.png" width="24" height="24" alt="" /><b data-brand-name>Hearth</b></div>
+        <div class="body">
+          <div class="chat">
+            <img data-brand-mark="64" src="/hearth-logo.png" width="64" height="64" alt="" />
+            <div class="line"></div>
+            <div class="line" style="width: min(50%, 200px)"></div>
+            <div style="flex: 1"></div>
+            <div class="box"></div>
+          </div>
+          <div class="house"><p class="note" data-opening>Opening the house</p></div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/entry/boot.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "name": "@hearth/words",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Everything Hearth says, as data: a code and its parameters, the tables that put them in words for each language, and the formats of measures, money, dates and counts. No screen.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./findings": "./src/findings.ts",
+    "./ledger": "./src/ledger.ts",
+    "./feedback": "./src/feedback.ts",
+    "./catalogue": "./src/catalogue.ts",
+    "./chat": "./src/chat.ts",
+    "./walkthrough": "./src/walkthrough.ts",
+    "./views": "./src/views.ts"
+  },
+  "scripts": {
+    "typecheck": "node ../../scripts/typecheck.mjs -p .",
+    "test": "vitest run",
+    "compile": "../../node_modules/.bin/tsx scripts/compile.ts"
+  },
+  "dependencies": {
+    "@lingui/core": "6.12.0"
+  },
+  "devDependencies": {
+    "@lingui/message-utils": "6.12.0",
+    "@types/node": "^22.20.2",
+    "vitest": "^5.0.0"
+  }
+}

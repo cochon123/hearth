@@ -1,0 +1,205 @@
+@keyframes hearth-live-tool-shine {
+  from {
+    background-position:
+      -4.5rem 0,
+      0 0;
+  }
+  to {
+    background-position:
+      calc(100% + 4.5rem) 0,
+      0 0;
+  }
+}
+
+@keyframes hearth-live-activity-focus {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes hearth-live-activity-focus-counter {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+/* Settled work is a quiet, readable history. Keep assistant formatting from
+   turning every short progress heading into a bright bold row. */
+[data-work-history] .chat-markdown {
+  line-height: 1.55;
+}
+
+[data-work-history] .chat-markdown p {
+  margin-block: 0.2rem;
+}
+
+[data-work-history] .chat-markdown :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0.25rem 0 0.15rem;
+  color: var(--muted-foreground);
+  font-size: inherit;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: inherit;
+  text-transform: none;
+  text-wrap: pretty;
+}
+
+[data-work-history] .chat-markdown strong {
+  color: inherit;
+  font-weight: 400;
+}
+
+[data-work-history] .chat-markdown :is(ul, ol) {
+  margin-block: 0.2rem;
+  padding-left: 1.1rem;
+}
+
+[data-work-history] .chat-markdown li {
+  margin-block: 0.1rem;
+}
+
+.live-tool-shine {
+  color: transparent;
+  background-image:
+    linear-gradient(to right, transparent, var(--foreground), transparent),
+    linear-gradient(var(--muted-foreground), var(--muted-foreground));
+  background-size:
+    4.5rem 100%,
+    100% 100%;
+  background-repeat: no-repeat;
+  background-clip: text;
+  animation: hearth-live-tool-shine 2.2s steps(30) infinite;
+  animation-play-state: var(--visible-animation-state, running);
+}
+
+.live-activity-focus {
+  --live-activity-focus-width: 4.5rem;
+  right: auto;
+  left: calc(-1 * var(--live-activity-focus-width));
+  width: calc(100% + var(--live-activity-focus-width) + var(--live-activity-focus-width));
+  mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    rgb(0 0 0 / 12%) 0.675rem,
+    rgb(0 0 0 / 55%) 1.575rem,
+    black 2.25rem,
+    rgb(0 0 0 / 55%) 2.925rem,
+    rgb(0 0 0 / 12%) 3.825rem,
+    transparent var(--live-activity-focus-width),
+    transparent 100%
+  );
+  mask-repeat: no-repeat;
+  animation: hearth-live-activity-focus 2.2s linear infinite;
+  animation-play-state: var(--visible-animation-state, running);
+}
+
+.live-activity-focus-counter {
+  animation: hearth-live-activity-focus-counter 2.2s linear infinite;
+  animation-play-state: var(--visible-animation-state, running);
+}
+
+/* NOTE: do not add positioning rules for .live-activity-focus-aligned here.
+   Its width/margin come from the `live-activity-focus-aligned` utility in
+   globals.css. A padding rule here once squeezed the sweep duplicate into a
+   ~13px slot, which rendered as a stray bright stub at the end of the word. */
+
+.visible-animate-spin {
+  animation: spin 1s linear infinite;
+  animation-play-state: var(--visible-animation-state, running);
+}
+
+.surface-glass,
+.hearth-jump-latest {
+  background: color-mix(in oklch, var(--card) 78%, transparent);
+  border: 1px solid color-mix(in oklch, var(--border) 80%, transparent);
+  box-shadow: 0 8px 28px color-mix(in oklch, var(--foreground) 8%, transparent);
+  backdrop-filter: blur(16px);
+}
+
+@keyframes hearth-turn-slide-out {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+    max-height: 40rem;
+  }
+  to {
+    transform: translateX(-42%);
+    opacity: 0;
+    max-height: 0;
+  }
+}
+
+.hearth-turn-slide-out {
+  animation: hearth-turn-slide-out var(--duration-fast) var(--ease-smooth-out) forwards;
+  animation-play-state: var(--visible-animation-state, running);
+}
+
+/*
+  User-message hover actions. Do not drive this with Tailwind `opacity-0` +
+  `group-hover:opacity-100`: those utilities share 0,1,0 specificity with
+  `opacity-0`, and `group-hover` is often wrapped in `@media (hover: hover)`,
+  so the toolbar can stay invisible while its buttons still receive pointer
+  events (tooltip without an icon; click/`focus-within` then "poof").
+  Native :hover/:focus-within on the row, with pointer-events gated until
+  the row is actually hovered, so a tooltip cannot fire on a ghost control.
+*/
+[data-timeline-kind="user"] [data-user-meta] {
+  opacity: 0;
+  pointer-events: none;
+}
+
+[data-timeline-kind="user"]:is(:hover, :focus-within) [data-user-meta] {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/*
+  The same for the answer's footer: copy and the time show while the answer is
+  pointed at (the footer is a row of its own, so the row marks itself with
+  data-pointed), while the footer itself is, or while it has the keyboard.
+*/
+[data-timeline-kind="turn-footer"] [data-turn-meta] {
+  opacity: 0;
+  pointer-events: none;
+}
+
+[data-timeline-kind="turn-footer"]:is([data-pointed="true"], :hover, :focus-within) [data-turn-meta] {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@media (pointer: coarse) {
+  [data-timeline-kind="user"] [data-user-meta],
+  [data-timeline-kind="turn-footer"] [data-turn-meta] {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .live-tool-shine,
+  .live-activity-focus,
+  .live-activity-focus-counter,
+  .visible-animate-spin {
+    animation: none !important;
+    color: inherit;
+    background-image: none;
+    mask-image: none;
+  }
+
+  .hearth-turn-slide-out {
+    animation: none !important;
+    display: none;
+  }
+
+  [data-timeline-kind="user"] [data-user-meta],
+  [data-timeline-kind="turn-footer"] [data-turn-meta] {
+    transition: none;
+  }
+}

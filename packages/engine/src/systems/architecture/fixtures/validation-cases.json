@@ -1,0 +1,155 @@
+{
+  "description": "Stable architecture validation fixtures for varied house footprints and subtle plan failures. Findings are concept-stage checks, not code certification.",
+  "cases": [
+    {
+      "id": "open-to-sky-courtyard-explicit",
+      "form": "courtyard",
+      "scope": "arch.envelope.uncovered",
+      "description": "An explicitly tagged courtyard is intentionally open to the sky.",
+      "levels": [{ "id": "ground", "name": "Ground", "elevationMm": 0, "heightMm": 2900, "order": 0 }],
+      "rooms": [
+        { "id": "patio", "levelId": "ground", "roomType": "other", "tags": ["envelope:open-to-sky"], "polygon": [{ "x": 0, "y": 0 }, { "x": 3000, "y": 0 }, { "x": 3000, "y": 3000 }, { "x": 0, "y": 3000 }] }
+      ],
+      "expectedCodes": []
+    },
+    {
+      "id": "unmarked-open-room-needs-roof",
+      "form": "single-storey",
+      "scope": "arch.envelope.uncovered",
+      "description": "An ordinary unroofed room without an explicit open-to-sky designation is incomplete.",
+      "levels": [{ "id": "ground", "name": "Ground", "elevationMm": 0, "heightMm": 2900, "order": 0 }],
+      "rooms": [
+        { "id": "room", "levelId": "ground", "roomType": "other", "polygon": [{ "x": 0, "y": 0 }, { "x": 3000, "y": 0 }, { "x": 3000, "y": 3000 }, { "x": 0, "y": 3000 }] }
+      ],
+      "expectedCodes": ["arch.envelope.uncovered"]
+    },
+    {
+      "id": "courtyard-wings-share-edges",
+      "form": "courtyard",
+      "scope": "arch.room.overlap",
+      "description": "Four wings around an open court meet at edges without occupying the same floor area.",
+      "levels": [{ "id": "ground", "name": "Ground", "elevationMm": 0, "heightMm": 2900, "order": 0 }],
+      "rooms": [
+        { "id": "north", "levelId": "ground", "roomType": "living", "polygon": [{ "x": 0, "y": 0 }, { "x": 6000, "y": 0 }, { "x": 6000, "y": 2500 }, { "x": 0, "y": 2500 }] },
+        { "id": "east", "levelId": "ground", "roomType": "dining", "polygon": [{ "x": 6000, "y": 0 }, { "x": 8500, "y": 0 }, { "x": 8500, "y": 6000 }, { "x": 6000, "y": 6000 }] },
+        { "id": "south", "levelId": "ground", "roomType": "kitchen", "polygon": [{ "x": 0, "y": 6000 }, { "x": 6000, "y": 6000 }, { "x": 6000, "y": 8500 }, { "x": 0, "y": 8500 }] },
+        { "id": "west", "levelId": "ground", "roomType": "study", "polygon": [{ "x": 0, "y": 2500 }, { "x": 2500, "y": 2500 }, { "x": 2500, "y": 6000 }, { "x": 0, "y": 6000 }] }
+      ],
+      "roofs": [
+        { "id": "north-roof", "levelId": "ground", "polygon": [{ "x": 0, "y": 0 }, { "x": 6000, "y": 0 }, { "x": 6000, "y": 2500 }, { "x": 0, "y": 2500 }] },
+        { "id": "east-roof", "levelId": "ground", "polygon": [{ "x": 6000, "y": 0 }, { "x": 8500, "y": 0 }, { "x": 8500, "y": 6000 }, { "x": 6000, "y": 6000 }] },
+        { "id": "south-roof", "levelId": "ground", "polygon": [{ "x": 0, "y": 6000 }, { "x": 6000, "y": 6000 }, { "x": 6000, "y": 8500 }, { "x": 0, "y": 8500 }] },
+        { "id": "west-roof", "levelId": "ground", "polygon": [{ "x": 0, "y": 2500 }, { "x": 2500, "y": 2500 }, { "x": 2500, "y": 6000 }, { "x": 0, "y": 6000 }] }
+      ],
+      "expectedCodes": [],
+      "knownBlindSpot": "This case checks only room-footprint overlap. It omits envelope, structure, doors, daylight, and services; zero findings do not mean the house is complete."
+    },
+    {
+      "id": "rotated-overlapping-wings",
+      "form": "angled-plan",
+      "scope": "arch.room.overlap",
+      "description": "A diagonal wing crosses the main room; vertex-only axis-aligned checks can miss this class of overlap.",
+      "levels": [{ "id": "ground", "name": "Ground", "elevationMm": 0, "heightMm": 2900, "order": 0 }],
+      "rooms": [
+        { "id": "main", "levelId": "ground", "roomType": "living", "polygon": [{ "x": 0, "y": 0 }, { "x": 5000, "y": 0 }, { "x": 5000, "y": 4000 }, { "x": 0, "y": 4000 }] },
+        { "id": "angled", "levelId": "ground", "roomType": "dining", "polygon": [{ "x": 4000, "y": -500 }, { "x": 6000, "y": 1500 }, { "x": 3000, "y": 4500 }, { "x": 1000, "y": 2500 }] }
+      ],
+      "expectedCodes": ["arch.room.overlap"]
+    },
+    {
+      "id": "split-level-stair-not-stacked",
+      "form": "split-level",
+      "scope": "arch.circulation.level.stair",
+      "description": "The stair footprint on the upper level misses the footprint below, so the storeys cannot connect as modeled.",
+      "levels": [
+        { "id": "lower", "name": "Lower", "elevationMm": 0, "heightMm": 2700, "order": 0 },
+        { "id": "upper", "name": "Upper", "elevationMm": 2700, "heightMm": 2700, "order": 1 }
+      ],
+      "rooms": [
+        { "id": "lower-stair", "levelId": "lower", "roomType": "stair", "polygon": [{ "x": 0, "y": 0 }, { "x": 3500, "y": 0 }, { "x": 3500, "y": 2000 }, { "x": 0, "y": 2000 }] },
+        { "id": "upper-stair", "levelId": "upper", "roomType": "stair", "polygon": [{ "x": 6000, "y": 0 }, { "x": 9500, "y": 0 }, { "x": 9500, "y": 2000 }, { "x": 6000, "y": 2000 }] }
+      ],
+      "expectedCodes": ["arch.circulation.level.stair"]
+    },
+    {
+      "id": "bedroom-window-on-distant-wing",
+      "form": "courtyard",
+      "scope": "arch.life.egress",
+      "description": "A large bedroom window on the same long wall is too far from the room to serve as its rescue opening.",
+      "levels": [{ "id": "ground", "name": "Ground", "elevationMm": 0, "heightMm": 2700, "order": 0 }],
+      "rooms": [
+        { "id": "bedroom", "levelId": "ground", "roomType": "bedroom", "polygon": [{ "x": 0, "y": 0 }, { "x": 4000, "y": 0 }, { "x": 4000, "y": 3500 }, { "x": 0, "y": 3500 }] }
+      ],
+      "walls": [
+        { "id": "long-exterior", "levelId": "ground", "a": { "x": 0, "y": 0 }, "b": { "x": 9000, "y": 0 }, "wallRole": "external" },
+        { "id": "bedroom-entry-wall", "levelId": "ground", "a": { "x": 4000, "y": 0 }, "b": { "x": 4000, "y": 3500 }, "wallRole": "internal" }
+      ],
+      "doors": [
+        { "id": "bedroom-entry", "levelId": "ground", "wallId": "bedroom-entry-wall", "offsetMm": 500, "widthMm": 900 }
+      ],
+      "windows": [
+        { "id": "distant-window", "levelId": "ground", "wallId": "long-exterior", "offsetMm": 6000, "widthMm": 1200, "heightMm": 1200, "sillHeightMm": 800 }
+      ],
+      "roofs": [
+        { "id": "bedroom-roof", "levelId": "ground", "polygon": [{ "x": 0, "y": 0 }, { "x": 4000, "y": 0 }, { "x": 4000, "y": 3500 }, { "x": 0, "y": 3500 }] }
+      ],
+      "expectedCodes": ["arch.life.egress"]
+    },
+    {
+      "id": "setback-upper-floor-without-roof",
+      "form": "stepped-two-storey",
+      "description": "A smaller upper floor leaves a lower-storey roof area, but no roof element or enclosure is modeled.",
+      "levels": [
+        { "id": "ground", "name": "Ground", "elevationMm": 0, "heightMm": 2900, "order": 0 },
+        { "id": "upper", "name": "Upper", "elevationMm": 2900, "heightMm": 2700, "order": 1 }
+      ],
+      "rooms": [
+        { "id": "lower-living", "levelId": "ground", "roomType": "living", "polygon": [{ "x": 4000, "y": 2000 }, { "x": 9000, "y": 2000 }, { "x": 9000, "y": 7000 }, { "x": 4000, "y": 7000 }] },
+        { "id": "lower-stair", "levelId": "ground", "roomType": "stair", "polygon": [{ "x": 0, "y": 0 }, { "x": 3500, "y": 0 }, { "x": 3500, "y": 2000 }, { "x": 0, "y": 2000 }] },
+        { "id": "upper-stair", "levelId": "upper", "roomType": "stair", "polygon": [{ "x": 0, "y": 0 }, { "x": 3500, "y": 0 }, { "x": 3500, "y": 2000 }, { "x": 0, "y": 2000 }] },
+        { "id": "upper-study", "levelId": "upper", "roomType": "study", "polygon": [{ "x": 3500, "y": 0 }, { "x": 8500, "y": 0 }, { "x": 8500, "y": 5000 }, { "x": 3500, "y": 5000 }] }
+      ],
+      "roofs": [
+        { "id": "upper-roof", "levelId": "upper", "polygon": [{ "x": 3500, "y": 0 }, { "x": 8500, "y": 0 }, { "x": 8500, "y": 5000 }, { "x": 3500, "y": 5000 }] }
+      ],
+      "walls": [
+        { "id": "upper-stair-partition", "levelId": "upper", "a": { "x": 3500, "y": 0 }, "b": { "x": 3500, "y": 2000 }, "wallRole": "internal" }
+      ],
+      "doors": [
+        { "id": "upper-study-door", "levelId": "upper", "wallId": "upper-stair-partition", "offsetMm": 500, "widthMm": 900 }
+      ],
+      "scope": "arch.envelope.uncovered",
+      "expectedCodes": ["arch.envelope.uncovered"]
+    },
+    {
+      "id": "setback-upper-floor-covered-by-roof",
+      "form": "stepped-two-storey",
+      "scope": "arch.envelope.uncovered",
+      "description": "The lower floor extends beyond the upper floor, and a roof footprint covers the full lower floor.",
+      "levels": [
+        { "id": "ground", "name": "Ground", "elevationMm": 0, "heightMm": 2900, "order": 0 },
+        { "id": "upper", "name": "Upper", "elevationMm": 2900, "heightMm": 2700, "order": 1 }
+      ],
+      "rooms": [
+        { "id": "lower-living", "levelId": "ground", "roomType": "living", "polygon": [{ "x": 0, "y": 0 }, { "x": 9000, "y": 0 }, { "x": 9000, "y": 7000 }, { "x": 0, "y": 7000 }] },
+        { "id": "upper-study", "levelId": "upper", "roomType": "study", "polygon": [{ "x": 3000, "y": 2000 }, { "x": 8000, "y": 2000 }, { "x": 8000, "y": 6000 }, { "x": 3000, "y": 6000 }] }
+      ],
+      "roofs": [
+        { "id": "lower-roof", "levelId": "ground", "polygon": [{ "x": 0, "y": 0 }, { "x": 9000, "y": 0 }, { "x": 9000, "y": 7000 }, { "x": 0, "y": 7000 }] },
+        { "id": "upper-roof", "levelId": "upper", "polygon": [{ "x": 3000, "y": 2000 }, { "x": 8000, "y": 2000 }, { "x": 8000, "y": 6000 }, { "x": 3000, "y": 6000 }] }
+      ],
+      "expectedCodes": []
+    },
+    {
+      "id": "empty-skeletal-plan",
+      "form": "unresolved-massing",
+      "scope": "completion-gate-only",
+      "description": "An empty house has no floor plan, structure, walls, roof, entry, or rooms.",
+      "levels": [{ "id": "ground", "name": "Ground", "elevationMm": 0, "heightMm": 2700, "order": 0 }],
+      "rooms": [],
+      "expectedCodes": [],
+      "readiness": "incomplete",
+      "knownBlindSpot": "A separate completion gate must reject a plan with no room program or building systems, even when no technical validator can find a modeled violation."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@hearth/language",
+  "version": "0.0.0",
+  "private": true,
+  "description": "How the AI reads and changes a house in one step: the house as text, questions and edits as small scripts in a sandbox, a private copy that is kept or thrown away, and every problem heard back.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "node ../../scripts/typecheck.mjs -p .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@hearth/checks": "workspace:*",
+    "@hearth/engine": "workspace:*",
+    "@hearth/rules": "workspace:*",
+    "@hearth/words": "workspace:*",
+    "@jitl/quickjs-singlefile-browser-release-sync": "0.32.0",
+    "quickjs-emscripten-core": "0.32.0",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.2",
+    "vitest": "^5.0.0"
+  }
+}

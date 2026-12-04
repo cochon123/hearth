@@ -1,0 +1,62 @@
+{
+  "bench:b01-cottage": {
+    "sources": 113,
+    "hash": "e81e1af722c16414d057374b27c809bd398219a0"
+  },
+  "bench:b02-family": {
+    "sources": 161,
+    "hash": "b93e42c83c976ae63015baf1f44514be3368e973"
+  },
+  "bench:b03-ranch": {
+    "sources": 177,
+    "hash": "2c13956b2ac9154cd2bd7e566a217b3718072a6f"
+  },
+  "bench:b09-courtyard": {
+    "sources": 75,
+    "hash": "862e07818a8769b566eecac56637eb199b6394bc"
+  },
+  "bench:b11-farmhouse": {
+    "sources": 163,
+    "hash": "8600a8e0e0a0fe446dfa1b266a0a898bb892173a"
+  },
+  "bench:b12-tiny": {
+    "sources": 62,
+    "hash": "3f2967abfe48ac1baada008af4ed6d75b319eb17"
+  },
+  "bench:b18-multigen": {
+    "sources": 109,
+    "hash": "4e9d230e6625905ed488bf5e055a4f4572164f62"
+  },
+  "bench:bulk-layout-garage": {
+    "sources": 120,
+    "hash": "642453d920d61c45039c0a9b0d3e2ecf015c7a4a"
+  },
+  "bench:edit-simple-bath": {
+    "sources": 113,
+    "hash": "e81e1af722c16414d057374b27c809bd398219a0"
+  },
+  "bench:finishes-walkthrough-coloured": {
+    "sources": 91,
+    "hash": "9c372f58d94a82107b0c2a893ce26859d740bc6b"
+  },
+  "sample:two-storey": {
+    "sources": 91,
+    "hash": "9c372f58d94a82107b0c2a893ce26859d740bc6b"
+  },
+  "sample:not-a-square": {
+    "sources": 147,
+    "hash": "675b80dd5506b569dae4adf5cf2323008b5284e1"
+  },
+  "sample:services": {
+    "sources": 44,
+    "hash": "429dc72819cb03e8ebe681d49936f10632f70f3c"
+  },
+  "fixture:bedroom-window-on-distant-wing": {
+    "sources": 7,
+    "hash": "15bc4df80a68659dc6b918eb646ea61219411dc8"
+  },
+  "fixture:setback-upper-floor-without-roof": {
+    "sources": 6,
+    "hash": "1e1e2a551dc8b31c08d6673b82bc9d6991e177eb"
+  }
+}

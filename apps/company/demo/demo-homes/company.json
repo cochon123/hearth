@@ -1,0 +1,41 @@
+{
+  "slug": "demo-homes",
+  "name": "Demo Homes",
+  "tagline": "Made for the way you live.",
+  "colors": {
+    "primary": "#294B45",
+    "accent": "#9A6846"
+  },
+  "status": "pilot",
+  "units": "imperial",
+  "currency": "CAD",
+  "changeSetting": "options-interior",
+  "poweredBy": true,
+  "disclaimer": null,
+  "inboxEmail": "requests@demo-homes.example",
+  "tier": "starter",
+  "designerAllowancePerYear": 300,
+  "monthlyAiCeilingUsd": 25,
+  "buyerDailyTurnLimit": 40,
+  "rules": {
+    "setting": "options-interior",
+    "locked": {
+      "exteriorWalls": true,
+      "roof": true,
+      "stairs": true,
+      "windows": false,
+      "exteriorDoors": true
+    },
+    "limits": {
+      "maxWidthMm": null,
+      "maxDepthMm": null,
+      "maxFloorAreaM2": null
+    },
+    "notes": [
+      "Homes ship from the factory in sections, so the outside size can't grow.",
+      "Kitchens and bathrooms stay along the plumbing wall.",
+      "Confirm all changes with the factory before ordering."
+    ],
+    "finishes": "included"
+  }
+}

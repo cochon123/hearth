@@ -1,0 +1,1789 @@
+{
+  "bench:b01-cottage": [
+    {
+      "id": "struct.wall.opening.w_north",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “North exterior wall” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "w_north",
+        "win_living_n"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_d3d60e6126"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.w_south",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “South exterior wall” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "w_south",
+        "win_living_s"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_d3d60e6126"
+        }
+      }
+    },
+    {
+      "id": "struct.roof.support.roof_main",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.roof.support",
+      "message": "“Simple cottage roof” spans 9.60 m between the walls and beams that hold it up. A roof like this reaches about 9.00 m without help.",
+      "suggestion": "Add a load-bearing wall or a beam with posts under the middle of the roof, or narrow the roof.",
+      "elementIds": [
+        "roof_main"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_d3d60e6126"
+        }
+      }
+    }
+  ],
+  "bench:b02-family": [
+    {
+      "id": "struct.wall.bearing.missing.u_n",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“u_n” on Upper is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "u_n"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "u_n",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.u_e",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“u_e” on Upper is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "u_e"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "u_e",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.u_s",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“u_s” on Upper is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "u_s"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "u_s",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.u_w",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“u_w” on Upper is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "u_w"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "u_w",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.g_n",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“g_n” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "g_n"
+      ],
+      "levelId": "lvl_265d873b5c",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "g_n",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.g_e",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“g_e” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "g_e"
+      ],
+      "levelId": "lvl_265d873b5c",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "g_e",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.g_w",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“g_w” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "g_w"
+      ],
+      "levelId": "lvl_265d873b5c",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "g_w",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.g_s",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“g_s” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "g_s"
+      ],
+      "levelId": "lvl_265d873b5c",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "g_s",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.g_part1",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“g_part1” on Ground is not marked load-bearing, but the plan needs it to be. It shortens the floor span above it, which would otherwise run past what floor joists can reach.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "g_part1"
+      ],
+      "levelId": "lvl_265d873b5c",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "g_part1",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.floor.span.r_open",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.floor.span",
+      "title": "The floor above spans too far",
+      "message": "“Open Kitchen & Living” on Ground has a clear span of 7.50 m under the floor above. Ordinary floor joists reach about 4.50 m.",
+      "suggestion": "Add a beam with posts under the middle of that span, or a load-bearing wall.",
+      "elementIds": [
+        "r_open"
+      ],
+      "levelId": "lvl_265d873b5c",
+      "roomId": "r_open",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_265d873b5c"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.g_n",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “g_n” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "g_n",
+        "w_living",
+        "w_kitchen"
+      ],
+      "levelId": "lvl_265d873b5c",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_265d873b5c"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.g_w",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “g_w” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "g_w",
+        "w_bed1_side"
+      ],
+      "levelId": "lvl_265d873b5c",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_265d873b5c"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.g_s",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “g_s” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "g_s",
+        "w_bed1"
+      ],
+      "levelId": "lvl_265d873b5c",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_265d873b5c"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.u_s",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “u_s” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "u_s",
+        "w_bed3"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_upper"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.u_w",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “u_w” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "u_w",
+        "w_bed2",
+        "w_bed2_side",
+        "w_bed3_side"
+      ],
+      "levelId": "lvl_upper",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_upper"
+        }
+      }
+    },
+    {
+      "id": "struct.lateral.bracing.lvl_265d873b5c.west.g_w",
+      "systemId": "structure",
+      "severity": "warning",
+      "code": "struct.lateral.bracing",
+      "message": "The west side of Ground has no solid stretch of 0.90 m or more near the end of the line, where the wall must resist being pushed over.",
+      "suggestion": "Make the openings on that side narrower or fewer, or leave a solid stretch of wall at the corners.",
+      "elementIds": [
+        "g_w"
+      ],
+      "levelId": "lvl_265d873b5c"
+    }
+  ],
+  "bench:b03-ranch": [
+    {
+      "id": "struct.wall.bearing.missing.wall_bed2_bed3",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“wall_bed2_bed3” on Ground is not marked load-bearing, but the plan needs it to be. It shortens the roof span above it, which would otherwise run past what the roof framing can reach.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "wall_bed2_bed3"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "wall_bed2_bed3",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.wall_bath_south",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“wall_bath_south” on Ground is not marked load-bearing, but the plan needs it to be. It shortens the roof span above it, which would otherwise run past what the roof framing can reach.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "wall_bath_south"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "wall_bath_south",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.wall_kitchen_south",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“wall_kitchen_south” on Ground is not marked load-bearing, but the plan needs it to be. It shortens the roof span above it, which would otherwise run past what the roof framing can reach.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "wall_kitchen_south"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "wall_kitchen_south",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.wall_east",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “wall_east” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "wall_east",
+        "win_living1",
+        "win_living2",
+        "win_kitchen"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_f6c0e217d1"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.wall_north",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “wall_north” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "wall_north",
+        "win_kitchen_north",
+        "win_kitchen_north2"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_f6c0e217d1"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.wall_south",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “wall_south” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "wall_south",
+        "win_living_south"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_f6c0e217d1"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.wall_west",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “wall_west” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "wall_west",
+        "win_bed2",
+        "win_bed1",
+        "win_bed3"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_f6c0e217d1"
+        }
+      }
+    },
+    {
+      "id": "struct.roof.support.roof_main",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.roof.support",
+      "message": "“Low-slope ranch roof” spans 10.60 m between the walls and beams that hold it up. A roof like this reaches about 9.00 m without help.",
+      "suggestion": "Add a load-bearing wall or a beam with posts under the middle of the roof, or narrow the roof.",
+      "elementIds": [
+        "roof_main"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_f6c0e217d1"
+        }
+      }
+    },
+    {
+      "id": "struct.lateral.bracing.lvl_f6c0e217d1.east.wall_east",
+      "systemId": "structure",
+      "severity": "warning",
+      "code": "struct.lateral.bracing",
+      "message": "The east side of Ground has no solid stretch of 0.90 m or more near the end of the line, where the wall must resist being pushed over.",
+      "suggestion": "Make the openings on that side narrower or fewer, or leave a solid stretch of wall at the corners.",
+      "elementIds": [
+        "wall_east"
+      ],
+      "levelId": "lvl_f6c0e217d1"
+    }
+  ],
+  "bench:b09-courtyard": [
+    {
+      "id": "struct.wall.bearing.missing.w_north",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“w_north” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "w_north"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "w_north",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.w_east",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“w_east” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "w_east"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "w_east",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.w_south",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“w_south” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "w_south"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "w_south",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.w_west",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“w_west” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "w_west"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "w_west",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.w_pat_s",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“w_pat_s” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "w_pat_s"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "w_pat_s",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.w_pat_n",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“w_pat_n” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "w_pat_n"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "w_pat_n",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.w_pat_e",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“w_pat_e” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "w_pat_e"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "w_pat_e",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.w_pat_w",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“w_pat_w” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "w_pat_w"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "w_pat_w",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.w_part_nw",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“w_part_nw” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "w_part_nw"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "w_part_nw",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.w_part_ne",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“w_part_ne” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "w_part_ne"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "w_part_ne",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.w_part_sw",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“w_part_sw” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "w_part_sw"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "w_part_sw",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.w_part_se",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“w_part_se” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "w_part_se"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "w_part_se",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.w_bath_w",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“w_bath_w” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "w_bath_w"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "w_bath_w",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.w_bath_s",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“w_bath_s” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "w_bath_s"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "w_bath_s",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.w_bed2_s",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“w_bed2_s” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "w_bed2_s"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "w_bed2_s",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.w_north",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “w_north” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "w_north",
+        "win_kitchen"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_408c27b05e"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.w_east",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “w_east” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "w_east",
+        "win_main",
+        "win_main_side"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_408c27b05e"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.w_south",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “w_south” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "w_south",
+        "win_living",
+        "win_dining"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_408c27b05e"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.w_west",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “w_west” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "w_west",
+        "win_bed2"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_408c27b05e"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.w_pat_s",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “w_pat_s” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "w_pat_s",
+        "d_living_slider"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_408c27b05e"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.w_pat_e",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “w_pat_e” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "w_pat_e",
+        "d_main_slider"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_408c27b05e"
+        }
+      }
+    },
+    {
+      "id": "struct.lateral.bracing.lvl_408c27b05e.north.w_pat_s",
+      "systemId": "structure",
+      "severity": "warning",
+      "code": "struct.lateral.bracing",
+      "message": "The north side of Ground has no solid stretch of 0.90 m or more near the start of the line, where the wall must resist being pushed over.",
+      "suggestion": "Make the openings on that side narrower or fewer, or leave a solid stretch of wall at the corners.",
+      "elementIds": [
+        "w_pat_s"
+      ],
+      "levelId": "lvl_408c27b05e"
+    },
+    {
+      "id": "struct.lateral.bracing.lvl_408c27b05e.west.w_pat_e",
+      "systemId": "structure",
+      "severity": "warning",
+      "code": "struct.lateral.bracing",
+      "message": "The west side of Ground has no solid stretch of 0.90 m or more near the end of the line, where the wall must resist being pushed over.",
+      "suggestion": "Make the openings on that side narrower or fewer, or leave a solid stretch of wall at the corners.",
+      "elementIds": [
+        "w_pat_e"
+      ],
+      "levelId": "lvl_408c27b05e"
+    }
+  ],
+  "bench:b11-farmhouse": [
+    {
+      "id": "struct.wall.bearing.missing.g_kitchen_s",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“g_kitchen_s” on Ground is not marked load-bearing, but the plan needs it to be. It shortens the roof span above it, which would otherwise run past what the roof framing can reach.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "g_kitchen_s"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "g_kitchen_s",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.g_bath_w",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“g_bath_w” on Ground is not marked load-bearing, but the plan needs it to be. It shortens the roof span above it, which would otherwise run past what the roof framing can reach.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "g_bath_w"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "g_bath_w",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.g_pantry_s",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“g_pantry_s” on Ground is not marked load-bearing, but the plan needs it to be. It shortens the roof span above it, which would otherwise run past what the roof framing can reach.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "g_pantry_s"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "g_pantry_s",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.g_ext_n",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “g_ext_n” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "g_ext_n",
+        "g_kitchen_n"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_bd8c313006"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.g_ext_e",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “g_ext_e” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "g_ext_e",
+        "g_dining_e"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_bd8c313006"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.g_ext_w",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “g_ext_w” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "g_ext_w",
+        "g_living_w"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_bd8c313006"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.g_ext_s",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “g_ext_s” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "g_ext_s",
+        "g_living_s",
+        "g_dining_s"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_bd8c313006"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.u_ext_n",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “u_ext_n” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "u_ext_n",
+        "u_bed1_n",
+        "u_bed2_n"
+      ],
+      "levelId": "lvl_up_4bed",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_up_4bed"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.u_ext_s",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “u_ext_s” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "u_ext_s",
+        "u_bed3_s",
+        "u_bed4_s"
+      ],
+      "levelId": "lvl_up_4bed",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_up_4bed"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.u_ext_e",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “u_ext_e” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "u_ext_e",
+        "u_bed2_e",
+        "u_bed4_e"
+      ],
+      "levelId": "lvl_up_4bed",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_up_4bed"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.u_ext_w",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “u_ext_w” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "u_ext_w",
+        "u_bed1_w",
+        "u_bed3_w"
+      ],
+      "levelId": "lvl_up_4bed",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_up_4bed"
+        }
+      }
+    },
+    {
+      "id": "struct.roof.support.roof_wraparound_porch",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.roof.support",
+      "message": "“Wraparound Porch Roof” spans 14.10 m between the walls and beams that hold it up. A roof like this reaches about 4.80 m without help.",
+      "suggestion": "Add a load-bearing wall or a beam with posts under the middle of the roof, or narrow the roof.",
+      "elementIds": [
+        "roof_wraparound_porch"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_bd8c313006"
+        }
+      }
+    },
+    {
+      "id": "struct.roof.support.roof_main",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.roof.support",
+      "message": "“Gabled Farmhouse Roof” spans 12.00 m between the walls and beams that hold it up. A roof like this reaches about 9.00 m without help.",
+      "suggestion": "Add a load-bearing wall or a beam with posts under the middle of the roof, or narrow the roof.",
+      "elementIds": [
+        "roof_main"
+      ],
+      "levelId": "lvl_up_4bed",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_up_4bed"
+        }
+      }
+    },
+    {
+      "id": "struct.roof.support.edge.roof_wraparound_porch",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.roof.support",
+      "message": "An edge of “Wraparound Porch Roof” runs about 18.30 m with no wall, beam or post under it within 1.20 m. The roof floats there.",
+      "suggestion": "Bring a load-bearing wall or a beam with posts under that edge, or pull the roof back to the walls.",
+      "elementIds": [
+        "roof_wraparound_porch"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_bd8c313006"
+        }
+      }
+    }
+  ],
+  "bench:b12-tiny": [
+    {
+      "id": "struct.lateral.bracing.lvl_c746634e5a.east.w_east",
+      "systemId": "structure",
+      "severity": "warning",
+      "code": "struct.lateral.bracing",
+      "message": "The east side of Ground has no solid stretch of 0.90 m or more near the end of the line, where the wall must resist being pushed over.",
+      "suggestion": "Make the openings on that side narrower or fewer, or leave a solid stretch of wall at the corners.",
+      "elementIds": [
+        "w_east"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "struct.lateral.bracing.lvl_c746634e5a.south.w_south",
+      "systemId": "structure",
+      "severity": "warning",
+      "code": "struct.lateral.bracing",
+      "message": "The south side of Ground has no solid stretch of 0.90 m or more near the start of the line, where the wall must resist being pushed over.",
+      "suggestion": "Make the openings on that side narrower or fewer, or leave a solid stretch of wall at the corners.",
+      "elementIds": [
+        "w_south"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "struct.lateral.bracing.lvl_c746634e5a.west.w_west",
+      "systemId": "structure",
+      "severity": "warning",
+      "code": "struct.lateral.bracing",
+      "message": "The west side of Ground has no solid stretch of 0.90 m or more near the end of the line, where the wall must resist being pushed over.",
+      "suggestion": "Make the openings on that side narrower or fewer, or leave a solid stretch of wall at the corners.",
+      "elementIds": [
+        "w_west"
+      ],
+      "levelId": "lvl_c746634e5a"
+    }
+  ],
+  "bench:b18-multigen": [
+    {
+      "id": "struct.wall.bearing.missing.g_w_n",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“g_w_n” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "g_w_n"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "g_w_n",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.g_w_e",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“g_w_e” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "g_w_e"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "g_w_e",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.g_w_w",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“g_w_w” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "g_w_w"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "g_w_w",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.g_w_s",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“g_w_s” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "g_w_s"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "g_w_s",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.g_w_stair_w",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“g_w_stair_w” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "g_w_stair_w"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "g_w_stair_w",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.g_w_stair_e",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“g_w_stair_e” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "g_w_stair_e"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "g_w_stair_e",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.g_w_stair_s",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“g_w_stair_s” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "g_w_stair_s"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "g_w_stair_s",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.bearing.missing.g_w_suite",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“g_w_suite” on Ground is not marked load-bearing, but the plan needs it to be. It shortens the roof span above it, which would otherwise run past what the roof framing can reach.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "g_w_suite"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "g_w_suite",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.g_w_n",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “g_w_n” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "g_w_n",
+        "g_living_win"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_36c2c2d617"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.g_w_e",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “g_w_e” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "g_w_e",
+        "g_living_win2"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_36c2c2d617"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.g_w_s",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “g_w_s” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "g_w_s",
+        "g_dining_win"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_36c2c2d617"
+        }
+      }
+    },
+    {
+      "id": "struct.lateral.bracing.lvl_9d2f8a1c.north.u_w_n",
+      "systemId": "structure",
+      "severity": "warning",
+      "code": "struct.lateral.bracing",
+      "message": "The north side of Upper has no solid stretch of 0.90 m or more near the end of the line, where the wall must resist being pushed over.",
+      "suggestion": "Make the openings on that side narrower or fewer, or leave a solid stretch of wall at the corners.",
+      "elementIds": [
+        "u_w_n"
+      ],
+      "levelId": "lvl_9d2f8a1c"
+    }
+  ],
+  "bench:bulk-layout-garage": [
+    {
+      "id": "struct.wall.opening.w_north",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “North exterior wall” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "w_north",
+        "win_living_n"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_d3d60e6126"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.w_south",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “South exterior wall” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "w_south",
+        "win_living_s"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_d3d60e6126"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.w_garage_north",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “Garage north wall” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "w_garage_north",
+        "door_garage_car"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_d3d60e6126"
+        }
+      }
+    },
+    {
+      "id": "struct.roof.support.roof_main",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.roof.support",
+      "message": "“Simple cottage roof” spans 9.60 m between the walls and beams that hold it up. A roof like this reaches about 9.00 m without help.",
+      "suggestion": "Add a load-bearing wall or a beam with posts under the middle of the roof, or narrow the roof.",
+      "elementIds": [
+        "roof_main"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_d3d60e6126"
+        }
+      }
+    },
+    {
+      "id": "struct.roof.support.edge.roof_main",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.roof.support",
+      "message": "An edge of “Simple cottage roof” runs about 4.97 m with no wall, beam or post under it within 1.20 m. The roof floats there.",
+      "suggestion": "Bring a load-bearing wall or a beam with posts under that edge, or pull the roof back to the walls.",
+      "elementIds": [
+        "roof_main"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_d3d60e6126"
+        }
+      }
+    }
+  ],
+  "bench:edit-simple-bath": [
+    {
+      "id": "struct.wall.opening.w_north",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “North exterior wall” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "w_north",
+        "win_living_n"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_d3d60e6126"
+        }
+      }
+    },
+    {
+      "id": "struct.wall.opening.w_south",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.opening",
+      "message": "Load-bearing wall “South exterior wall” has an opening wider than 1.20 m whose lintel elevation and structural capacity are unverified.",
+      "suggestion": "Specify the header on the opening itself: material, depth and bearing at each side. A plan-view beam or tag cannot clear this finding.",
+      "elementIds": [
+        "w_south",
+        "win_living_s"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_d3d60e6126"
+        }
+      }
+    },
+    {
+      "id": "struct.roof.support.roof_main",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.roof.support",
+      "message": "“Simple cottage roof” spans 9.60 m between the walls and beams that hold it up. A roof like this reaches about 9.00 m without help.",
+      "suggestion": "Add a load-bearing wall or a beam with posts under the middle of the roof, or narrow the roof.",
+      "elementIds": [
+        "roof_main"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "lvl_d3d60e6126"
+        }
+      }
+    }
+  ],
+  "bench:finishes-walkthrough-coloured": [],
+  "sample:two-storey": [],
+  "sample:not-a-square": [],
+  "sample:sample": [],
+  "sample:default": [],
+  "sample:services": [
+    {
+      "id": "struct.wall.bearing.missing.mid_g",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“mid_g” on Ground is not marked load-bearing, but the plan needs it to be. It shortens the floor span above it, which would otherwise run past what floor joists can reach.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "mid_g"
+      ],
+      "levelId": "g",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "mid_g",
+          "isLoadBearing": true
+        }
+      }
+    }
+  ],
+  "fixture:bedroom-window-on-distant-wing": [
+    {
+      "id": "struct.wall.bearing.missing.long-exterior",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.wall.bearing.missing",
+      "title": "This wall has to carry the floor or roof above",
+      "message": "“long-exterior” on Ground is not marked load-bearing, but the plan needs it to be. It is an outside wall with a floor or roof above it.",
+      "suggestion": "Mark it load-bearing, then give any wide opening in it a sized header and make sure it lands on support below.",
+      "elementIds": [
+        "long-exterior"
+      ],
+      "levelId": "ground",
+      "fix": {
+        "type": "structure.setLoadBearing",
+        "payload": {
+          "wallId": "long-exterior",
+          "isLoadBearing": true
+        }
+      }
+    },
+    {
+      "id": "struct.roof.support.edge.bedroom-roof",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.roof.support",
+      "message": "An edge of “bedroom-roof” runs about 4.00 m with no wall, beam or post under it within 1.20 m. The roof floats there.",
+      "suggestion": "Bring a load-bearing wall or a beam with posts under that edge, or pull the roof back to the walls.",
+      "elementIds": [
+        "bedroom-roof"
+      ],
+      "levelId": "ground",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "ground"
+        }
+      }
+    }
+  ],
+  "fixture:setback-upper-floor-without-roof": [
+    {
+      "id": "struct.floor.span.lower-living",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.floor.span",
+      "title": "The floor above spans too far",
+      "message": "“lower-living” on Ground has a clear span of 5.00 m under the floor above. Ordinary floor joists reach about 4.50 m.",
+      "suggestion": "Add a beam with posts under the middle of that span, or a load-bearing wall.",
+      "elementIds": [
+        "lower-living"
+      ],
+      "levelId": "ground",
+      "roomId": "lower-living",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "ground"
+        }
+      }
+    },
+    {
+      "id": "struct.roof.support.edge.upper-roof",
+      "systemId": "structure",
+      "severity": "error",
+      "code": "struct.roof.support",
+      "message": "An edge of “upper-roof” runs about 5.00 m with no wall, beam or post under it within 1.20 m. The roof floats there.",
+      "suggestion": "Bring a load-bearing wall or a beam with posts under that edge, or pull the roof back to the walls.",
+      "elementIds": [
+        "upper-roof"
+      ],
+      "levelId": "upper",
+      "fix": {
+        "type": "structure.autoFrame",
+        "payload": {
+          "levelId": "upper"
+        }
+      }
+    }
+  ]
+}

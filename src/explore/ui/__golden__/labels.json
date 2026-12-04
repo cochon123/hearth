@@ -1,0 +1,74 @@
+{
+  "houses": {
+    "bench:b01-cottage": {
+      "answers": 536,
+      "hash": "d10e7c67d943582729e521cc36fe1bcb8dcda1d6"
+    },
+    "bench:b02-family": {
+      "answers": 695,
+      "hash": "eeea16d0a0de5a6ca05e425965bb5e9b8b96bee7"
+    },
+    "bench:b03-ranch": {
+      "answers": 807,
+      "hash": "52c50793a47eac1299333dc45804dacf013ac145"
+    },
+    "bench:b09-courtyard": {
+      "answers": 340,
+      "hash": "317b6d7d9ffcc91f1766f2db4907932d29af1f71"
+    },
+    "bench:b11-farmhouse": {
+      "answers": 697,
+      "hash": "e3197844d06d20c58de6339a99f3b8e71368d50b"
+    },
+    "bench:b12-tiny": {
+      "answers": 281,
+      "hash": "91e0331d774967573877f619979341f90566f90d"
+    },
+    "bench:b18-multigen": {
+      "answers": 431,
+      "hash": "5f4cb0ffd4aa622ccac868da25f411aa3ee6597e"
+    },
+    "bench:bulk-layout-garage": {
+      "answers": 572,
+      "hash": "7a890ecdc4a445ded4ba1eecf00cd09a20e3960d"
+    },
+    "bench:edit-simple-bath": {
+      "answers": 536,
+      "hash": "43e15fa8374b016d67ec84d463e71d785325d0a8"
+    },
+    "bench:finishes-walkthrough-coloured": {
+      "answers": 387,
+      "hash": "d57070608d80a092138fe1c75482317cb1286e1d"
+    },
+    "sample:two-storey": {
+      "answers": 387,
+      "hash": "d57070608d80a092138fe1c75482317cb1286e1d"
+    },
+    "sample:not-a-square": {
+      "answers": 624,
+      "hash": "d2c6cd0ca55d9961104f966f80a667be7de76c55"
+    },
+    "sample:services": {
+      "answers": 157,
+      "hash": "11cafa0e739bf4fcfe85eac7b6b5a904d20b1357"
+    },
+    "fixture:bedroom-window-on-distant-wing": {
+      "answers": 20,
+      "hash": "11eb2a6bf8eab632a7c1ea0fea005c15f479dd14"
+    },
+    "fixture:setback-upper-floor-without-roof": {
+      "answers": 13,
+      "hash": "e21ce6968659fb9a79261f2735e6c5f849ad2f15"
+    }
+  },
+  "serviceWords": {
+    "hvac.equipment:air-handler": "Equipment",
+    "hvac.equipment:exhaust-fan": "Equipment",
+    "hvac.equipment:furnace": "Equipment",
+    "hvac.equipment:heat-pump-outdoor": "Equipment",
+    "hvac.equipment:range-hood": "Equipment",
+    "hvac.register:return-ceiling": "Register",
+    "hvac.register:return-wall": "Register",
+    "hvac.register:supply-ceiling": "Register"
+  }
+}

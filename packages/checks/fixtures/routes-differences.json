@@ -1,0 +1,370 @@
+[
+ {
+  "house": "bench:b02-family",
+  "run": "prun_d0936f39ba",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b02-family",
+  "run": "prun_6c466e10d5",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b02-family",
+  "run": "prun_fb1c86d760",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b02-family",
+  "run": "prun_c92dee557f",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b02-family",
+  "run": "prun_31eb7b8588",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b02-family",
+  "run": "prun_54fbe39a56",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b02-family",
+  "run": "prun_73f42d8c1a",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b02-family",
+  "run": "prun_845887980d",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b02-family",
+  "run": "prun_1dfdbe8bfd",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b02-family",
+  "run": "prun_ce0617614d",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b03-ranch",
+  "run": "elwire_434c589b99",
+  "trade": "power",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b03-ranch",
+  "run": "elwire_7aae4e33e0",
+  "trade": "power",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b03-ranch",
+  "run": "elwire_8e8959de79",
+  "trade": "power",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b03-ranch",
+  "run": "elwire_1e15ee079e",
+  "trade": "power",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b03-ranch",
+  "run": "prun_5ca4168b78",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b03-ranch",
+  "run": "prun_49575c3689",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b03-ranch",
+  "run": "prun_f93051c1be",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "run": "prun_df15fd15c7",
+  "trade": "drain",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "run": "prun_d699ef833b",
+  "trade": "drain",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "run": "prun_de4400817e",
+  "trade": "drain",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "run": "prun_dfd15bfb26",
+  "trade": "drain",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "run": "prun_4aad835d08",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [
+   "outside"
+  ],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "run": "prun_5031e49f37",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "run": "prun_0568280dd5",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "run": "prun_8eecf9d2d4",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "run": "prun_eb66c347ce",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "run": "prun_77853f4b8d",
+  "trade": "water",
+  "was": [
+   "outside"
+  ],
+  "now": [],
+  "clearsWas": [],
+  "clearsNow": [],
+  "reason": "building-spaces"
+ }
+]

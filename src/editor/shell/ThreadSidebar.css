@@ -1,0 +1,70 @@
+/*
+  Conversation rows: the time reads by default, the actions appear on hover.
+  Driven by native :hover/:focus-within on the row (not Tailwind
+  `opacity-0` + `group-hover:opacity-100`): those utilities share specificity
+  with `opacity-0`, and `group-hover` is often wrapped in
+  `@media (hover: hover)`, so the button can stay invisible while still
+  receiving pointer events (tooltip without an icon; click then "poof").
+  Pointer events stay gated until the row is actually hovered, and the row
+  stays revealed while its menu is open (the menu lives in a portal, so the
+  row loses :focus-within while it is up).
+*/
+[data-thread-item] [data-thread-time] {
+  opacity: 1;
+}
+
+[data-thread-item]:is(:hover, :focus-within) [data-thread-time],
+[data-thread-item][data-menu-open="true"] [data-thread-time] {
+  opacity: 0;
+}
+
+[data-thread-item] [data-thread-menu] {
+  opacity: 0;
+  pointer-events: none;
+}
+
+[data-thread-item]:is(:hover, :focus-within) [data-thread-menu],
+[data-thread-item][data-menu-open="true"] [data-thread-menu] {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@media (pointer: coarse) {
+  [data-thread-item] [data-thread-menu] {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-thread-item] [data-thread-time],
+  [data-thread-item] [data-thread-menu] {
+    transition: none;
+  }
+}
+
+/* A house's name: its menu button shows on hover or focus, like a conversation's, and always on a finger. */
+[data-house-header] [data-house-menu] {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--duration-quick) ease-out;
+}
+
+[data-house-header]:is(:hover, :focus-within) [data-house-menu],
+[data-house-header][data-menu-open="true"] [data-house-menu] {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@media (pointer: coarse) {
+  [data-house-header] [data-house-menu] {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-house-header] [data-house-menu] {
+    transition: none;
+  }
+}

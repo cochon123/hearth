@@ -1,0 +1,4 @@
+# Keeps the landing page its own install root, separate from the studio.
+ignoredBuiltDependencies:
+  - sharp
+  - unrs-resolver

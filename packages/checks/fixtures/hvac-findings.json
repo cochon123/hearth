@@ -1,0 +1,2623 @@
+{
+ "bench:b01-cottage": [
+  {
+   "code": "hvac.placement.register-spacing",
+   "elementIds": [
+    "hvac_reg_00526a3ef7",
+    "hvac_reg_892fe8b4e7"
+   ],
+   "id": "hvac.placement.register-spacing.hvac_reg_00526a3ef7.hvac_reg_892fe8b4e7",
+   "levelId": "lvl_d3d60e6126",
+   "message": "These air outlets sit too close together to distribute air evenly.",
+   "severity": "warning",
+   "suggestion": "Spread the outlets around the room and keep supply air away from returns.",
+   "systemId": "hvac",
+   "title": "Air outlets are crowded together"
+  },
+  {
+   "elementIds": [
+    "room_living",
+    "hvac_reg_63902a2a60"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_63902a2a60"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.room_living",
+   "levelId": "lvl_d3d60e6126",
+   "message": "Supply CFM in \u201cLiving / Kitchen\u201d is 100 (22% of the 449 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "room_bed2",
+    "hvac_reg_c2e7f57702"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_c2e7f57702"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.room_bed2",
+   "levelId": "lvl_d3d60e6126",
+   "message": "Supply CFM in \u201cBedroom 2\u201d is 100 (42% of the 238 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "room_bed1",
+    "hvac_reg_1be262671a"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_1be262671a"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.room_bed1",
+   "levelId": "lvl_d3d60e6126",
+   "message": "Supply CFM in \u201cBedroom 1\u201d is 100 (46% of the 218 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  }
+ ],
+ "bench:b02-family": [
+  {
+   "code": "hvac.placement.register-spacing",
+   "elementIds": [
+    "hvac_reg_2eb7393ddb",
+    "hvac_reg_8ef1f770bd"
+   ],
+   "id": "hvac.placement.register-spacing.hvac_reg_2eb7393ddb.hvac_reg_8ef1f770bd",
+   "levelId": "lvl_265d873b5c",
+   "message": "These air outlets sit too close together to distribute air evenly.",
+   "severity": "warning",
+   "suggestion": "Spread the outlets around the room and keep supply air away from returns.",
+   "systemId": "hvac",
+   "title": "Air outlets are crowded together"
+  },
+  {
+   "code": "hvac.placement.register-spacing",
+   "elementIds": [
+    "hvac_reg_32f5e50000",
+    "hvac_reg_a604ea21ac"
+   ],
+   "id": "hvac.placement.register-spacing.hvac_reg_32f5e50000.hvac_reg_a604ea21ac",
+   "levelId": "lvl_265d873b5c",
+   "message": "These air outlets sit too close together to distribute air evenly.",
+   "severity": "warning",
+   "suggestion": "Spread the outlets around the room and keep supply air away from returns.",
+   "systemId": "hvac",
+   "title": "Air outlets are crowded together"
+  },
+  {
+   "code": "hvac.placement.register-spacing",
+   "elementIds": [
+    "hvac_reg_409c816293",
+    "hvac_reg_8cbe975f79"
+   ],
+   "id": "hvac.placement.register-spacing.hvac_reg_409c816293.hvac_reg_8cbe975f79",
+   "levelId": "lvl_265d873b5c",
+   "message": "These air outlets sit too close together to distribute air evenly.",
+   "severity": "warning",
+   "suggestion": "Spread the outlets around the room and keep supply air away from returns.",
+   "systemId": "hvac",
+   "title": "Air outlets are crowded together"
+  },
+  {
+   "code": "hvac.placement.register-spacing",
+   "elementIds": [
+    "hvac_reg_909d464041",
+    "hvac_reg_e8dc4ff249"
+   ],
+   "id": "hvac.placement.register-spacing.hvac_reg_909d464041.hvac_reg_e8dc4ff249",
+   "levelId": "lvl_upper",
+   "message": "These air outlets sit too close together to distribute air evenly.",
+   "severity": "warning",
+   "suggestion": "Spread the outlets around the room and keep supply air away from returns.",
+   "systemId": "hvac",
+   "title": "Air outlets are crowded together"
+  },
+  {
+   "code": "hvac.placement.register-spacing",
+   "elementIds": [
+    "hvac_reg_177521d872",
+    "hvac_reg_4140483a27"
+   ],
+   "id": "hvac.placement.register-spacing.hvac_reg_177521d872.hvac_reg_4140483a27",
+   "levelId": "lvl_upper",
+   "message": "These air outlets sit too close together to distribute air evenly.",
+   "severity": "warning",
+   "suggestion": "Spread the outlets around the room and keep supply air away from returns.",
+   "systemId": "hvac",
+   "title": "Air outlets are crowded together"
+  },
+  {
+   "code": "hvac.placement.register-spacing",
+   "elementIds": [
+    "hvac_reg_177521d872",
+    "hvac_reg_ed93897714"
+   ],
+   "id": "hvac.placement.register-spacing.hvac_reg_177521d872.hvac_reg_ed93897714",
+   "levelId": "lvl_upper",
+   "message": "These air outlets sit too close together to distribute air evenly.",
+   "severity": "warning",
+   "suggestion": "Spread the outlets around the room and keep supply air away from returns.",
+   "systemId": "hvac",
+   "title": "Air outlets are crowded together"
+  },
+  {
+   "code": "hvac.placement.register-spacing",
+   "elementIds": [
+    "hvac_reg_4140483a27",
+    "hvac_reg_ed93897714"
+   ],
+   "id": "hvac.placement.register-spacing.hvac_reg_4140483a27.hvac_reg_ed93897714",
+   "levelId": "lvl_upper",
+   "message": "These air outlets sit too close together to distribute air evenly.",
+   "severity": "warning",
+   "suggestion": "Spread the outlets around the room and keep supply air away from returns.",
+   "systemId": "hvac",
+   "title": "Air outlets are crowded together"
+  },
+  {
+   "code": "hvac.placement.wall",
+   "elementIds": [
+    "hvac_reg_909c0d10ca"
+   ],
+   "id": "hvac.placement.wall.hvac_reg_909c0d10ca",
+   "levelId": "lvl_upper",
+   "message": "\u201cUpper Hall return\u201d is unsupported, past a wall end, or overlaps a door or window.",
+   "severity": "error",
+   "suggestion": "Place its whole back on a solid wall face at the intended height.",
+   "systemId": "hvac",
+   "title": "This fitting has no solid wall behind it"
+  }
+ ],
+ "bench:b03-ranch": [
+  {
+   "code": "hvac.placement.register-spacing",
+   "elementIds": [
+    "hvac_reg_95315ef537",
+    "hvac_reg_d26dce40f1"
+   ],
+   "id": "hvac.placement.register-spacing.hvac_reg_95315ef537.hvac_reg_d26dce40f1",
+   "levelId": "lvl_f6c0e217d1",
+   "message": "These air outlets sit too close together to distribute air evenly.",
+   "severity": "warning",
+   "suggestion": "Spread the outlets around the room and keep supply air away from returns.",
+   "systemId": "hvac",
+   "title": "Air outlets are crowded together"
+  },
+  {
+   "elementIds": [
+    "room_bed1",
+    "hvac_reg_e86a1aad20"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_e86a1aad20"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.room_bed1",
+   "levelId": "lvl_f6c0e217d1",
+   "message": "Supply CFM in \u201cBedroom 1\u201d is 100 (64% of the 155 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "room_bed3",
+    "hvac_reg_d26dce40f1"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_d26dce40f1"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.room_bed3",
+   "levelId": "lvl_f6c0e217d1",
+   "message": "Supply CFM in \u201cBedroom 3\u201d is 100 (63% of the 158 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "room_bed2",
+    "hvac_reg_1536db0a9e"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_1536db0a9e"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.room_bed2",
+   "levelId": "lvl_f6c0e217d1",
+   "message": "Supply CFM in \u201cBedroom 2\u201d is 100 (68% of the 147 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "room_hall",
+    "hvac_reg_b897b70548"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_b897b70548"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.room_hall",
+   "levelId": "lvl_f6c0e217d1",
+   "message": "Supply CFM in \u201cAccessible Hall\u201d is 100 (71% of the 142 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "room_open",
+    "hvac_reg_896ff03237"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_896ff03237"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.room_open",
+   "levelId": "lvl_f6c0e217d1",
+   "message": "Supply CFM in \u201cOpen Living Extension\u201d is 100 (18% of the 546 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "room_living",
+    "hvac_reg_9af8e9c6f2",
+    "hvac_reg_6a94cb2295"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_9af8e9c6f2"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.room_living",
+   "levelId": "lvl_f6c0e217d1",
+   "message": "Supply CFM in \u201cLiving / Dining\u201d is 200 (56% of the 355 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "hvac_eq_849b1afb54",
+    "hvac_eq_cfecb7e51f",
+    "hvac_eq_e98a2049fb"
+   ],
+   "id": "hvac.equipment.oversized",
+   "levelId": "lvl_f6c0e217d1",
+   "message": "Plant cooling capacity (21.0 kW) is more than 125% of the house load (11.0 kW). Short-cycling risk.",
+   "severity": "warning",
+   "systemId": "hvac"
+  }
+ ],
+ "bench:b09-courtyard": [
+  {
+   "code": "hvac.placement.register-spacing",
+   "elementIds": [
+    "hvac_reg_1e54073598",
+    "hvac_reg_516ffe1300"
+   ],
+   "id": "hvac.placement.register-spacing.hvac_reg_1e54073598.hvac_reg_516ffe1300",
+   "levelId": "lvl_408c27b05e",
+   "message": "These air outlets sit too close together to distribute air evenly.",
+   "severity": "warning",
+   "suggestion": "Spread the outlets around the room and keep supply air away from returns.",
+   "systemId": "hvac",
+   "title": "Air outlets are crowded together"
+  },
+  {
+   "elementIds": [
+    "r_kitchen",
+    "hvac_reg_245a3bff0f"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_245a3bff0f"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.r_kitchen",
+   "levelId": "lvl_408c27b05e",
+   "message": "Supply CFM in \u201cKitchen\u201d is 100 (65% of the 155 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "r_entry",
+    "hvac_reg_223f7a3a64"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_223f7a3a64"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.r_entry",
+   "levelId": "lvl_408c27b05e",
+   "message": "Supply CFM in \u201cEntry Hall\u201d is 100 (63% of the 159 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "r_bath",
+    "hvac_reg_516ffe1300"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_516ffe1300"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.r_bath",
+   "levelId": "lvl_408c27b05e",
+   "message": "Supply CFM in \u201cBath\u201d is 100 (56% of the 179 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "r_dining",
+    "hvac_reg_cdd02c74ec"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_cdd02c74ec"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.r_dining",
+   "levelId": "lvl_408c27b05e",
+   "message": "Supply CFM in \u201cDining\u201d is 100 (58% of the 174 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "r_living",
+    "hvac_reg_17d92d9a12"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_17d92d9a12"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.r_living",
+   "levelId": "lvl_408c27b05e",
+   "message": "Supply CFM in \u201cLiving Room\u201d is 100 (49% of the 206 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "r_main",
+    "hvac_reg_b52d0db53c"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_b52d0db53c"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.r_main",
+   "levelId": "lvl_408c27b05e",
+   "message": "Supply CFM in \u201cMain Bedroom\u201d is 100 (41% of the 245 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "r_bed2",
+    "hvac_reg_f52c931333"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_f52c931333"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.r_bed2",
+   "levelId": "lvl_408c27b05e",
+   "message": "Supply CFM in \u201cBedroom 2\u201d is 100 (54% of the 184 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "hvac_eq_ca48e8f8dc",
+    "hvac_eq_f638d99c3d"
+   ],
+   "id": "hvac.equipment.oversized",
+   "levelId": "lvl_408c27b05e",
+   "message": "Plant cooling capacity (21.0 kW) is more than 125% of the house load (8.5 kW). Short-cycling risk.",
+   "severity": "warning",
+   "systemId": "hvac"
+  }
+ ],
+ "bench:b11-farmhouse": [
+  {
+   "code": "hvac.placement.wall",
+   "elementIds": [
+    "hvac_reg_aa96db8b80"
+   ],
+   "id": "hvac.placement.wall.hvac_reg_aa96db8b80",
+   "levelId": "lvl_bd8c313006",
+   "message": "\u201cFitting\u201d is unsupported, past a wall end, or overlaps a door or window.",
+   "severity": "error",
+   "suggestion": "Place its whole back on a solid wall face at the intended height.",
+   "systemId": "hvac",
+   "title": "This fitting has no solid wall behind it"
+  },
+  {
+   "code": "hvac.placement.ceiling",
+   "elementIds": [
+    "hvac_reg_9e4c9fba42"
+   ],
+   "id": "hvac.placement.ceiling.hvac_reg_9e4c9fba42",
+   "levelId": "lvl_up_4bed",
+   "message": "\u201cFitting\u201d sits under an opening or outside the finished ceiling.",
+   "severity": "error",
+   "suggestion": "Move it beneath a continuous ceiling, or choose a wall-mounted fitting.",
+   "systemId": "hvac",
+   "title": "This fitting has no ceiling above it"
+  },
+  {
+   "elementIds": [
+    "g_dining"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 256,
+     "levelId": "lvl_bd8c313006",
+     "name": "Dining Room supply",
+     "position": {
+      "x": 9500,
+      "y": 5000
+     },
+     "registerType": "supply-floor",
+     "roomId": "g_dining"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.g_dining",
+   "levelId": "lvl_bd8c313006",
+   "message": "Conditioned room \u201cDining Room\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "g_living"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 394,
+     "levelId": "lvl_bd8c313006",
+     "name": "Living Room supply",
+     "position": {
+      "x": 3000,
+      "y": 5000
+     },
+     "registerType": "supply-floor",
+     "roomId": "g_living"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.g_living",
+   "levelId": "lvl_bd8c313006",
+   "message": "Conditioned room \u201cLiving Room\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "g_entry"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 212,
+     "levelId": "lvl_bd8c313006",
+     "name": "Entry Hall supply",
+     "position": {
+      "x": 0,
+      "y": 5000
+     },
+     "registerType": "supply-floor",
+     "roomId": "g_entry"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.g_entry",
+   "levelId": "lvl_bd8c313006",
+   "message": "Conditioned room \u201cEntry Hall\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "g_bath"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 104,
+     "levelId": "lvl_bd8c313006",
+     "name": "Powder Room supply",
+     "position": {
+      "x": 13000,
+      "y": 7500
+     },
+     "registerType": "supply-floor",
+     "roomId": "g_bath"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.g_bath",
+   "levelId": "lvl_bd8c313006",
+   "message": "Conditioned room \u201cPowder Room\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "g_kitchen"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 409,
+     "levelId": "lvl_bd8c313006",
+     "name": "Farmhouse Kitchen supply",
+     "position": {
+      "x": 0,
+      "y": 0
+     },
+     "registerType": "supply-floor",
+     "roomId": "g_kitchen"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.g_kitchen",
+   "levelId": "lvl_bd8c313006",
+   "message": "Conditioned room \u201cFarmhouse Kitchen\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  }
+ ],
+ "bench:b12-tiny": [
+  {
+   "code": "hvac.placement.register-spacing",
+   "elementIds": [
+    "hvac_reg_5bdd60ecc2",
+    "hvac_reg_deacf97186"
+   ],
+   "id": "hvac.placement.register-spacing.hvac_reg_5bdd60ecc2.hvac_reg_deacf97186",
+   "levelId": "lvl_c746634e5a",
+   "message": "These air outlets sit too close together to distribute air evenly.",
+   "severity": "warning",
+   "suggestion": "Spread the outlets around the room and keep supply air away from returns.",
+   "systemId": "hvac",
+   "title": "Air outlets are crowded together"
+  },
+  {
+   "elementIds": [
+    "room_sleep",
+    "hvac_reg_d1dd335d19"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_d1dd335d19"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.room_sleep",
+   "levelId": "lvl_c746634e5a",
+   "message": "Supply CFM in \u201cSleeping nook\u201d is 100 (73% of the 138 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "room_sitting",
+    "hvac_reg_8337e08a79"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_8337e08a79"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.room_sitting",
+   "levelId": "lvl_c746634e5a",
+   "message": "Supply CFM in \u201cSitting area\u201d is 100 (75% of the 133 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  }
+ ],
+ "bench:b18-multigen": [
+  {
+   "code": "hvac.placement.wall",
+   "elementIds": [
+    "hvac_reg_e92309ce2d"
+   ],
+   "id": "hvac.placement.wall.hvac_reg_e92309ce2d",
+   "levelId": "lvl_36c2c2d617",
+   "message": "\u201cFitting\u201d is unsupported, past a wall end, or overlaps a door or window.",
+   "severity": "error",
+   "suggestion": "Place its whole back on a solid wall face at the intended height.",
+   "systemId": "hvac",
+   "title": "This fitting has no solid wall behind it"
+  },
+  {
+   "code": "hvac.placement.wall",
+   "elementIds": [
+    "hvac_reg_53600821dc"
+   ],
+   "id": "hvac.placement.wall.hvac_reg_53600821dc",
+   "levelId": "lvl_9d2f8a1c",
+   "message": "\u201cFitting\u201d is unsupported, past a wall end, or overlaps a door or window.",
+   "severity": "error",
+   "suggestion": "Place its whole back on a solid wall face at the intended height.",
+   "systemId": "hvac",
+   "title": "This fitting has no solid wall behind it"
+  },
+  {
+   "code": "hvac.placement.register-spacing",
+   "elementIds": [
+    "hvac_reg_d592ce6bc8",
+    "hvac_reg_eec01c750b"
+   ],
+   "id": "hvac.placement.register-spacing.hvac_reg_d592ce6bc8.hvac_reg_eec01c750b",
+   "levelId": "lvl_9d2f8a1c",
+   "message": "These air outlets sit too close together to distribute air evenly.",
+   "severity": "warning",
+   "suggestion": "Spread the outlets around the room and keep supply air away from returns.",
+   "systemId": "hvac",
+   "title": "Air outlets are crowded together"
+  },
+  {
+   "code": "hvac.placement.register-spacing",
+   "elementIds": [
+    "hvac_reg_30450b33b4",
+    "hvac_reg_e4e6d06754"
+   ],
+   "id": "hvac.placement.register-spacing.hvac_reg_30450b33b4.hvac_reg_e4e6d06754",
+   "levelId": "lvl_9d2f8a1c",
+   "message": "These air outlets sit too close together to distribute air evenly.",
+   "severity": "warning",
+   "suggestion": "Spread the outlets around the room and keep supply air away from returns.",
+   "systemId": "hvac",
+   "title": "Air outlets are crowded together"
+  },
+  {
+   "code": "hvac.placement.register-spacing",
+   "elementIds": [
+    "hvac_reg_c3b882c00a",
+    "hvac_reg_c6608cedd2"
+   ],
+   "id": "hvac.placement.register-spacing.hvac_reg_c3b882c00a.hvac_reg_c6608cedd2",
+   "levelId": "lvl_9d2f8a1c",
+   "message": "These air outlets sit too close together to distribute air evenly.",
+   "severity": "warning",
+   "suggestion": "Spread the outlets around the room and keep supply air away from returns.",
+   "systemId": "hvac",
+   "title": "Air outlets are crowded together"
+  },
+  {
+   "code": "hvac.placement.register-spacing",
+   "elementIds": [
+    "hvac_reg_07a6d350c8",
+    "hvac_reg_f76e4aa81f"
+   ],
+   "id": "hvac.placement.register-spacing.hvac_reg_07a6d350c8.hvac_reg_f76e4aa81f",
+   "levelId": "lvl_36c2c2d617",
+   "message": "These air outlets sit too close together to distribute air evenly.",
+   "severity": "warning",
+   "suggestion": "Spread the outlets around the room and keep supply air away from returns.",
+   "systemId": "hvac",
+   "title": "Air outlets are crowded together"
+  },
+  {
+   "elementIds": [
+    "g_suite_kitchen"
+   ],
+   "fix": {
+    "payload": {
+     "cfm": 250,
+     "equipmentType": "range-hood",
+     "levelId": "lvl_36c2c2d617",
+     "name": "Range hood",
+     "position": {
+      "x": 200,
+      "y": 6700
+     }
+    },
+    "type": "hvac.addEquipment"
+   },
+   "id": "hvac.kitchen.no-hood.g_suite_kitchen",
+   "levelId": "lvl_36c2c2d617",
+   "message": "Kitchen \u201cSuite kitchenette\u201d has no range hood.",
+   "severity": "info",
+   "systemId": "hvac"
+  }
+ ],
+ "bench:bulk-layout-garage": [
+  {
+   "code": "hvac.placement.register-spacing",
+   "elementIds": [
+    "hvac_reg_00526a3ef7",
+    "hvac_reg_892fe8b4e7"
+   ],
+   "id": "hvac.placement.register-spacing.hvac_reg_00526a3ef7.hvac_reg_892fe8b4e7",
+   "levelId": "lvl_d3d60e6126",
+   "message": "These air outlets sit too close together to distribute air evenly.",
+   "severity": "warning",
+   "suggestion": "Spread the outlets around the room and keep supply air away from returns.",
+   "systemId": "hvac",
+   "title": "Air outlets are crowded together"
+  },
+  {
+   "elementIds": [
+    "room_living",
+    "hvac_reg_63902a2a60"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_63902a2a60"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.room_living",
+   "levelId": "lvl_d3d60e6126",
+   "message": "Supply CFM in \u201cLiving / Kitchen\u201d is 100 (23% of the 439 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "room_bed2",
+    "hvac_reg_c2e7f57702"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_c2e7f57702"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.room_bed2",
+   "levelId": "lvl_d3d60e6126",
+   "message": "Supply CFM in \u201cBedroom 2\u201d is 100 (42% of the 238 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "room_bed1",
+    "hvac_reg_1be262671a"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_1be262671a"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.room_bed1",
+   "levelId": "lvl_d3d60e6126",
+   "message": "Supply CFM in \u201cBedroom 1\u201d is 100 (46% of the 218 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  }
+ ],
+ "bench:edit-simple-bath": [
+  {
+   "code": "hvac.placement.register-spacing",
+   "elementIds": [
+    "hvac_reg_00526a3ef7",
+    "hvac_reg_892fe8b4e7"
+   ],
+   "id": "hvac.placement.register-spacing.hvac_reg_00526a3ef7.hvac_reg_892fe8b4e7",
+   "levelId": "lvl_d3d60e6126",
+   "message": "These air outlets sit too close together to distribute air evenly.",
+   "severity": "warning",
+   "suggestion": "Spread the outlets around the room and keep supply air away from returns.",
+   "systemId": "hvac",
+   "title": "Air outlets are crowded together"
+  },
+  {
+   "elementIds": [
+    "room_living",
+    "hvac_reg_63902a2a60"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_63902a2a60"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.room_living",
+   "levelId": "lvl_d3d60e6126",
+   "message": "Supply CFM in \u201cLiving / Kitchen\u201d is 100 (22% of the 449 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "room_bed2",
+    "hvac_reg_c2e7f57702"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_c2e7f57702"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.room_bed2",
+   "levelId": "lvl_d3d60e6126",
+   "message": "Supply CFM in \u201cBedroom 2\u201d is 100 (42% of the 238 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "room_bed1",
+    "hvac_reg_1be262671a"
+   ],
+   "fix": {
+    "payload": {
+     "climate": "mixed",
+     "id": "hvac_reg_1be262671a"
+    },
+    "type": "hvac.balanceRegister"
+   },
+   "id": "hvac.room.low-cfm.room_bed1",
+   "levelId": "lvl_d3d60e6126",
+   "message": "Supply CFM in \u201cBedroom 1\u201d is 100 (46% of the 218 CFM design).",
+   "severity": "info",
+   "systemId": "hvac"
+  }
+ ],
+ "bench:finishes-walkthrough-coloured": [
+  {
+   "elementIds": [
+    "gf_room_living"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 394,
+     "levelId": "lvl_ground",
+     "name": "Living supply",
+     "position": {
+      "x": 200,
+      "y": 200
+     },
+     "registerType": "supply-floor",
+     "roomId": "gf_room_living"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.gf_room_living",
+   "levelId": "lvl_ground",
+   "message": "Conditioned room \u201cLiving\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_room_kitchen"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 268,
+     "levelId": "lvl_ground",
+     "name": "Kitchen supply",
+     "position": {
+      "x": 7200,
+      "y": 200
+     },
+     "registerType": "supply-floor",
+     "roomId": "gf_room_kitchen"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.gf_room_kitchen",
+   "levelId": "lvl_ground",
+   "message": "Conditioned room \u201cKitchen\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_room_entry"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 26,
+     "levelId": "lvl_ground",
+     "name": "Entry supply",
+     "position": {
+      "x": 200,
+      "y": 5500
+     },
+     "registerType": "supply-floor",
+     "roomId": "gf_room_entry"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.gf_room_entry",
+   "levelId": "lvl_ground",
+   "message": "Conditioned room \u201cEntry\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_room_powder"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 38,
+     "levelId": "lvl_ground",
+     "name": "Powder room supply",
+     "position": {
+      "x": 3500,
+      "y": 5500
+     },
+     "registerType": "supply-floor",
+     "roomId": "gf_room_powder"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.gf_room_powder",
+   "levelId": "lvl_ground",
+   "message": "Conditioned room \u201cPowder room\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_room_study"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 83,
+     "levelId": "lvl_ground",
+     "name": "Study supply",
+     "position": {
+      "x": 5000,
+      "y": 5500
+     },
+     "registerType": "supply-floor",
+     "roomId": "gf_room_study"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.gf_room_study",
+   "levelId": "lvl_ground",
+   "message": "Conditioned room \u201cStudy\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_room_laundry"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 153,
+     "levelId": "lvl_ground",
+     "name": "Laundry supply",
+     "position": {
+      "x": 7200,
+      "y": 5500
+     },
+     "registerType": "supply-floor",
+     "roomId": "gf_room_laundry"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.gf_room_laundry",
+   "levelId": "lvl_ground",
+   "message": "Conditioned room \u201cLaundry\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "l1_room_primary"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 293,
+     "levelId": "lvl_level1",
+     "name": "Primary bedroom supply",
+     "position": {
+      "x": 200,
+      "y": 200
+     },
+     "registerType": "supply-floor",
+     "roomId": "l1_room_primary"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.l1_room_primary",
+   "levelId": "lvl_level1",
+   "message": "Conditioned room \u201cPrimary bedroom\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "l1_room_bed2"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 257,
+     "levelId": "lvl_level1",
+     "name": "Bedroom 2 supply",
+     "position": {
+      "x": 7100,
+      "y": 200
+     },
+     "registerType": "supply-floor",
+     "roomId": "l1_room_bed2"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.l1_room_bed2",
+   "levelId": "lvl_level1",
+   "message": "Conditioned room \u201cBedroom 2\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "l1_room_hall"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 203,
+     "levelId": "lvl_level1",
+     "name": "Hall supply",
+     "position": {
+      "x": 200,
+      "y": 5100
+     },
+     "registerType": "supply-floor",
+     "roomId": "l1_room_hall"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.l1_room_hall",
+   "levelId": "lvl_level1",
+   "message": "Conditioned room \u201cHall\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "l1_room_bath"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 64,
+     "levelId": "lvl_level1",
+     "name": "Bathroom supply",
+     "position": {
+      "x": 3500,
+      "y": 6600
+     },
+     "registerType": "supply-floor",
+     "roomId": "l1_room_bath"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.l1_room_bath",
+   "levelId": "lvl_level1",
+   "message": "Conditioned room \u201cBathroom\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "l1_room_bed3"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 128,
+     "levelId": "lvl_level1",
+     "name": "Bedroom 3 supply",
+     "position": {
+      "x": 6100,
+      "y": 6600
+     },
+     "registerType": "supply-floor",
+     "roomId": "l1_room_bed3"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.l1_room_bed3",
+   "levelId": "lvl_level1",
+   "message": "Conditioned room \u201cBedroom 3\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_room_entry"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 200,
+     "levelId": "lvl_ground",
+     "name": "Entry return",
+     "position": {
+      "x": 200,
+      "y": 5500
+     },
+     "registerType": "return-wall",
+     "roomId": "gf_room_entry"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.level.no-return.lvl_ground",
+   "levelId": "lvl_ground",
+   "message": "Ground has no return register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "l1_room_hall"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 200,
+     "levelId": "lvl_level1",
+     "name": "Hall return",
+     "position": {
+      "x": 200,
+      "y": 5100
+     },
+     "registerType": "return-wall",
+     "roomId": "l1_room_hall"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.level.no-return.lvl_level1",
+   "levelId": "lvl_level1",
+   "message": "Level 1 has no return register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_room_powder"
+   ],
+   "fix": {
+    "payload": {
+     "cfm": 80,
+     "equipmentType": "exhaust-fan",
+     "levelId": "lvl_ground",
+     "name": "Powder room exhaust",
+     "position": {
+      "x": 3500,
+      "y": 5500
+     }
+    },
+    "type": "hvac.addEquipment"
+   },
+   "id": "hvac.bath.no-fan.gf_room_powder",
+   "levelId": "lvl_ground",
+   "message": "Powder room \u201cPowder room\u201d has no exhaust fan.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "l1_room_bath"
+   ],
+   "fix": {
+    "payload": {
+     "cfm": 80,
+     "equipmentType": "exhaust-fan",
+     "levelId": "lvl_level1",
+     "name": "Bathroom exhaust",
+     "position": {
+      "x": 3500,
+      "y": 6600
+     }
+    },
+    "type": "hvac.addEquipment"
+   },
+   "id": "hvac.bath.no-fan.l1_room_bath",
+   "levelId": "lvl_level1",
+   "message": "Bathroom \u201cBathroom\u201d has no exhaust fan.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_room_kitchen"
+   ],
+   "fix": {
+    "payload": {
+     "cfm": 250,
+     "equipmentType": "range-hood",
+     "levelId": "lvl_ground",
+     "name": "Range hood",
+     "position": {
+      "x": 7200,
+      "y": 200
+     }
+    },
+    "type": "hvac.addEquipment"
+   },
+   "id": "hvac.kitchen.no-hood.gf_room_kitchen",
+   "levelId": "lvl_ground",
+   "message": "Kitchen \u201cKitchen\u201d has no range hood.",
+   "severity": "info",
+   "systemId": "hvac"
+  }
+ ],
+ "fixture:bedroom-window-on-distant-wing": [
+  {
+   "elementIds": [
+    "bedroom"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 145,
+     "levelId": "ground",
+     "name": "bedroom supply",
+     "position": {
+      "x": 0,
+      "y": 0
+     },
+     "registerType": "supply-floor",
+     "roomId": "bedroom"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.bedroom",
+   "levelId": "ground",
+   "message": "Conditioned room \u201cbedroom\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "bedroom"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 200,
+     "levelId": "ground",
+     "name": "bedroom return",
+     "position": {
+      "x": 0,
+      "y": 0
+     },
+     "registerType": "return-wall",
+     "roomId": "bedroom"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.level.no-return.ground",
+   "levelId": "ground",
+   "message": "Ground has no return register.",
+   "severity": "error",
+   "systemId": "hvac"
+  }
+ ],
+ "fixture:setback-upper-floor-without-roof": [
+  {
+   "elementIds": [
+    "lower-living"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 256,
+     "levelId": "ground",
+     "name": "lower-living supply",
+     "position": {
+      "x": 4000,
+      "y": 2000
+     },
+     "registerType": "supply-floor",
+     "roomId": "lower-living"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.lower-living",
+   "levelId": "ground",
+   "message": "Conditioned room \u201clower-living\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "upper-study"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 242,
+     "levelId": "upper",
+     "name": "upper-study supply",
+     "position": {
+      "x": 3500,
+      "y": 0
+     },
+     "registerType": "supply-floor",
+     "roomId": "upper-study"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.upper-study",
+   "levelId": "upper",
+   "message": "Conditioned room \u201cupper-study\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "lower-living"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 200,
+     "levelId": "ground",
+     "name": "lower-living return",
+     "position": {
+      "x": 4000,
+      "y": 2000
+     },
+     "registerType": "return-wall",
+     "roomId": "lower-living"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.level.no-return.ground",
+   "levelId": "ground",
+   "message": "Ground has no return register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "upper-study"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 200,
+     "levelId": "upper",
+     "name": "upper-study return",
+     "position": {
+      "x": 3500,
+      "y": 0
+     },
+     "registerType": "return-wall",
+     "roomId": "upper-study"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.level.no-return.upper",
+   "levelId": "upper",
+   "message": "Upper has no return register.",
+   "severity": "error",
+   "systemId": "hvac"
+  }
+ ],
+ "sample:default": [],
+ "sample:not-a-square": [
+  {
+   "elementIds": [
+    "gf_hall"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 119,
+     "levelId": "lvl_ground",
+     "name": "Entry hall supply",
+     "position": {
+      "x": 2660,
+      "y": 1325
+     },
+     "registerType": "supply-floor",
+     "roomId": "gf_hall"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.gf_hall",
+   "levelId": "lvl_ground",
+   "message": "Conditioned room \u201cEntry hall\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_shower"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 47,
+     "levelId": "lvl_ground",
+     "name": "Shower room supply",
+     "position": {
+      "x": 4860,
+      "y": 125
+     },
+     "registerType": "supply-floor",
+     "roomId": "gf_shower"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.gf_shower",
+   "levelId": "lvl_ground",
+   "message": "Conditioned room \u201cShower room\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_dining"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 168,
+     "levelId": "lvl_ground",
+     "name": "Dining supply",
+     "position": {
+      "x": 6680,
+      "y": 125
+     },
+     "registerType": "supply-floor",
+     "roomId": "gf_dining"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.gf_dining",
+   "levelId": "lvl_ground",
+   "message": "Conditioned room \u201cDining\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_living"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 445,
+     "levelId": "lvl_ground",
+     "name": "Living room supply",
+     "position": {
+      "x": 8460,
+      "y": 125
+     },
+     "registerType": "supply-floor",
+     "roomId": "gf_living"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.gf_living",
+   "levelId": "lvl_ground",
+   "message": "Conditioned room \u201cLiving room\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_guest"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 216,
+     "levelId": "lvl_ground",
+     "name": "Guest room supply",
+     "position": {
+      "x": 125,
+      "y": 6660
+     },
+     "registerType": "supply-floor",
+     "roomId": "gf_guest"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.gf_guest",
+   "levelId": "lvl_ground",
+   "message": "Conditioned room \u201cGuest room\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_kitchen"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 216,
+     "levelId": "lvl_ground",
+     "name": "Kitchen supply",
+     "position": {
+      "x": 3680,
+      "y": 6660
+     },
+     "registerType": "supply-floor",
+     "roomId": "gf_kitchen"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.gf_kitchen",
+   "levelId": "lvl_ground",
+   "message": "Conditioned room \u201cKitchen\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "up_hall"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 201,
+     "levelId": "lvl_upper",
+     "name": "Landing and hall supply",
+     "position": {
+      "x": 2660,
+      "y": 2160
+     },
+     "registerType": "supply-floor",
+     "roomId": "up_hall"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.up_hall",
+   "levelId": "lvl_upper",
+   "message": "Conditioned room \u201cLanding and hall\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "up_bath"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 73,
+     "levelId": "lvl_upper",
+     "name": "Family bathroom supply",
+     "position": {
+      "x": 4860,
+      "y": 125
+     },
+     "registerType": "supply-floor",
+     "roomId": "up_bath"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.up_bath",
+   "levelId": "lvl_upper",
+   "message": "Conditioned room \u201cFamily bathroom\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "up_laundry"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 22,
+     "levelId": "lvl_upper",
+     "name": "Laundry supply",
+     "position": {
+      "x": 4860,
+      "y": 3660
+     },
+     "registerType": "supply-floor",
+     "roomId": "up_laundry"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.up_laundry",
+   "levelId": "lvl_upper",
+   "message": "Conditioned room \u201cLaundry\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "up_ensuite"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 41,
+     "levelId": "lvl_upper",
+     "name": "Ensuite supply",
+     "position": {
+      "x": 6680,
+      "y": 125
+     },
+     "registerType": "supply-floor",
+     "roomId": "up_ensuite"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.up_ensuite",
+   "levelId": "lvl_upper",
+   "message": "Conditioned room \u201cEnsuite\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "up_primary"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 260,
+     "levelId": "lvl_upper",
+     "name": "Primary bedroom supply",
+     "position": {
+      "x": 8460,
+      "y": 125
+     },
+     "registerType": "supply-floor",
+     "roomId": "up_primary"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.up_primary",
+   "levelId": "lvl_upper",
+   "message": "Conditioned room \u201cPrimary bedroom\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "up_bed2"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 209,
+     "levelId": "lvl_upper",
+     "name": "Bedroom 2 supply",
+     "position": {
+      "x": 9660,
+      "y": 3660
+     },
+     "registerType": "supply-floor",
+     "roomId": "up_bed2"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.up_bed2",
+   "levelId": "lvl_upper",
+   "message": "Conditioned room \u201cBedroom 2\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "up_bed3"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 188,
+     "levelId": "lvl_upper",
+     "name": "Bedroom 3 supply",
+     "position": {
+      "x": 125,
+      "y": 6660
+     },
+     "registerType": "supply-floor",
+     "roomId": "up_bed3"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.up_bed3",
+   "levelId": "lvl_upper",
+   "message": "Conditioned room \u201cBedroom 3\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "up_bed4"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 145,
+     "levelId": "lvl_upper",
+     "name": "Bedroom 4 supply",
+     "position": {
+      "x": 2860,
+      "y": 6660
+     },
+     "registerType": "supply-floor",
+     "roomId": "up_bed4"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.up_bed4",
+   "levelId": "lvl_upper",
+   "message": "Conditioned room \u201cBedroom 4\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "up_bed5"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 204,
+     "levelId": "lvl_upper",
+     "name": "Bedroom 5 supply",
+     "position": {
+      "x": 5660,
+      "y": 6660
+     },
+     "registerType": "supply-floor",
+     "roomId": "up_bed5"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.up_bed5",
+   "levelId": "lvl_upper",
+   "message": "Conditioned room \u201cBedroom 5\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_hall"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 200,
+     "levelId": "lvl_ground",
+     "name": "Entry hall return",
+     "position": {
+      "x": 2660,
+      "y": 1325
+     },
+     "registerType": "return-wall",
+     "roomId": "gf_hall"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.level.no-return.lvl_ground",
+   "levelId": "lvl_ground",
+   "message": "Ground floor has no return register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "up_hall"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 200,
+     "levelId": "lvl_upper",
+     "name": "Landing and hall return",
+     "position": {
+      "x": 2660,
+      "y": 2160
+     },
+     "registerType": "return-wall",
+     "roomId": "up_hall"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.level.no-return.lvl_upper",
+   "levelId": "lvl_upper",
+   "message": "Upper floor has no return register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_shower"
+   ],
+   "fix": {
+    "payload": {
+     "cfm": 80,
+     "equipmentType": "exhaust-fan",
+     "levelId": "lvl_ground",
+     "name": "Shower room exhaust",
+     "position": {
+      "x": 4860,
+      "y": 125
+     }
+    },
+    "type": "hvac.addEquipment"
+   },
+   "id": "hvac.bath.no-fan.gf_shower",
+   "levelId": "lvl_ground",
+   "message": "Bathroom \u201cShower room\u201d has no exhaust fan.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "up_bath"
+   ],
+   "fix": {
+    "payload": {
+     "cfm": 80,
+     "equipmentType": "exhaust-fan",
+     "levelId": "lvl_upper",
+     "name": "Family bathroom exhaust",
+     "position": {
+      "x": 4860,
+      "y": 125
+     }
+    },
+    "type": "hvac.addEquipment"
+   },
+   "id": "hvac.bath.no-fan.up_bath",
+   "levelId": "lvl_upper",
+   "message": "Bathroom \u201cFamily bathroom\u201d has no exhaust fan.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "up_ensuite"
+   ],
+   "fix": {
+    "payload": {
+     "cfm": 80,
+     "equipmentType": "exhaust-fan",
+     "levelId": "lvl_upper",
+     "name": "Ensuite exhaust",
+     "position": {
+      "x": 6680,
+      "y": 125
+     }
+    },
+    "type": "hvac.addEquipment"
+   },
+   "id": "hvac.bath.no-fan.up_ensuite",
+   "levelId": "lvl_upper",
+   "message": "Bathroom \u201cEnsuite\u201d has no exhaust fan.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_kitchen"
+   ],
+   "fix": {
+    "payload": {
+     "cfm": 250,
+     "equipmentType": "range-hood",
+     "levelId": "lvl_ground",
+     "name": "Range hood",
+     "position": {
+      "x": 3680,
+      "y": 6660
+     }
+    },
+    "type": "hvac.addEquipment"
+   },
+   "id": "hvac.kitchen.no-hood.gf_kitchen",
+   "levelId": "lvl_ground",
+   "message": "Kitchen \u201cKitchen\u201d has no range hood.",
+   "severity": "info",
+   "systemId": "hvac"
+  }
+ ],
+ "sample:sample": [
+  {
+   "code": "hvac.placement.register-spacing",
+   "elementIds": [
+    "hvac_reg_01bc0285ae",
+    "hvac_reg_cdea9cec7f"
+   ],
+   "id": "hvac.placement.register-spacing.hvac_reg_01bc0285ae.hvac_reg_cdea9cec7f",
+   "levelId": "lvl_ground",
+   "message": "These air outlets sit too close together to distribute air evenly.",
+   "severity": "warning",
+   "suggestion": "Spread the outlets around the room and keep supply air away from returns.",
+   "systemId": "hvac",
+   "title": "Air outlets are crowded together"
+  },
+  {
+   "code": "hvac.duct.unfed",
+   "elementIds": [
+    "hvac_duct_698584ba06",
+    "hvac_eq_3ae457fefc"
+   ],
+   "id": "hvac.duct.unfed.hvac_duct_698584ba06",
+   "levelId": "lvl_level1",
+   "message": "\u201cSupply trunk\u201d on Level 1 is drawn as if it met \u201cAir handler\u201d on Ground, but no duct climbs between the floors.",
+   "severity": "warning",
+   "suggestion": "Plan a duct chase between the floors, usually a closet stacked over the unit, or give this floor its own unit.",
+   "systemId": "hvac",
+   "title": "This floor's ducts have no way to the air handler"
+  },
+  {
+   "code": "hvac.duct.unfed",
+   "elementIds": [
+    "hvac_duct_d887cf4986",
+    "hvac_eq_3ae457fefc"
+   ],
+   "id": "hvac.duct.unfed.hvac_duct_d887cf4986",
+   "levelId": "lvl_level1",
+   "message": "\u201cReturn trunk\u201d on Level 1 is drawn as if it met \u201cAir handler\u201d on Ground, but no duct climbs between the floors.",
+   "severity": "warning",
+   "suggestion": "Plan a duct chase between the floors, usually a closet stacked over the unit, or give this floor its own unit.",
+   "systemId": "hvac",
+   "title": "This floor's ducts have no way to the air handler"
+  }
+ ],
+ "sample:services": [
+  {
+   "elementIds": [
+    "Living_g"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 219,
+     "levelId": "g",
+     "name": "Living supply",
+     "position": {
+      "x": 100,
+      "y": 100
+     },
+     "registerType": "supply-floor",
+     "roomId": "Living_g"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.Living_g",
+   "levelId": "g",
+   "message": "Conditioned room \u201cLiving\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "Hall_g"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 67,
+     "levelId": "g",
+     "name": "Hall supply",
+     "position": {
+      "x": 5500,
+      "y": 100
+     },
+     "registerType": "supply-floor",
+     "roomId": "Hall_g"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.Hall_g",
+   "levelId": "g",
+   "message": "Conditioned room \u201cHall\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "Kitchen_g"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 112,
+     "levelId": "g",
+     "name": "Kitchen supply",
+     "position": {
+      "x": 4050,
+      "y": 3000
+     },
+     "registerType": "supply-floor",
+     "roomId": "Kitchen_g"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.Kitchen_g",
+   "levelId": "g",
+   "message": "Conditioned room \u201cKitchen\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "Living_u"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 219,
+     "levelId": "u",
+     "name": "Living supply",
+     "position": {
+      "x": 100,
+      "y": 100
+     },
+     "registerType": "supply-floor",
+     "roomId": "Living_u"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.Living_u",
+   "levelId": "u",
+   "message": "Conditioned room \u201cLiving\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "Hall_u"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 67,
+     "levelId": "u",
+     "name": "Hall supply",
+     "position": {
+      "x": 5500,
+      "y": 100
+     },
+     "registerType": "supply-floor",
+     "roomId": "Hall_u"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.Hall_u",
+   "levelId": "u",
+   "message": "Conditioned room \u201cHall\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "Kitchen_u"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 112,
+     "levelId": "u",
+     "name": "Kitchen supply",
+     "position": {
+      "x": 4050,
+      "y": 3000
+     },
+     "registerType": "supply-floor",
+     "roomId": "Kitchen_u"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.Kitchen_u",
+   "levelId": "u",
+   "message": "Conditioned room \u201cKitchen\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "Hall_g"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 200,
+     "levelId": "g",
+     "name": "Hall return",
+     "position": {
+      "x": 5500,
+      "y": 100
+     },
+     "registerType": "return-wall",
+     "roomId": "Hall_g"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.level.no-return.g",
+   "levelId": "g",
+   "message": "Ground has no return register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "Hall_u"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 200,
+     "levelId": "u",
+     "name": "Hall return",
+     "position": {
+      "x": 5500,
+      "y": 100
+     },
+     "registerType": "return-wall",
+     "roomId": "Hall_u"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.level.no-return.u",
+   "levelId": "u",
+   "message": "Upper has no return register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "Kitchen_g"
+   ],
+   "fix": {
+    "payload": {
+     "cfm": 250,
+     "equipmentType": "range-hood",
+     "levelId": "g",
+     "name": "Range hood",
+     "position": {
+      "x": 4050,
+      "y": 3000
+     }
+    },
+    "type": "hvac.addEquipment"
+   },
+   "id": "hvac.kitchen.no-hood.Kitchen_g",
+   "levelId": "g",
+   "message": "Kitchen \u201cKitchen\u201d has no range hood.",
+   "severity": "info",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "Kitchen_u"
+   ],
+   "fix": {
+    "payload": {
+     "cfm": 250,
+     "equipmentType": "range-hood",
+     "levelId": "u",
+     "name": "Range hood",
+     "position": {
+      "x": 4050,
+      "y": 3000
+     }
+    },
+    "type": "hvac.addEquipment"
+   },
+   "id": "hvac.kitchen.no-hood.Kitchen_u",
+   "levelId": "u",
+   "message": "Kitchen \u201cKitchen\u201d has no range hood.",
+   "severity": "info",
+   "systemId": "hvac"
+  }
+ ],
+ "sample:two-storey": [
+  {
+   "elementIds": [
+    "gf_room_living"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 394,
+     "levelId": "lvl_ground",
+     "name": "Living supply",
+     "position": {
+      "x": 200,
+      "y": 200
+     },
+     "registerType": "supply-floor",
+     "roomId": "gf_room_living"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.gf_room_living",
+   "levelId": "lvl_ground",
+   "message": "Conditioned room \u201cLiving\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_room_kitchen"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 268,
+     "levelId": "lvl_ground",
+     "name": "Kitchen supply",
+     "position": {
+      "x": 7200,
+      "y": 200
+     },
+     "registerType": "supply-floor",
+     "roomId": "gf_room_kitchen"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.gf_room_kitchen",
+   "levelId": "lvl_ground",
+   "message": "Conditioned room \u201cKitchen\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_room_entry"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 26,
+     "levelId": "lvl_ground",
+     "name": "Entry supply",
+     "position": {
+      "x": 200,
+      "y": 5500
+     },
+     "registerType": "supply-floor",
+     "roomId": "gf_room_entry"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.gf_room_entry",
+   "levelId": "lvl_ground",
+   "message": "Conditioned room \u201cEntry\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_room_powder"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 38,
+     "levelId": "lvl_ground",
+     "name": "Powder room supply",
+     "position": {
+      "x": 3500,
+      "y": 5500
+     },
+     "registerType": "supply-floor",
+     "roomId": "gf_room_powder"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.gf_room_powder",
+   "levelId": "lvl_ground",
+   "message": "Conditioned room \u201cPowder room\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_room_study"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 83,
+     "levelId": "lvl_ground",
+     "name": "Study supply",
+     "position": {
+      "x": 5000,
+      "y": 5500
+     },
+     "registerType": "supply-floor",
+     "roomId": "gf_room_study"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.gf_room_study",
+   "levelId": "lvl_ground",
+   "message": "Conditioned room \u201cStudy\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_room_laundry"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 153,
+     "levelId": "lvl_ground",
+     "name": "Laundry supply",
+     "position": {
+      "x": 7200,
+      "y": 5500
+     },
+     "registerType": "supply-floor",
+     "roomId": "gf_room_laundry"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.gf_room_laundry",
+   "levelId": "lvl_ground",
+   "message": "Conditioned room \u201cLaundry\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "l1_room_primary"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 293,
+     "levelId": "lvl_level1",
+     "name": "Primary bedroom supply",
+     "position": {
+      "x": 200,
+      "y": 200
+     },
+     "registerType": "supply-floor",
+     "roomId": "l1_room_primary"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.l1_room_primary",
+   "levelId": "lvl_level1",
+   "message": "Conditioned room \u201cPrimary bedroom\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "l1_room_bed2"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 257,
+     "levelId": "lvl_level1",
+     "name": "Bedroom 2 supply",
+     "position": {
+      "x": 7100,
+      "y": 200
+     },
+     "registerType": "supply-floor",
+     "roomId": "l1_room_bed2"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.l1_room_bed2",
+   "levelId": "lvl_level1",
+   "message": "Conditioned room \u201cBedroom 2\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "l1_room_hall"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 203,
+     "levelId": "lvl_level1",
+     "name": "Hall supply",
+     "position": {
+      "x": 200,
+      "y": 5100
+     },
+     "registerType": "supply-floor",
+     "roomId": "l1_room_hall"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.l1_room_hall",
+   "levelId": "lvl_level1",
+   "message": "Conditioned room \u201cHall\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "l1_room_bath"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 64,
+     "levelId": "lvl_level1",
+     "name": "Bathroom supply",
+     "position": {
+      "x": 3500,
+      "y": 6600
+     },
+     "registerType": "supply-floor",
+     "roomId": "l1_room_bath"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.l1_room_bath",
+   "levelId": "lvl_level1",
+   "message": "Conditioned room \u201cBathroom\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "l1_room_bed3"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 128,
+     "levelId": "lvl_level1",
+     "name": "Bedroom 3 supply",
+     "position": {
+      "x": 6100,
+      "y": 6600
+     },
+     "registerType": "supply-floor",
+     "roomId": "l1_room_bed3"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.room.no-supply.l1_room_bed3",
+   "levelId": "lvl_level1",
+   "message": "Conditioned room \u201cBedroom 3\u201d has no supply register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_room_entry"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 200,
+     "levelId": "lvl_ground",
+     "name": "Entry return",
+     "position": {
+      "x": 200,
+      "y": 5500
+     },
+     "registerType": "return-wall",
+     "roomId": "gf_room_entry"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.level.no-return.lvl_ground",
+   "levelId": "lvl_ground",
+   "message": "Ground has no return register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "l1_room_hall"
+   ],
+   "fix": {
+    "payload": {
+     "cfmDesign": 200,
+     "levelId": "lvl_level1",
+     "name": "Hall return",
+     "position": {
+      "x": 200,
+      "y": 5100
+     },
+     "registerType": "return-wall",
+     "roomId": "l1_room_hall"
+    },
+    "type": "hvac.addRegister"
+   },
+   "id": "hvac.level.no-return.lvl_level1",
+   "levelId": "lvl_level1",
+   "message": "Level 1 has no return register.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_room_powder"
+   ],
+   "fix": {
+    "payload": {
+     "cfm": 80,
+     "equipmentType": "exhaust-fan",
+     "levelId": "lvl_ground",
+     "name": "Powder room exhaust",
+     "position": {
+      "x": 3500,
+      "y": 5500
+     }
+    },
+    "type": "hvac.addEquipment"
+   },
+   "id": "hvac.bath.no-fan.gf_room_powder",
+   "levelId": "lvl_ground",
+   "message": "Powder room \u201cPowder room\u201d has no exhaust fan.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "l1_room_bath"
+   ],
+   "fix": {
+    "payload": {
+     "cfm": 80,
+     "equipmentType": "exhaust-fan",
+     "levelId": "lvl_level1",
+     "name": "Bathroom exhaust",
+     "position": {
+      "x": 3500,
+      "y": 6600
+     }
+    },
+    "type": "hvac.addEquipment"
+   },
+   "id": "hvac.bath.no-fan.l1_room_bath",
+   "levelId": "lvl_level1",
+   "message": "Bathroom \u201cBathroom\u201d has no exhaust fan.",
+   "severity": "error",
+   "systemId": "hvac"
+  },
+  {
+   "elementIds": [
+    "gf_room_kitchen"
+   ],
+   "fix": {
+    "payload": {
+     "cfm": 250,
+     "equipmentType": "range-hood",
+     "levelId": "lvl_ground",
+     "name": "Range hood",
+     "position": {
+      "x": 7200,
+      "y": 200
+     }
+    },
+    "type": "hvac.addEquipment"
+   },
+   "id": "hvac.kitchen.no-hood.gf_room_kitchen",
+   "levelId": "lvl_ground",
+   "message": "Kitchen \u201cKitchen\u201d has no range hood.",
+   "severity": "info",
+   "systemId": "hvac"
+  }
+ ]
+}

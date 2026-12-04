@@ -1,0 +1,282 @@
+.chat-markdown {
+  min-width: 0;
+  width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.chat-markdown[data-streaming] > * {
+  transition:
+    opacity var(--duration-very-slow) var(--ease-in-out),
+    filter var(--duration-very-slow) var(--ease-in-out);
+}
+
+.chat-markdown[data-streaming] > * {
+  @starting-style {
+    opacity: 0;
+  }
+}
+
+.chat-markdown pre {
+  overflow-x: auto;
+  border-radius: 0.5rem;
+  background: color-mix(in oklch, var(--muted) 80%, transparent);
+  padding: 0.75rem 1rem;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.chat-markdown pre code {
+  background: transparent;
+  padding: 0;
+}
+
+/* rehype-highlight token colors. Light defaults, `.dark` overrides below. */
+.chat-markdown .hljs-keyword,
+.chat-markdown .hljs-selector-tag,
+.chat-markdown .hljs-doctag,
+.chat-markdown .hljs-template-tag {
+  color: #cf222e;
+}
+.chat-markdown .hljs-string,
+.chat-markdown .hljs-regexp,
+.chat-markdown .hljs-addition {
+  color: #0a3069;
+}
+.chat-markdown .hljs-number,
+.chat-markdown .hljs-literal {
+  color: #0550ae;
+}
+.chat-markdown .hljs-title,
+.chat-markdown .hljs-title.function_,
+.chat-markdown .hljs-section {
+  color: #8250df;
+}
+.chat-markdown .hljs-comment,
+.chat-markdown .hljs-quote {
+  color: color-mix(in oklch, var(--muted-foreground) 90%, transparent);
+  font-style: italic;
+}
+.chat-markdown .hljs-name,
+.chat-markdown .hljs-selector-id,
+.chat-markdown .hljs-selector-class {
+  color: #116329;
+}
+.chat-markdown .hljs-attr,
+.chat-markdown .hljs-attribute,
+.chat-markdown .hljs-variable,
+.chat-markdown .hljs-template-variable,
+.chat-markdown .hljs-type {
+  color: #953800;
+}
+.chat-markdown .hljs-symbol,
+.chat-markdown .hljs-bullet,
+.chat-markdown .hljs-built_in,
+.chat-markdown .hljs-operator,
+.chat-markdown .hljs-punctuation {
+  color: color-mix(in oklch, var(--foreground) 80%, transparent);
+}
+.chat-markdown .hljs-emphasis {
+  font-style: italic;
+}
+.chat-markdown .hljs-strong {
+  font-weight: 700;
+}
+.chat-markdown .hljs-deletion {
+  color: #82071e;
+}
+
+.dark .chat-markdown .hljs-keyword,
+.dark .chat-markdown .hljs-selector-tag,
+.dark .chat-markdown .hljs-doctag,
+.dark .chat-markdown .hljs-template-tag {
+  color: #ff7b72;
+}
+.dark .chat-markdown .hljs-string,
+.dark .chat-markdown .hljs-regexp,
+.dark .chat-markdown .hljs-addition {
+  color: #a5d6ff;
+}
+.dark .chat-markdown .hljs-number,
+.dark .chat-markdown .hljs-literal {
+  color: #79c0ff;
+}
+.dark .chat-markdown .hljs-title,
+.dark .chat-markdown .hljs-title.function_,
+.dark .chat-markdown .hljs-section {
+  color: #d2a8ff;
+}
+.dark .chat-markdown .hljs-name,
+.dark .chat-markdown .hljs-selector-id,
+.dark .chat-markdown .hljs-selector-class {
+  color: #7ee787;
+}
+.dark .chat-markdown .hljs-attr,
+.dark .chat-markdown .hljs-attribute,
+.dark .chat-markdown .hljs-variable,
+.dark .chat-markdown .hljs-template-variable,
+.dark .chat-markdown .hljs-type {
+  color: #ffa657;
+}
+.dark .chat-markdown .hljs-deletion {
+  color: #ffa198;
+}
+
+.chat-markdown img {
+  max-width: 100%;
+  height: auto;
+  max-height: 16rem;
+  border-radius: 0.5rem;
+}
+
+.chat-markdown a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Chat typography — Tailwind's reset strips heading sizes and list markers,
+   so without these, parsed markdown reads as flat text. */
+.chat-markdown > :first-child {
+  margin-top: 0;
+}
+
+.chat-markdown > :last-child {
+  margin-bottom: 0;
+}
+
+.chat-markdown p {
+  margin-block: 0.45rem;
+}
+
+.chat-markdown h1,
+.chat-markdown h2,
+.chat-markdown h3,
+.chat-markdown h4,
+.chat-markdown h5,
+.chat-markdown h6 {
+  color: var(--foreground);
+  font-weight: 600;
+  line-height: 1.35;
+  text-wrap: balance;
+  margin: 0.8rem 0 0.35rem;
+}
+
+.chat-markdown h1 {
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+}
+
+.chat-markdown h2 {
+  font-size: 0.95rem;
+  letter-spacing: -0.01em;
+}
+
+.chat-markdown h3 {
+  font-size: 0.875rem;
+}
+
+.chat-markdown h4,
+.chat-markdown h5,
+.chat-markdown h6 {
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: color-mix(in oklch, var(--foreground) 80%, transparent);
+}
+
+.chat-markdown strong {
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.chat-markdown ul,
+.chat-markdown ol {
+  margin: 0.45rem 0;
+  padding-left: 1.3rem;
+}
+
+.chat-markdown ul {
+  list-style: disc outside;
+}
+
+.chat-markdown ul ul {
+  list-style-type: circle;
+}
+
+.chat-markdown ul ul ul {
+  list-style-type: square;
+}
+
+.chat-markdown ol {
+  list-style: decimal outside;
+}
+
+.chat-markdown li {
+  margin: 0.2rem 0;
+  padding-left: 0.1rem;
+}
+
+.chat-markdown li::marker {
+  color: color-mix(in oklch, var(--muted-foreground) 80%, transparent);
+}
+
+.chat-markdown li > ul,
+.chat-markdown li > ol {
+  margin: 0.2rem 0;
+}
+
+/* GFM task lists carry their own boxes, so drop the bullets there. */
+.chat-markdown ul.contains-task-list {
+  list-style: none;
+  padding-left: 0.25rem;
+}
+
+.chat-markdown li.task-list-item {
+  padding-left: 0;
+}
+
+.chat-markdown li.task-list-item > input[type="checkbox"] {
+  margin-right: 0.5rem;
+  accent-color: var(--primary);
+}
+
+.chat-markdown blockquote {
+  margin: 0.5rem 0;
+  padding: 0.15rem 0 0.15rem 0.8rem;
+  border-left: 2px solid color-mix(in oklch, var(--border) 90%, transparent);
+  color: color-mix(in oklch, var(--muted-foreground) 95%, transparent);
+}
+
+.chat-markdown blockquote > :first-child {
+  margin-top: 0;
+}
+
+.chat-markdown blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+.chat-markdown hr {
+  margin: 0.8rem 0;
+  border: 0;
+  border-top: 1px solid color-mix(in oklch, var(--border) 80%, transparent);
+}
+
+.chat-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.75rem;
+}
+
+.chat-markdown th,
+.chat-markdown td {
+  border-bottom: 1px solid color-mix(in oklch, var(--border) 70%, transparent);
+  padding: 0.45rem 0.75rem;
+  text-align: left;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chat-markdown[data-streaming] > * {
+    transition: none;
+  }
+}

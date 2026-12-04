@@ -1,0 +1,705 @@
+{
+  "inputs": {
+    "codes": [
+      "arch.wall.short",
+      "arch.host.missing",
+      "arch.opening.wider",
+      "arch.opening.outside",
+      "arch.door.overlap",
+      "arch.window.overlap",
+      "arch.opening.overlap",
+      "arch.window.corner",
+      "arch.wall.openings",
+      "arch.spatial.solid-clash",
+      "arch.spatial.post-clash",
+      "arch.spatial.door-swing",
+      "arch.spatial.door-passage",
+      "arch.spatial.panel-clearance",
+      "arch.spatial.stair-headroom",
+      "arch.spatial.mep-structure",
+      "arch.spatial.mep-clearance",
+      "arch.norms.room.small",
+      "arch.norms.room.narrow",
+      "arch.norms.room.elongated",
+      "arch.norms.kitchen.missing",
+      "arch.norms.bath.missing",
+      "arch.envelope.wall.u",
+      "arch.envelope.roof.u",
+      "arch.envelope.floor.u",
+      "arch.envelope.window.u",
+      "arch.envelope.vapour",
+      "arch.envelope.wall.thin",
+      "arch.site.outside",
+      "arch.site.setback",
+      "arch.site.soil.fill",
+      "struct.beam.span",
+      "struct.wall.opening",
+      "struct.wall.lintel",
+      "struct.wall.bearing.missing",
+      "struct.floor.span",
+      "struct.beam.size",
+      "struct.post.size",
+      "struct.post.height",
+      "struct.roof.support",
+      "struct.stair.opening",
+      "struct.lateral.bracing",
+      "struct.wall.zero",
+      "plumbing.run.slope.missing",
+      "plumbing.run.slope.range",
+      "plumbing.run.dia.toilet",
+      "plumbing.run.dia.dfu",
+      "plumbing.run.dia.min",
+      "plumbing.run.short",
+      "plumbing.fixture.unvented",
+      "plumbing.fixture.nohot",
+      "plumbing.fixture.roomtype",
+      "plumbing.fixture.nowall",
+      "plumbing.fixture.hosebib",
+      "plumbing.fixture.nocold",
+      "plumbing.fixture.nodrain",
+      "plumbing.fixture.drain.duplicate",
+      "plumbing.fixture.dishwasher.sink",
+      "plumbing.fixture.dishwasher.direct",
+      "plumbing.fixture.hotwait",
+      "plumbing.drain.backwards",
+      "plumbing.drain.orphan",
+      "plumbing.drain.deadend",
+      "plumbing.vent.orphan",
+      "plumbing.stack.base",
+      "plumbing.stack.sewer",
+      "plumbing.stack.roof",
+      "plumbing.stack.size",
+      "plumbing.stack.place.outside",
+      "plumbing.stack.place.opening",
+      "plumbing.stack.place.exposed",
+      "plumbing.sewer.missing",
+      "plumbing.sewer.level",
+      "plumbing.sewer.wall",
+      "plumbing.service.missing",
+      "plumbing.service.wall",
+      "plumbing.heater.feed",
+      "plumbing.heater.place",
+      "plumbing.heater.sealed",
+      "plumbing.heater.flue",
+      "plumbing.heater.air",
+      "plumbing.heater.relief",
+      "plumbing.supply.floating",
+      "plumbing.supply.size",
+      "plumbing.plant.noheater",
+      "plumbing.stack.continue",
+      "plumbing.run.route.outside",
+      "plumbing.run.route.opening",
+      "plumbing.run.freeze",
+      "plumbing.drain.fall",
+      "electrical.panel.absent",
+      "electrical.panel.spaces",
+      "electrical.receptacle.spacing",
+      "electrical.gfci.missing",
+      "electrical.circuit.overload",
+      "electrical.circuit.gauge",
+      "electrical.wire.gauge",
+      "electrical.device.uncircuited",
+      "electrical.room.nolight",
+      "electrical.room.noswitch",
+      "electrical.smoke.bedroom",
+      "electrical.co.level",
+      "electrical.kitchen.sa",
+      "electrical.gfci.wet",
+      "electrical.wire.route.outside",
+      "electrical.wire.route.opening",
+      "hvac.room.no-supply",
+      "hvac.room.low-cfm",
+      "hvac.level.no-return",
+      "hvac.duct.undersized",
+      "hvac.duct.long",
+      "hvac.duct.flex-long",
+      "hvac.equipment.undersized",
+      "hvac.equipment.oversized",
+      "hvac.zone.no-stat",
+      "hvac.stat.exterior",
+      "hvac.stat.near-supply",
+      "hvac.bath.no-fan",
+      "hvac.kitchen.no-hood",
+      "hvac.minisplit.no-outdoor",
+      "hvac.duct.route.outside",
+      "hvac.duct.route.opening",
+      "hvac.duct.envelope",
+      "hvac.duct.unheated",
+      "hvac.duct.unfed",
+      "hvac.duct.bulkhead",
+      "furnishings.unknown",
+      "furnishings.outside-room"
+    ],
+    "missing": [
+      "house.location",
+      "house.town",
+      "house.entry-storey",
+      "roof.kind",
+      "floor.over-unheated",
+      "window.energy-rating",
+      "site.lot",
+      "site.soil",
+      "site.soil-report",
+      "site.water",
+      "site.waste",
+      "run.slope",
+      "smoke-alarm.between-bedrooms-and-rest-of-storey",
+      "opening.lintel",
+      "stair.plan",
+      "stair.parapet",
+      "window.sash-opening",
+      "door.opens-without-a-key",
+      "window-well.clearance",
+      "floor.above-stair",
+      "ventilation.path",
+      "fan.principal-intake",
+      "fan.which-bathroom",
+      "fan.capacity",
+      "fuel-burning-appliance-or-garage",
+      "co-alarm.path-to-bedroom",
+      "room.floor-area",
+      "rooms.in-combination",
+      "stair.from-below",
+      "room.door",
+      "register.room",
+      "furnishing.room",
+      "pipe.and-structure",
+      "beam.plies-and-length",
+      "beam.end-rests-on-support",
+      "beam.end-over-opening",
+      "beam.connection-to-beam",
+      "beam.end-drawn-to-middle",
+      "beam.roof-rule",
+      "window.fall-protection",
+      "door.fall-protection",
+      "stair.guard",
+      "window.glazing-over-stairs",
+      "site.water-pressure",
+      "owner:structure.member-strength",
+      "owner:structure.member-deflection",
+      "owner:structure.truss-order",
+      "owner:site.bylaw",
+      "owner:electrical.service-demand",
+      "owner:electrical.voltage-drop",
+      "owner:hvac.heating-capacity",
+      "owner:hvac.duct-friction"
+    ],
+    "trusts": [
+      "wall.isLoadBearing",
+      "check.no-finding"
+    ],
+    "openingWhy": [
+      "opening.overlap",
+      "opening.outside-wall",
+      "opening.too-narrow",
+      "opening.host-role",
+      "opening.height",
+      "opening.straddles-split",
+      "overlaps another opening in the same wall",
+      "its sill and head do not make an opening"
+    ],
+    "losses": [
+      "opening.dropped",
+      "opening.no-wall",
+      "room.no-face",
+      "room.shares-face",
+      "room.degenerate",
+      "wall.overlaps",
+      "wall.duplicate",
+      "wall.too-short",
+      "wall.crosses",
+      "wall.degenerate",
+      "wall.sliver",
+      "wall.clear-outline",
+      "fixture.outside-space",
+      "furnishing.outside-space",
+      "furnishing.size",
+      "fitting.size",
+      "fitting.self-control",
+      "line.size",
+      "line.path",
+      "circuit.panel",
+      "post.size",
+      "post.order",
+      "post.reach",
+      "post.outside-storey",
+      "beam.size",
+      "beam.too-short",
+      "beam.end-unsupported",
+      "beam.support-off",
+      "beam.support-role",
+      "beam.cycle",
+      "run.not-modelled",
+      "roof.nothing-to-cover",
+      "stair.no-partner",
+      "stair.not-stacked",
+      "zone.no-rooms",
+      "element.no-storey",
+      "element.unsupported",
+      "opening.clamped",
+      "opening.lintel-unread",
+      "opening.lintel-clamped",
+      "beam.end-moved",
+      "circuit.no-panel",
+      "zone.room-lost",
+      "service.ref-lost",
+      "fitting.electrical-unknown",
+      "fitting.wall-lost",
+      "fitting.room-differs",
+      "finish.height-dropped",
+      "finish.host-not-carried",
+      "finish.material",
+      "house.clamped",
+      "house.setback",
+      "house.layer",
+      "house.unkept",
+      "storey.height-raised",
+      "roof.space-uncovered",
+      "room.polygon-slack",
+      "room.use-mapped",
+      "catalogue.unknown",
+      "furnishing.wall-attachment",
+      "run.end-lost",
+      "run.slope-missing",
+      "run.route-simplified",
+      "snap.corner",
+      "snap.t-junction",
+      "room.polygon-off",
+      "roof.outline-rederived",
+      "wall.height-dropped",
+      "post.height-snapped",
+      "wall.role-differs",
+      "face.no-room",
+      "stack.extended",
+      "soft.line"
+    ],
+    "commands": [
+      "architecture.addWall",
+      "architecture.addDoor",
+      "architecture.addWindow",
+      "architecture.addRoom",
+      "architecture.addRoof",
+      "structure.addBeam",
+      "structure.addPost",
+      "element.add",
+      "element.remove",
+      "element.update",
+      "element.move",
+      "elements.move",
+      "elements.batch",
+      "house.setName",
+      "house.setDescription",
+      "house.updateSettings",
+      "house.replace",
+      "level.add",
+      "level.update",
+      "level.remove"
+    ],
+    "labels": [
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "receptacle"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "gfci-receptacle"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "receptacle-20a"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "usb-receptacle"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "switch"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "three-way-switch"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "dimmer"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "ceiling-light"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "recessed-light"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "pendant"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "wall-sconce"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "fan"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "smoke-detector"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "co-detector"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "doorbell"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "thermostat"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "exterior-light"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "range-outlet"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "dryer-outlet"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "ev-charger"
+      ],
+      [
+        "DEVICE_DISPLAY_LABELS",
+        "disconnect"
+      ],
+      [
+        "PANEL_DISPLAY_LABEL",
+        null
+      ],
+      [
+        "CABLE_DISPLAY_LABEL",
+        null
+      ],
+      [
+        "REGISTER_DISPLAY_LABELS",
+        "supply-floor"
+      ],
+      [
+        "REGISTER_DISPLAY_LABELS",
+        "supply-ceiling"
+      ],
+      [
+        "REGISTER_DISPLAY_LABELS",
+        "supply-wall"
+      ],
+      [
+        "REGISTER_DISPLAY_LABELS",
+        "return-wall"
+      ],
+      [
+        "REGISTER_DISPLAY_LABELS",
+        "return-ceiling"
+      ],
+      [
+        "DUCT_DISPLAY_LABELS",
+        "supply-trunk"
+      ],
+      [
+        "DUCT_DISPLAY_LABELS",
+        "supply-branch"
+      ],
+      [
+        "DUCT_DISPLAY_LABELS",
+        "return"
+      ],
+      [
+        "EQUIPMENT_DISPLAY_LABELS",
+        "air-handler"
+      ],
+      [
+        "EQUIPMENT_DISPLAY_LABELS",
+        "furnace"
+      ],
+      [
+        "EQUIPMENT_DISPLAY_LABELS",
+        "heat-pump-outdoor"
+      ],
+      [
+        "EQUIPMENT_DISPLAY_LABELS",
+        "mini-split-indoor"
+      ],
+      [
+        "EQUIPMENT_DISPLAY_LABELS",
+        "mini-split-outdoor"
+      ],
+      [
+        "EQUIPMENT_DISPLAY_LABELS",
+        "erv"
+      ],
+      [
+        "EQUIPMENT_DISPLAY_LABELS",
+        "exhaust-fan"
+      ],
+      [
+        "EQUIPMENT_DISPLAY_LABELS",
+        "range-hood"
+      ],
+      [
+        "THERMOSTAT_DISPLAY_LABEL",
+        null
+      ],
+      [
+        "FIXTURE_DISPLAY_LABELS",
+        "lavatory"
+      ],
+      [
+        "FIXTURE_DISPLAY_LABELS",
+        "hose-bib"
+      ],
+      [
+        "STACK_DISPLAY_LABEL",
+        null
+      ],
+      [
+        "RUN_TYPE_DISPLAY_LABELS",
+        "supply-hot"
+      ],
+      [
+        "RUN_TYPE_DISPLAY_LABELS",
+        "supply-cold"
+      ],
+      [
+        "RUN_TYPE_DISPLAY_LABELS",
+        "drain"
+      ],
+      [
+        "RUN_TYPE_DISPLAY_LABELS",
+        "vent"
+      ]
+    ]
+  },
+  "tables": {
+    "lines": 2347,
+    "hash": "1608498379fe4fc75b9a84e0ede75378239c62ba"
+  },
+  "houses": {
+    "bench:b01-cottage": {
+      "findings": {
+        "lines": 89,
+        "hash": "9912d0b8e1ba5e0d0de5395ee46ee61c40b53fa0"
+      },
+      "ledger": {
+        "lines": 2107,
+        "hash": "57bd77ef822c446be739d2db766cabcd594b8de5"
+      },
+      "feedback": {
+        "lines": 125,
+        "hash": "219af73712c58c13da1ea81b1bfabf2f7626cd2f"
+      }
+    },
+    "bench:b02-family": {
+      "findings": {
+        "lines": 164,
+        "hash": "4ae31cb043570a818ee5692c3ec2c2e09ee6fa87"
+      },
+      "ledger": {
+        "lines": 2960,
+        "hash": "cb558d4aef7eaeb3441a44e4688b88c2af9c7630"
+      },
+      "feedback": {
+        "lines": 224,
+        "hash": "7508f4eac25e5a3d75233d30cacaa19a00edf193"
+      }
+    },
+    "bench:b03-ranch": {
+      "findings": {
+        "lines": 87,
+        "hash": "a5a94d85d35b4dace22726dfbf9eed6b6abcaf7a"
+      },
+      "ledger": {
+        "lines": 3000,
+        "hash": "edebd353b5bdc8024a101fa57dab01b052fb2f65"
+      },
+      "feedback": {
+        "lines": 139,
+        "hash": "2332e9bfdc71d7ae85dcc3aae4bf99112d42b783"
+      }
+    },
+    "bench:b09-courtyard": {
+      "findings": {
+        "lines": 81,
+        "hash": "3a780d630ef5be3a50d7cc3f2b1d5d94d798972e"
+      },
+      "ledger": {
+        "lines": 1724,
+        "hash": "ddf818372edf617ead058e755914c2c33eef60ab"
+      },
+      "feedback": {
+        "lines": 120,
+        "hash": "68073ea2694a14fdf1f05fdb2c15a940e5bf7698"
+      }
+    },
+    "bench:b11-farmhouse": {
+      "findings": {
+        "lines": 149,
+        "hash": "aa1b2d78dc12e510ec2cfe502be51038e928ffa9"
+      },
+      "ledger": {
+        "lines": 2961,
+        "hash": "d89123700ee1a971605cde9da40991a7750cb754"
+      },
+      "feedback": {
+        "lines": 208,
+        "hash": "58efcde822c9a858880cbe2945554f53cdc87ac0"
+      }
+    },
+    "bench:b12-tiny": {
+      "findings": {
+        "lines": 94,
+        "hash": "0a78a37b8bc5eaf6b76ed206b9118316a00bed44"
+      },
+      "ledger": {
+        "lines": 1551,
+        "hash": "6257d7d9b8fc4ee99ad466bc4e445d193d30578a"
+      },
+      "feedback": {
+        "lines": 112,
+        "hash": "fde9735b9420dee63bad720389489f85c97ca0d6"
+      }
+    },
+    "bench:b18-multigen": {
+      "findings": {
+        "lines": 100,
+        "hash": "b354149b14ee8ea02096ec5dd80ff2f40add7d3a"
+      },
+      "ledger": {
+        "lines": 2089,
+        "hash": "a9cd050d12eb2c5b946dcd12688195a10c848f7d"
+      },
+      "feedback": {
+        "lines": 151,
+        "hash": "07b1db174a6646806be2c04e0fa376481e0c248f"
+      }
+    },
+    "bench:bulk-layout-garage": {
+      "findings": {
+        "lines": 93,
+        "hash": "e4ba88b330384a78923bc6df2557b631c8974dfb"
+      },
+      "ledger": {
+        "lines": 2365,
+        "hash": "312a5879ef31a993bc8802fa67893239195be09a"
+      },
+      "feedback": {
+        "lines": 133,
+        "hash": "f996067108be96fca2048d5547d4f8c9054c8ae4"
+      }
+    },
+    "bench:edit-simple-bath": {
+      "findings": {
+        "lines": 95,
+        "hash": "c7759364228915eb041dcfe3edefc6be5489f08e"
+      },
+      "ledger": {
+        "lines": 2198,
+        "hash": "898d68452ae495901dee39fd2a20856b52c00507"
+      },
+      "feedback": {
+        "lines": 130,
+        "hash": "d26dd22b6a10e3a5a1db55dba21a7b8dc3445d38"
+      }
+    },
+    "bench:finishes-walkthrough-coloured": {
+      "findings": {
+        "lines": 92,
+        "hash": "3ebbd64025b5b9fbe8c074a11cd32c5bd8764fd2"
+      },
+      "ledger": {
+        "lines": 1714,
+        "hash": "3150aa2579832cce937c79ffdb2759b631f22bff"
+      },
+      "feedback": {
+        "lines": 107,
+        "hash": "1eab1367bade49516aca65cf9f11838368e31650"
+      }
+    },
+    "sample:two-storey": {
+      "findings": {
+        "lines": 92,
+        "hash": "3ebbd64025b5b9fbe8c074a11cd32c5bd8764fd2"
+      },
+      "ledger": {
+        "lines": 1545,
+        "hash": "387fe53653bb1819353ed518a5abc4ef1bea22a0"
+      },
+      "feedback": {
+        "lines": 107,
+        "hash": "2994e833b7b92fd98a9007a85f87e79b0312b3f8"
+      }
+    },
+    "sample:not-a-square": {
+      "findings": {
+        "lines": 106,
+        "hash": "11b8b13da924fe0924b4bdec9094c189ebe57c33"
+      },
+      "ledger": {
+        "lines": 2308,
+        "hash": "a0e28ca715d1dc6f69d2e653e7051cb0439dbf8b"
+      },
+      "feedback": {
+        "lines": 119,
+        "hash": "00b26c01ac271f49f34f42334c6dc82e345fedb6"
+      }
+    },
+    "sample:services": {
+      "findings": {
+        "lines": 78,
+        "hash": "51f33242d7eab9cbb9fdf0227a380fba1b67c4f9"
+      },
+      "ledger": {
+        "lines": 1087,
+        "hash": "fda96835cd4e2a1781f66834cb0a0cb64d5e855f"
+      },
+      "feedback": {
+        "lines": 77,
+        "hash": "fb2cd32406521e21dc50104e3c5677b25d83e4f1"
+      }
+    },
+    "fixture:bedroom-window-on-distant-wing": {
+      "findings": {
+        "lines": 4,
+        "hash": "89a7c752bb54da4c835144cf720c227a6c400c5b"
+      },
+      "ledger": {
+        "lines": 318,
+        "hash": "0148bc86ead85d36f0e65fd632e820c2c6fdc6e6"
+      },
+      "feedback": {
+        "lines": 21,
+        "hash": "ccd1675b19090f0330fadcf9f824d5c8c509c8e0"
+      }
+    },
+    "fixture:setback-upper-floor-without-roof": {
+      "findings": {
+        "lines": 8,
+        "hash": "d7acc6ebaa0f763a272f9c03cbb55caa536d61cf"
+      },
+      "ledger": {
+        "lines": 307,
+        "hash": "bda05722ce99cedf3399a02d06fe599e5689c81b"
+      },
+      "feedback": {
+        "lines": 25,
+        "hash": "f0d0ad9cdd88a1a011da22e50b1f05e321e912ad"
+      }
+    }
+  }
+}

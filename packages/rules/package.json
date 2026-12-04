@@ -1,0 +1,27 @@
+{
+  "name": "@hearth/rules",
+  "version": "0.0.0",
+  "private": true,
+  "description": "What a house owes, and whether each debt is proven, failed or still open. No screen, no sentences: codes and values.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./records": "./src/records/index.ts"
+  },
+  "scripts": {
+    "typecheck": "node ../../scripts/typecheck.mjs -p .",
+    "test": "vitest run",
+    "defects": "../../node_modules/.bin/tsx ../../tools/ledger/seeded-defects.ts"
+  },
+  "dependencies": {
+    "@hearth/engine": "workspace:*",
+    "@hearth/words": "workspace:*"
+  },
+  "devDependencies": {
+    "@hearth/compiler": "workspace:*",
+    "@types/node": "^22.20.2",
+    "vitest": "^5.0.0"
+  }
+}

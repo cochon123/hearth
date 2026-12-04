@@ -1,0 +1,58 @@
+export const DEFAULTS = {
+  wallThicknessExternalMm: 200,
+  wallThicknessInternalMm: 100,
+  wallHeightMm: 2700,
+  doorWidthMm: 910,
+  doorHeightMm: 2100,
+  windowWidthMm: 1200,
+  windowHeightMm: 1200,
+  windowSillMm: 900,
+  beamWidthMm: 90,
+  beamDepthMm: 300,
+  postSizeMm: 140,
+  levelHeightMm: 2700,
+  snapFineMm: 50,
+  snapCoarseMm: 100,
+} as const;
+
+export const ROOM_TYPES = [
+  "living",
+  "dining",
+  "kitchen",
+  "bedroom",
+  "bathroom",
+  "powder",
+  "laundry",
+  "study",
+  "office",
+  "hall",
+  "stair",
+  "elevator",
+  "lobby",
+  "garage",
+  "pantry",
+  "closet",
+  "other",
+] as const;
+
+export type RoomType = (typeof ROOM_TYPES)[number];
+
+export const ROOM_TYPE_LABELS: Record<RoomType, string> = {
+  living: "Living",
+  dining: "Dining",
+  kitchen: "Kitchen",
+  bedroom: "Bedroom",
+  bathroom: "Bathroom",
+  powder: "Powder room",
+  laundry: "Laundry",
+  study: "Study",
+  office: "Office",
+  hall: "Hall",
+  stair: "Stair",
+  elevator: "Lift",
+  lobby: "Lobby",
+  garage: "Garage",
+  pantry: "Pantry",
+  closet: "Closet",
+  other: "Room",
+};

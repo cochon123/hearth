@@ -1,0 +1,95 @@
+[
+  {
+    "house": "bench:b02-family",
+    "id": "struct.floor.span.r_open",
+    "fields": [
+      "message"
+    ],
+    "before": {
+      "message": "“Open Kitchen & Living” on Ground has a clear span of 7.50 m under the floor above. Ordinary floor joists reach about 4.50 m."
+    },
+    "after": {
+      "message": "“Open Kitchen & Living” on Ground has a clear span of 7.80 m under the floor above. Ordinary floor joists reach about 4.50 m."
+    }
+  },
+  {
+    "house": "bench:b02-family",
+    "id": "struct.wall.opening.u_w",
+    "fields": [
+      "elementIds"
+    ],
+    "before": {
+      "elementIds": [
+        "u_w",
+        "w_bed2",
+        "w_bed2_side",
+        "w_bed3_side"
+      ]
+    },
+    "after": {
+      "elementIds": [
+        "u_w",
+        "w_bed2_side",
+        "w_bed3_side"
+      ]
+    }
+  },
+  {
+    "house": "bench:b03-ranch",
+    "id": "struct.roof.support.roof_main",
+    "fields": [
+      "message"
+    ],
+    "before": {
+      "message": "“Low-slope ranch roof” spans 10.60 m between the walls and beams that hold it up. A roof like this reaches about 9.00 m without help."
+    },
+    "after": {
+      "message": "“Low-slope ranch roof” spans 9.85 m between the walls and beams that hold it up. A roof like this reaches about 9.00 m without help."
+    }
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "id": "struct.roof.support.roof_wraparound_porch",
+    "fields": [
+      "message"
+    ],
+    "before": {
+      "message": "“Wraparound Porch Roof” spans 14.10 m between the walls and beams that hold it up. A roof like this reaches about 4.80 m without help."
+    },
+    "after": {
+      "message": "“Wraparound Porch Roof” spans 10.80 m between the walls and beams that hold it up. A roof like this reaches about 4.80 m without help."
+    }
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "id": "struct.roof.support.roof_main",
+    "fields": [
+      "message"
+    ],
+    "before": {
+      "message": "“Gabled Farmhouse Roof” spans 12.00 m between the walls and beams that hold it up. A roof like this reaches about 9.00 m without help."
+    },
+    "after": {
+      "message": "“Gabled Farmhouse Roof” spans 10.80 m between the walls and beams that hold it up. A roof like this reaches about 9.00 m without help."
+    }
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "id": "struct.roof.support.edge.roof_wraparound_porch",
+    "fields": [
+      "id",
+      "message",
+      "suggestion"
+    ],
+    "before": {
+      "id": "struct.roof.support.edge.roof_wraparound_porch",
+      "message": "An edge of “Wraparound Porch Roof” runs about 18.30 m with no wall, beam or post under it within 1.20 m. The roof floats there.",
+      "suggestion": "Bring a load-bearing wall or a beam with posts under that edge, or pull the roof back to the walls."
+    },
+    "after": {
+      "id": "struct.roof.support.roof_wraparound_porch",
+      "message": "“Wraparound Porch Roof” spans 10.80 m between the walls and beams that hold it up. A roof like this reaches about 4.80 m without help.",
+      "suggestion": "Add a load-bearing wall or a beam with posts under the middle of the roof, or narrow the roof."
+    }
+  }
+]

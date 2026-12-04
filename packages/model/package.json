@@ -1,0 +1,33 @@
+{
+  "name": "@hearth/model",
+  "version": "0.0.0",
+  "private": true,
+  "description": "The new house model: a wall graph per storey, spaces attached to its faces, changed only by transactions on an append-only history. No screen, no sentences: codes and numbers.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./adapter": "./src/adapter/index.ts",
+    "./shadow": "./src/adapter/shadow.ts",
+    "./live": "./src/adapter/live.ts",
+    "./files": "./src/adapter/files.ts",
+    "./turn": "./src/adapter/turn.ts"
+  },
+  "scripts": {
+    "typecheck": "node ../../scripts/typecheck.mjs -p .",
+    "test": "vitest run",
+    "slice:export": "../../node_modules/.bin/tsx scripts/export-slice.ts",
+    "bench": "../../node_modules/.bin/tsx scripts/bench-transaction.ts"
+  },
+  "dependencies": {
+    "@hearth/engine": "workspace:*",
+    "@hearth/rules": "workspace:*",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@hearth/compiler": "workspace:*",
+    "@types/node": "^22.20.2",
+    "vitest": "^5.0.0"
+  }
+}

@@ -1,0 +1,317 @@
+[
+ {
+  "house": "bench:b02-family",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u0x0",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b02-family",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u0x1",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b02-family",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u0x2",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b02-family",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u1x0",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b02-family",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u1x1",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b02-family",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u1x2",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b03-ranch",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u0x0",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b03-ranch",
+  "direction": "LOST",
+  "count": 1,
+  "code": "hvac.room.low-cfm",
+  "severity": "info",
+  "subject": "room_hall",
+  "reason": "no-enclosed-room"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u0x0",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b09-courtyard",
+  "direction": "LOST",
+  "count": 1,
+  "code": "hvac.room.low-cfm",
+  "severity": "info",
+  "subject": "r_bed2",
+  "reason": "room-load"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u0x0",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u0x1",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u0x2",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u0x3",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u0x4",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u0x5",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u0x6",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u1x0",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u1x1",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u1x2",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u1x3",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "LOST",
+  "count": 1,
+  "code": "hvac.placement.ceiling",
+  "severity": "error",
+  "subject": "hvac_reg_9e4c9fba42",
+  "reason": "compiled-ceiling"
+ },
+ {
+  "house": "bench:b12-tiny",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u0x0",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b12-tiny",
+  "direction": "LOST",
+  "count": 1,
+  "code": "hvac.room.low-cfm",
+  "severity": "info",
+  "subject": "room_sitting",
+  "reason": "room-load"
+ },
+ {
+  "house": "bench:b18-multigen",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.low-cfm",
+  "severity": "info",
+  "subject": "g_living",
+  "reason": "room-load"
+ },
+ {
+  "house": "bench:b18-multigen",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u_bed3",
+  "reason": "register-in-void"
+ },
+ {
+  "house": "bench:b18-multigen",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u1x0",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "fixture:bedroom-window-on-distant-wing",
+  "direction": "LOST",
+  "count": 1,
+  "code": "hvac.level.no-return",
+  "severity": "error",
+  "subject": "bedroom",
+  "reason": "no-enclosed-room"
+ },
+ {
+  "house": "fixture:bedroom-window-on-distant-wing",
+  "direction": "LOST",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "bedroom",
+  "reason": "no-enclosed-room"
+ },
+ {
+  "house": "fixture:setback-upper-floor-without-roof",
+  "direction": "LOST",
+  "count": 1,
+  "code": "hvac.level.no-return",
+  "severity": "error",
+  "subject": "lower-living",
+  "reason": "no-enclosed-room"
+ },
+ {
+  "house": "fixture:setback-upper-floor-without-roof",
+  "direction": "LOST",
+  "count": 1,
+  "code": "hvac.level.no-return",
+  "severity": "error",
+  "subject": "upper-study",
+  "reason": "no-enclosed-room"
+ },
+ {
+  "house": "fixture:setback-upper-floor-without-roof",
+  "direction": "LOST",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "lower-living",
+  "reason": "no-enclosed-room"
+ },
+ {
+  "house": "fixture:setback-upper-floor-without-roof",
+  "direction": "LOST",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "upper-study",
+  "reason": "no-enclosed-room"
+ },
+ {
+  "house": "sample:services",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u0x0",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "sample:services",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "hvac.room.no-supply",
+  "severity": "error",
+  "subject": "u1x0",
+  "reason": "enclosed-face"
+ }
+]

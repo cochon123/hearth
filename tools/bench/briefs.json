@@ -1,0 +1,849 @@
+[
+  {
+    "id": "b01-cottage",
+    "prompt": "Design a small single-storey two-bedroom cottage, about 85 square meters. Cozy and simple, with a wood stove in the living room.",
+    "requirements": [
+      {
+        "kind": "level-count",
+        "min": 1,
+        "label": "Single storey"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "bedroom",
+        "min": 2,
+        "label": "Two bedrooms"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "living",
+        "min": 1,
+        "label": "Living room"
+      },
+      {
+        "kind": "furnishing-count",
+        "objectType": "fireplace",
+        "min": 1,
+        "label": "Wood stove or fireplace"
+      },
+      {
+        "kind": "furnishing-name",
+        "anyOf": [
+          "wood stove",
+          "woodstove"
+        ],
+        "min": 1,
+        "label": "Wood stove called out by name"
+      }
+    ]
+  },
+  {
+    "id": "b02-family",
+    "prompt": "Design a three-bedroom two-storey family home with an open kitchen and living area, a separate utility room, and a bathroom on each floor.",
+    "requirements": [
+      {
+        "kind": "level-count",
+        "min": 2,
+        "label": "Two storeys"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "bedroom",
+        "min": 3,
+        "label": "Three bedrooms"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "kitchen",
+        "min": 1,
+        "label": "Kitchen"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "living",
+        "min": 1,
+        "label": "Living area"
+      },
+      {
+        "kind": "room-name",
+        "anyOf": [
+          "utility",
+          "laundry"
+        ],
+        "min": 1,
+        "label": "Separate utility room"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "bathroom",
+        "min": 2,
+        "label": "Bathroom on each floor"
+      },
+      {
+        "kind": "fixture-count",
+        "fixtureType": "kitchen-sink",
+        "min": 1,
+        "label": "Kitchen sink"
+      },
+      {
+        "kind": "furnishing-count",
+        "objectType": "range",
+        "min": 1,
+        "label": "Cooking range"
+      },
+      {
+        "kind": "furnishing-count",
+        "objectType": "refrigerator",
+        "min": 1,
+        "label": "Refrigerator"
+      },
+      {
+        "kind": "fixture-per-level",
+        "fixtureType": "toilet",
+        "label": "Toilet on each floor"
+      },
+      {
+        "kind": "fixture-per-level",
+        "fixtureType": "lavatory",
+        "label": "Lavatory on each floor"
+      },
+      {
+        "kind": "fixture-per-level",
+        "fixtureType": "shower",
+        "label": "Shower on each floor"
+      }
+    ]
+  },
+  {
+    "id": "b03-ranch",
+    "prompt": "Design a single-storey accessible ranch house with three bedrooms, no steps anywhere, wide doorways, and a walk-in shower bathroom.",
+    "requirements": [
+      {
+        "kind": "level-count",
+        "min": 1,
+        "label": "Single-level ranch"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "bedroom",
+        "min": 3,
+        "label": "Three bedrooms"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "bathroom",
+        "min": 1,
+        "label": "Bathroom"
+      },
+      {
+        "kind": "fixture-count",
+        "fixtureType": "shower",
+        "min": 1,
+        "label": "Walk-in shower"
+      },
+      {
+        "kind": "door-width-min",
+        "minWidthMm": 900,
+        "min": 4,
+        "label": "Four wide doorways"
+      }
+    ]
+  },
+  {
+    "id": "b04-townhouse",
+    "prompt": "Design a narrow three-level townhouse on a small city plot: garage and entry on the ground floor, kitchen and living on the middle floor, bedrooms on the top floor.",
+    "requirements": [
+      {
+        "kind": "level-count",
+        "min": 3,
+        "label": "Three levels"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "garage",
+        "min": 1,
+        "label": "Ground-floor garage"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "kitchen",
+        "min": 1,
+        "label": "Middle-floor kitchen"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "living",
+        "min": 1,
+        "label": "Middle-floor living room"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "bedroom",
+        "min": 2,
+        "label": "Top-floor bedrooms"
+      },
+      {
+        "kind": "room-on-level-order",
+        "roomType": "garage",
+        "levelOrder": 0,
+        "min": 1,
+        "label": "Garage on ground floor"
+      },
+      {
+        "kind": "room-on-level-order",
+        "roomType": "kitchen",
+        "levelOrder": 1,
+        "min": 1,
+        "label": "Kitchen on middle floor"
+      },
+      {
+        "kind": "room-on-level-order",
+        "roomType": "bedroom",
+        "levelOrder": 2,
+        "min": 1,
+        "label": "Bedrooms on top floor"
+      }
+    ]
+  },
+  {
+    "id": "b05-duplex",
+    "prompt": "Design a semi-detached duplex with two mirrored three-bedroom units sharing one wall, each with its own entrance.",
+    "requirements": [
+      {
+        "kind": "room-count",
+        "roomType": "bedroom",
+        "min": 6,
+        "label": "Three bedrooms in each unit"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "kitchen",
+        "min": 2,
+        "label": "Kitchen in each unit"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "living",
+        "min": 2,
+        "label": "Living room in each unit"
+      },
+      {
+        "kind": "door-count",
+        "doorType": "single",
+        "min": 2,
+        "label": "Separate unit entrances"
+      }
+    ]
+  },
+  {
+    "id": "b06-garage",
+    "prompt": "Design a four-bedroom house with an attached double garage and a mudroom entry between the garage and the kitchen.",
+    "requirements": [
+      {
+        "kind": "room-count",
+        "roomType": "bedroom",
+        "min": 4,
+        "label": "Four bedrooms"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "garage",
+        "min": 1,
+        "label": "Attached garage"
+      },
+      {
+        "kind": "room-name",
+        "anyOf": [
+          "mudroom"
+        ],
+        "min": 1,
+        "label": "Mudroom"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "kitchen",
+        "min": 1,
+        "label": "Kitchen"
+      },
+      {
+        "kind": "door-between-room-names",
+        "roomAAnyOf": [
+          "garage"
+        ],
+        "roomBAnyOf": [
+          "mudroom"
+        ],
+        "min": 1,
+        "label": "Garage opens to mudroom"
+      },
+      {
+        "kind": "door-between-room-names",
+        "roomAAnyOf": [
+          "mudroom"
+        ],
+        "roomBAnyOf": [
+          "kitchen"
+        ],
+        "min": 1,
+        "label": "Mudroom opens to kitchen"
+      }
+    ]
+  },
+  {
+    "id": "b07-loft",
+    "prompt": "Design an open-plan studio house with a double-height living space, a sleeping loft overlooking it, and a wood stove.",
+    "requirements": [
+      {
+        "kind": "level-count",
+        "min": 2,
+        "label": "Two storeys including sleeping loft"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "living",
+        "min": 1,
+        "label": "Double-height living room"
+      },
+      {
+        "kind": "room-name",
+        "anyOf": [
+          "sleeping loft",
+          "loft"
+        ],
+        "min": 1,
+        "label": "Sleeping loft"
+      },
+      {
+        "kind": "furnishing-count",
+        "objectType": "fireplace",
+        "min": 1,
+        "label": "Wood stove or fireplace"
+      },
+      {
+        "kind": "furnishing-name",
+        "anyOf": [
+          "wood stove",
+          "woodstove"
+        ],
+        "min": 1,
+        "label": "Wood stove called out by name"
+      }
+    ]
+  },
+  {
+    "id": "b08-chalet",
+    "prompt": "Design an alpine chalet with a steep roof, two full floors, and a guest bedroom tucked under the roof with proper headroom.",
+    "requirements": [
+      {
+        "kind": "level-count",
+        "min": 2,
+        "label": "Two full floors"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "bedroom",
+        "min": 3,
+        "label": "Guest and family bedrooms"
+      },
+      {
+        "kind": "room-name",
+        "anyOf": [
+          "guest"
+        ],
+        "min": 1,
+        "label": "Guest bedroom under the roof"
+      },
+      {
+        "kind": "roof-pitch-min",
+        "pitchDeg": 35,
+        "min": 1,
+        "label": "Steep roof pitch"
+      }
+    ]
+  },
+  {
+    "id": "b09-courtyard",
+    "prompt": "Design a courtyard house: the rooms wrap around a small private patio, with sliding doors from the living room and main bedroom onto it.",
+    "requirements": [
+      {
+        "kind": "room-name",
+        "anyOf": [
+          "patio",
+          "courtyard"
+        ],
+        "min": 1,
+        "label": "Private patio"
+      },
+      {
+        "kind": "door-count",
+        "doorType": "sliding",
+        "min": 2,
+        "label": "Two patio sliding doors"
+      },
+      {
+        "kind": "door-between-room-names",
+        "roomAAnyOf": [
+          "living"
+        ],
+        "roomBAnyOf": [
+          "patio",
+          "courtyard"
+        ],
+        "min": 1,
+        "label": "Living room opens to patio"
+      },
+      {
+        "kind": "door-between-room-names",
+        "roomAAnyOf": [
+          "primary",
+          "main bedroom"
+        ],
+        "roomBAnyOf": [
+          "patio",
+          "courtyard"
+        ],
+        "min": 1,
+        "label": "Main bedroom opens to patio"
+      }
+    ]
+  },
+  {
+    "id": "b10-flatroof",
+    "prompt": "Design a modern flat-roof home with three bedrooms and a usable roof terrace above the living area.",
+    "requirements": [
+      {
+        "kind": "room-count",
+        "roomType": "bedroom",
+        "min": 3,
+        "label": "Three bedrooms"
+      },
+      {
+        "kind": "roof-type",
+        "roofType": "flat",
+        "min": 1,
+        "label": "Flat roof"
+      },
+      {
+        "kind": "room-name",
+        "anyOf": [
+          "roof terrace",
+          "terrace"
+        ],
+        "min": 1,
+        "label": "Usable roof terrace"
+      }
+    ]
+  },
+  {
+    "id": "b11-farmhouse",
+    "prompt": "Design a traditional farmhouse with a wraparound porch, a big farmhouse kitchen, a pantry, and four bedrooms upstairs.",
+    "requirements": [
+      {
+        "kind": "room-count",
+        "roomType": "kitchen",
+        "min": 1,
+        "label": "Farmhouse kitchen"
+      },
+      {
+        "kind": "room-name",
+        "anyOf": [
+          "pantry"
+        ],
+        "min": 1,
+        "label": "Pantry"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "bedroom",
+        "min": 4,
+        "label": "Four upstairs bedrooms"
+      },
+      {
+        "kind": "room-on-level-order",
+        "roomType": "bedroom",
+        "levelOrder": 1,
+        "min": 4,
+        "label": "Bedrooms upstairs"
+      },
+      {
+        "kind": "room-name",
+        "anyOf": [
+          "porch"
+        ],
+        "min": 1,
+        "label": "Wraparound porch"
+      }
+    ]
+  },
+  {
+    "id": "b12-tiny",
+    "prompt": "Design a tiny house: one level, a compact bathroom, a kitchenette, a sleeping nook, and a small sitting area.",
+    "requirements": [
+      {
+        "kind": "level-count",
+        "min": 1,
+        "label": "One level"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "bathroom",
+        "min": 1,
+        "label": "Compact bathroom"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "kitchen",
+        "min": 1,
+        "label": "Kitchenette"
+      },
+      {
+        "kind": "room-name",
+        "anyOf": [
+          "sleeping nook",
+          "sleeping"
+        ],
+        "min": 1,
+        "label": "Sleeping nook"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "living",
+        "min": 1,
+        "label": "Sitting area"
+      }
+    ]
+  },
+  {
+    "id": "b13-split",
+    "prompt": "Design a split-level home on a sloping plot: garage a half level down from the entry, bedrooms a half level up.",
+    "requirements": [
+      {
+        "kind": "level-count",
+        "min": 3,
+        "label": "Three split levels"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "garage",
+        "min": 1,
+        "label": "Garage below entry"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "hall",
+        "min": 1,
+        "label": "Entry level"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "bedroom",
+        "min": 1,
+        "label": "Bedrooms above entry"
+      },
+      {
+        "kind": "room-on-level-order",
+        "roomType": "garage",
+        "levelOrder": 0,
+        "min": 1,
+        "label": "Garage half level below"
+      },
+      {
+        "kind": "room-on-level-order",
+        "roomType": "bedroom",
+        "levelOrder": 2,
+        "min": 1,
+        "label": "Bedrooms half level above"
+      }
+    ]
+  },
+  {
+    "id": "b14-basement",
+    "prompt": "Design a two-storey home with a basement level containing a cellar and a hobby room, with a proper stair connecting all floors.",
+    "requirements": [
+      {
+        "kind": "level-count",
+        "min": 3,
+        "label": "Basement and two upper floors"
+      },
+      {
+        "kind": "room-name",
+        "anyOf": [
+          "cellar"
+        ],
+        "min": 1,
+        "label": "Basement cellar"
+      },
+      {
+        "kind": "room-name",
+        "anyOf": [
+          "hobby"
+        ],
+        "min": 1,
+        "label": "Basement hobby room"
+      },
+      {
+        "kind": "room-type-per-level",
+        "roomType": "stair",
+        "label": "Stair on every floor"
+      }
+    ]
+  },
+  {
+    "id": "b15-office",
+    "prompt": "Design a three-bedroom house with a dedicated home office near the entrance and a small guest room.",
+    "requirements": [
+      {
+        "kind": "room-count",
+        "roomType": "bedroom",
+        "min": 3,
+        "label": "Three bedrooms"
+      },
+      {
+        "kind": "room-name",
+        "anyOf": [
+          "office",
+          "study"
+        ],
+        "min": 1,
+        "label": "Dedicated home office"
+      },
+      {
+        "kind": "room-name",
+        "anyOf": [
+          "guest"
+        ],
+        "min": 1,
+        "label": "Guest room"
+      }
+    ]
+  },
+  {
+    "id": "b16-sunroom",
+    "prompt": "Design a bungalow with a glazed sunroom opening off the living room, facing the garden.",
+    "requirements": [
+      {
+        "kind": "level-count",
+        "min": 1,
+        "label": "Bungalow"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "living",
+        "min": 1,
+        "label": "Living room"
+      },
+      {
+        "kind": "room-name",
+        "anyOf": [
+          "sunroom",
+          "sun room"
+        ],
+        "min": 1,
+        "label": "Glazed sunroom"
+      },
+      {
+        "kind": "door-between-room-names",
+        "roomAAnyOf": [
+          "living"
+        ],
+        "roomBAnyOf": [
+          "sunroom",
+          "sun room"
+        ],
+        "min": 1,
+        "label": "Sunroom opens off living room"
+      }
+    ]
+  },
+  {
+    "id": "b17-entry",
+    "prompt": "Design a four-bedroom house with a double-height entrance hall and a gallery landing above it.",
+    "requirements": [
+      {
+        "kind": "level-count",
+        "min": 2,
+        "label": "Two storeys"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "bedroom",
+        "min": 4,
+        "label": "Four bedrooms"
+      },
+      {
+        "kind": "room-name",
+        "anyOf": [
+          "entry",
+          "entrance"
+        ],
+        "min": 1,
+        "label": "Double-height entrance hall"
+      },
+      {
+        "kind": "room-name",
+        "anyOf": [
+          "gallery",
+          "landing"
+        ],
+        "min": 1,
+        "label": "Gallery landing"
+      }
+    ]
+  },
+  {
+    "id": "b18-multigen",
+    "prompt": "Design a multigenerational home with a self-contained ground-floor suite (bedroom, bathroom, kitchenette) plus three bedrooms upstairs.",
+    "requirements": [
+      {
+        "kind": "level-count",
+        "min": 2,
+        "label": "Two storeys"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "bedroom",
+        "min": 4,
+        "label": "Ground-floor suite plus three upper bedrooms"
+      },
+      {
+        "kind": "room-on-level-order",
+        "roomType": "bedroom",
+        "levelOrder": 0,
+        "min": 1,
+        "label": "Ground-floor suite bedroom"
+      },
+      {
+        "kind": "room-on-level-order",
+        "roomType": "bedroom",
+        "levelOrder": 1,
+        "min": 3,
+        "label": "Three upstairs bedrooms"
+      },
+      {
+        "kind": "room-on-level-order",
+        "roomType": "bathroom",
+        "levelOrder": 0,
+        "min": 1,
+        "label": "Ground-floor suite bathroom"
+      },
+      {
+        "kind": "room-on-level-order",
+        "roomType": "kitchen",
+        "levelOrder": 0,
+        "min": 1,
+        "label": "Ground-floor kitchenette"
+      },
+      {
+        "kind": "fixture-on-level-order",
+        "fixtureType": "toilet",
+        "levelOrder": 0,
+        "min": 1,
+        "label": "Ground suite toilet"
+      },
+      {
+        "kind": "fixture-on-level-order",
+        "fixtureType": "lavatory",
+        "levelOrder": 0,
+        "min": 1,
+        "label": "Ground suite lavatory"
+      },
+      {
+        "kind": "fixture-on-level-order",
+        "fixtureType": "shower",
+        "levelOrder": 0,
+        "min": 1,
+        "label": "Ground suite shower"
+      },
+      {
+        "kind": "fixture-on-level-order",
+        "fixtureType": "kitchen-sink",
+        "levelOrder": 0,
+        "min": 1,
+        "label": "Ground suite kitchenette sink"
+      }
+    ]
+  },
+  {
+    "id": "b19-guest",
+    "prompt": "Design a five-bedroom home for a family that hosts guests often, with an en-suite guest room and two full bathrooms.",
+    "requirements": [
+      {
+        "kind": "room-count",
+        "roomType": "bedroom",
+        "min": 5,
+        "label": "Five bedrooms"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "bathroom",
+        "min": 2,
+        "label": "Two full bathrooms"
+      },
+      {
+        "kind": "room-name",
+        "anyOf": [
+          "guest"
+        ],
+        "min": 1,
+        "label": "En-suite guest room"
+      },
+      {
+        "kind": "room-name",
+        "anyOf": [
+          "ensuite",
+          "en-suite"
+        ],
+        "min": 1,
+        "label": "Guest en-suite bathroom"
+      },
+      {
+        "kind": "door-between-room-names",
+        "roomAAnyOf": [
+          "guest"
+        ],
+        "roomBAnyOf": [
+          "ensuite",
+          "en-suite"
+        ],
+        "min": 1,
+        "label": "Guest room connects to its en-suite"
+      }
+    ]
+  },
+  {
+    "id": "b20-starter",
+    "prompt": "Design a starter home: two bedrooms, one bathroom, a single open living and kitchen area, and a simple gable roof.",
+    "requirements": [
+      {
+        "kind": "room-count",
+        "roomType": "bedroom",
+        "min": 2,
+        "label": "Two bedrooms"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "bathroom",
+        "min": 1,
+        "label": "One bathroom"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "living",
+        "min": 1,
+        "label": "Open living and kitchen area"
+      },
+      {
+        "kind": "room-count",
+        "roomType": "kitchen",
+        "min": 1,
+        "label": "Open living and kitchen area"
+      },
+      {
+        "kind": "roof-type",
+        "roofType": "gable",
+        "min": 1,
+        "label": "Gable roof"
+      }
+    ]
+  }
+]

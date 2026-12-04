@@ -1,0 +1,45 @@
+import type { LucideIcon } from "lucide-react";
+import {
+  Bell,
+  Car,
+  CircleDot,
+  Fan,
+  Flame,
+  Lamp,
+  Lightbulb,
+  Plug,
+  Power,
+  Shield,
+  Sun,
+  Thermometer,
+  ToggleLeft,
+  Unplug,
+  Usb,
+  Wind,
+} from "lucide-react";
+import type { ElectricalDeviceType } from "@/systems/electrical/elements";
+
+/** Presentation-only device icons. Keep these out of worker analysis imports. */
+export const DEVICE_ICONS: Record<ElectricalDeviceType, LucideIcon> = {
+  receptacle: Plug,
+  "gfci-receptacle": Shield,
+  "receptacle-20a": Unplug,
+  "usb-receptacle": Usb,
+  switch: ToggleLeft,
+  "three-way-switch": ToggleLeft,
+  dimmer: Sun,
+  "ceiling-light": Lightbulb,
+  "recessed-light": CircleDot,
+  pendant: Lamp,
+  "wall-sconce": Lamp,
+  fan: Fan,
+  "smoke-detector": Flame,
+  "co-detector": Wind,
+  doorbell: Bell,
+  thermostat: Thermometer,
+  "exterior-light": Lightbulb,
+  "range-outlet": Unplug,
+  "dryer-outlet": Wind,
+  "ev-charger": Car,
+  disconnect: Power,
+};

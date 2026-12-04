@@ -1,0 +1,73 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+node_modules/
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+/out/
+
+# production
+/build
+/release
+/dist
+/desktop/dist
+/desktop/resources/hearth-daemon.cjs
+/desktop/resources/codex/codex
+/desktop/resources/codex/codex.exe
+/desktop/resources/codex/codex-code-mode-host
+/desktop/resources/codex/codex-code-mode-host.exe
+/desktop/resources/codex/README.txt
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# local perf captures
+/public/perf/
+/.hearth-perf/
+
+# Local evaluation harnesses, results, research and design explorations.
+# Keep them on this machine; application fixtures belong beside their tests.
+/eval/
+/work/
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# skills.sh also writes a second tree here; the canonical copy is .agents/skills
+/agent/skills/
+
+# python
+__pycache__/
+
+# Local logs, exports, and editor backups
+*.log
+*.dump
+*.bak
+*.tmp
+/public/dev/
+
+# vitest result caches
+.vitest/

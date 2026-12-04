@@ -1,0 +1,3 @@
+{"atMs":0,"event":{"type":"turn.started","threadId":"th_q","turnId":"tu_q","atMs":0,"providerTurn":{"provider":"codex","id":"codex-q"}}}
+{"atMs":30,"event":{"type":"question.asked","threadId":"th_q","turnId":"tu_q","requestId":"q1","item":{"type":"question","id":"q1","isBlocking":true,"questions":[{"id":"q_bath","header":"Where should the bath go?","question":"Which side of the house should get the extra bathroom?","options":[{"label":"Upstairs"},{"label":"Ground floor"}]}]}}}
+{"atMs":80,"event":{"type":"turn.completed","threadId":"th_q","turnId":"tu_q","status":"completed","durationMs":80}}

@@ -1,0 +1,1756 @@
+{
+  "bench:b01-cottage": [
+    {
+      "id": "arch.life.daylight.room_bed1",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.life.daylight",
+      "title": "Dark room “Bedroom 1”",
+      "message": "“Bedroom 1” has 1.3 m² of window glass for 17.5 m² of floor. Aim for glass worth at least 8% of the floor area.",
+      "suggestion": "Add a window or enlarge the existing glass.",
+      "elementIds": [
+        "room_bed1",
+        "win_bed1_s"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "roomId": "room_bed1"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_bed2",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Bedroom 2”",
+      "message": "“Bedroom 2” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_bed2",
+        "door_entry",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bath_side"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "roomId": "room_bed2"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_bed1",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Bedroom 1”",
+      "message": "“Bedroom 1” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_bed1",
+        "door_entry",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bath_side"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "roomId": "room_bed1"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_hall",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Hall”",
+      "message": "“Hall” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_hall",
+        "door_entry",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bath_side"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "roomId": "room_hall"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_bath",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Bath / Laundry”",
+      "message": "“Bath / Laundry” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_bath",
+        "door_entry",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bath_side"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "roomId": "room_bath"
+    },
+    {
+      "id": "arch.spatial.solid-clash.bath_floor_drain.washer",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.spatial.solid-clash",
+      "elementIds": [
+        "bath_floor_drain",
+        "washer"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "groupKey": "arch.spatial.solid-clash:lvl_d3d60e6126",
+      "title": "Two objects occupy the same space",
+      "message": "“Washing machine” and “Floor drain” overlap in 3D.",
+      "suggestion": "Move one object until their physical volumes no longer overlap."
+    },
+    {
+      "id": "arch.spatial.solid-clash.kitchen_run.range",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.spatial.solid-clash",
+      "elementIds": [
+        "kitchen_run",
+        "range"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "groupKey": "arch.spatial.solid-clash:lvl_d3d60e6126",
+      "title": "Two objects occupy the same space",
+      "message": "“Kitchen base cabinets” and “Kitchen range” overlap in 3D.",
+      "suggestion": "Move one object until their physical volumes no longer overlap."
+    },
+    {
+      "id": "arch.norms.kitchen.missing",
+      "code": "arch.norms.kitchen.missing",
+      "systemId": "architecture",
+      "severity": "warning",
+      "title": "This home has no kitchen",
+      "message": "The plan has 2 bedrooms but no kitchen. Practically every real home has one.",
+      "suggestion": "Add a kitchen room, open to the living area or with its own door.",
+      "elementIds": [
+        "room_bed2",
+        "room_bed1"
+      ]
+    }
+  ],
+  "bench:b02-family": [
+    {
+      "id": "arch.life.egress.r_bed1",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.life.egress",
+      "title": "Bedroom “Bedroom 1” has no rescue opening",
+      "message": "Bedroom “Bedroom 1” has no exterior window big and low enough to climb through, and no exterior door. Every sleeping room needs a rescue opening.",
+      "suggestion": "Add or enlarge an exterior window: at least 610 mm wide and 920 mm tall clear opening (0.53 m²), sill below 1120 mm. An exterior door from the bedroom counts too.",
+      "elementIds": [
+        "r_bed1"
+      ],
+      "levelId": "lvl_265d873b5c",
+      "roomId": "r_bed1"
+    },
+    {
+      "id": "arch.life.daylight.r_bed1",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.life.daylight",
+      "title": "Dark room “Bedroom 1”",
+      "message": "“Bedroom 1” has 0.0 m² of window glass for 15.5 m² of floor. Aim for glass worth at least 8% of the floor area.",
+      "suggestion": "Add a window or enlarge the existing glass.",
+      "elementIds": [
+        "r_bed1"
+      ],
+      "levelId": "lvl_265d873b5c",
+      "roomId": "r_bed1"
+    },
+    {
+      "id": "arch.spatial.wall-penetration-fixed.g_part4.shower_g",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.wall-penetration-fixed",
+      "elementIds": [
+        "g_part4",
+        "shower_g"
+      ],
+      "levelId": "lvl_265d873b5c",
+      "groupKey": "arch.spatial.wall-penetration-fixed:lvl_265d873b5c",
+      "title": "A fixed object crosses a wall",
+      "message": "“Ground Shower” extends into the solid part of “wall”. This is more than the 25 mm geometry tolerance.",
+      "suggestion": "Move the fixture or equipment clear of the wall, or route it through a designed opening."
+    },
+    {
+      "id": "arch.spatial.wall-penetration-fixed.g_part2.water_heater",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.wall-penetration-fixed",
+      "elementIds": [
+        "g_part2",
+        "water_heater"
+      ],
+      "levelId": "lvl_265d873b5c",
+      "groupKey": "arch.spatial.wall-penetration-fixed:lvl_265d873b5c",
+      "title": "A fixed object crosses a wall",
+      "message": "“Water Heater” extends into the solid part of “wall”. This is more than the 25 mm geometry tolerance.",
+      "suggestion": "Move the fixture or equipment clear of the wall, or route it through a designed opening."
+    },
+    {
+      "id": "arch.spatial.wall-penetration-fixed.g_part6.shower_g",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.wall-penetration-fixed",
+      "elementIds": [
+        "g_part6",
+        "shower_g"
+      ],
+      "levelId": "lvl_265d873b5c",
+      "groupKey": "arch.spatial.wall-penetration-fixed:lvl_265d873b5c",
+      "title": "A fixed object crosses a wall",
+      "message": "“Ground Shower” extends into the solid part of “wall”. This is more than the 25 mm geometry tolerance.",
+      "suggestion": "Move the fixture or equipment clear of the wall, or route it through a designed opening."
+    },
+    {
+      "id": "arch.spatial.wall-penetration-fixed.shower_u.u_part7",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.wall-penetration-fixed",
+      "elementIds": [
+        "shower_u",
+        "u_part7"
+      ],
+      "levelId": "lvl_upper",
+      "groupKey": "arch.spatial.wall-penetration-fixed:lvl_upper",
+      "title": "A fixed object crosses a wall",
+      "message": "“Upper Shower” extends into the solid part of “wall”. This is more than the 25 mm geometry tolerance.",
+      "suggestion": "Move the fixture or equipment clear of the wall, or route it through a designed opening."
+    },
+    {
+      "id": "arch.spatial.wall-penetration-fixed.toilet_u.u_bath_top",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.wall-penetration-fixed",
+      "elementIds": [
+        "toilet_u",
+        "u_bath_top"
+      ],
+      "levelId": "lvl_upper",
+      "groupKey": "arch.spatial.wall-penetration-fixed:lvl_upper",
+      "title": "A fixed object crosses a wall",
+      "message": "“Upper Toilet” extends into the solid part of “wall”. This is more than the 25 mm geometry tolerance.",
+      "suggestion": "Move the fixture or equipment clear of the wall, or route it through a designed opening."
+    },
+    {
+      "id": "arch.spatial.door-swing-fixed.d_bathg.toilet_g",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.door-swing-fixed",
+      "elementIds": [
+        "d_bathg",
+        "toilet_g"
+      ],
+      "levelId": "lvl_265d873b5c",
+      "groupKey": "arch.spatial.door-swing-fixed:lvl_265d873b5c",
+      "title": "A fixed object blocks this door",
+      "message": "“Ground Toilet” sits inside the swing of “Ground Bath Door”. The door cannot open fully.",
+      "suggestion": "Move the door or fixed object, or reverse the swing."
+    },
+    {
+      "id": "arch.spatial.door-swing-fixed.d_bath_entry.toilet_u",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.door-swing-fixed",
+      "elementIds": [
+        "d_bath_entry",
+        "toilet_u"
+      ],
+      "levelId": "lvl_upper",
+      "groupKey": "arch.spatial.door-swing-fixed:lvl_upper",
+      "title": "A fixed object blocks this door",
+      "message": "“Upper Toilet” sits inside the swing of “Upper Bath Entry”. The door cannot open fully.",
+      "suggestion": "Move the door or fixed object, or reverse the swing."
+    },
+    {
+      "id": "arch.spatial.door-passage.d_bathu.lav_u",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.door-passage",
+      "elementIds": [
+        "d_bathu",
+        "lav_u"
+      ],
+      "levelId": "lvl_upper",
+      "groupKey": "arch.spatial.door-passage:lvl_upper",
+      "title": "The doorway is blocked",
+      "message": "“Upper Lavatory” occupies the opening of “Upper Bath Door”. People cannot pass through the full doorway.",
+      "suggestion": "Move the obstruction clear of the opening, or move the doorway."
+    },
+    {
+      "id": "arch.spatial.door-passage.d_bathu_top.toilet_u",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.door-passage",
+      "elementIds": [
+        "d_bathu_top",
+        "toilet_u"
+      ],
+      "levelId": "lvl_upper",
+      "groupKey": "arch.spatial.door-passage:lvl_upper",
+      "title": "The doorway is blocked",
+      "message": "“Upper Toilet” occupies the opening of “Upper Bath Hall Door”. People cannot pass through the full doorway.",
+      "suggestion": "Move the obstruction clear of the opening, or move the doorway."
+    },
+    {
+      "id": "arch.spatial.door-passage.d_bath_entry.u_part2",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.door-passage",
+      "elementIds": [
+        "d_bath_entry",
+        "u_part2"
+      ],
+      "levelId": "lvl_upper",
+      "groupKey": "arch.spatial.door-passage:lvl_upper",
+      "title": "The doorway is blocked",
+      "message": "“wall” occupies the opening of “Upper Bath Entry”. People cannot pass through the full doorway.",
+      "suggestion": "Move the obstruction clear of the opening, or move the doorway."
+    },
+    {
+      "id": "arch.norms.kitchen.missing",
+      "code": "arch.norms.kitchen.missing",
+      "systemId": "architecture",
+      "severity": "warning",
+      "title": "This home has no kitchen",
+      "message": "The plan has 3 bedrooms but no kitchen. Practically every real home has one.",
+      "suggestion": "Add a kitchen room, open to the living area or with its own door.",
+      "elementIds": [
+        "r_bed1",
+        "r_bed2",
+        "r_bed3"
+      ]
+    }
+  ],
+  "bench:b03-ranch": [
+    {
+      "id": "arch.life.entry.missing",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.life.entry.missing",
+      "title": "No accessible entry door",
+      "message": "No exterior door is at least 800 mm wide. Movers, furniture, and accessibility all want one generous entry.",
+      "suggestion": "Widen one exterior door to at least 860 mm–910 mm.",
+      "elementIds": [],
+      "levelId": "lvl_f6c0e217d1"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_bed1",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Bedroom 1”",
+      "message": "“Bedroom 1” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_bed1",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bed3",
+        "door_kitchen",
+        "door_hall_living"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "roomId": "room_bed1"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_bed3",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Bedroom 3”",
+      "message": "“Bedroom 3” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_bed3",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bed3",
+        "door_kitchen",
+        "door_hall_living"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "roomId": "room_bed3"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_bed2",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Bedroom 2”",
+      "message": "“Bedroom 2” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_bed2",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bed3",
+        "door_kitchen",
+        "door_hall_living"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "roomId": "room_bed2"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_bath",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Accessible Bathroom”",
+      "message": "“Accessible Bathroom” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_bath",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bed3",
+        "door_kitchen",
+        "door_hall_living"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "roomId": "room_bath"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_kitchen",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Kitchen”",
+      "message": "“Kitchen” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_kitchen",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bed3",
+        "door_kitchen",
+        "door_hall_living"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "roomId": "room_kitchen"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_hall",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Accessible Hall”",
+      "message": "“Accessible Hall” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_hall",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bed3",
+        "door_kitchen",
+        "door_hall_living"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "roomId": "room_hall"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_open",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Open Living Extension”",
+      "message": "“Open Living Extension” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_open",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bed3",
+        "door_kitchen",
+        "door_hall_living"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "roomId": "room_open"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_living",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Living / Dining”",
+      "message": "“Living / Dining” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_living",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bed3",
+        "door_kitchen",
+        "door_hall_living"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "roomId": "room_living"
+    },
+    {
+      "id": "arch.spatial.door-swing-fixed.door_bath.pfix_74849e2c9e",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.door-swing-fixed",
+      "elementIds": [
+        "door_bath",
+        "pfix_74849e2c9e"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "groupKey": "arch.spatial.door-swing-fixed:lvl_f6c0e217d1",
+      "title": "A fixed object blocks this door",
+      "message": "“Lavatory” sits inside the swing of “door”. The door cannot open fully.",
+      "suggestion": "Move the door or fixed object, or reverse the swing."
+    },
+    {
+      "systemId": "architecture",
+      "severity": "warning",
+      "levelId": "lvl_f6c0e217d1",
+      "roomId": "room_open",
+      "elementIds": [
+        "room_open"
+      ],
+      "id": "arch.norms.room.narrow.room_open",
+      "code": "arch.norms.room.narrow",
+      "title": "Narrow living room “Open Living Extension”",
+      "message": "“Open Living Extension” is only 2.6 m wide. Across 42,000 real homes, at least 99 in 100 living rooms are wider than 2.9 m; a typical one is about 4.1 m.",
+      "suggestion": "Widen “Open Living Extension” to at least 2.9 m so furniture and a clear path both fit."
+    },
+    {
+      "systemId": "architecture",
+      "severity": "warning",
+      "levelId": "lvl_f6c0e217d1",
+      "roomId": "room_open",
+      "elementIds": [
+        "room_open"
+      ],
+      "id": "arch.norms.room.elongated.room_open",
+      "code": "arch.norms.room.elongated",
+      "title": "Long, thin living room “Open Living Extension”",
+      "message": "“Open Living Extension” is about 3.7 times longer than it is wide. Across 42,000 real homes, at least 99 in 100 living rooms stay under 3.2 to 1; long, thin rooms are hard to furnish and feel like corridors.",
+      "suggestion": "Bring “Open Living Extension” closer to a square, or split off the far end as its own space."
+    },
+    {
+      "id": "arch.envelope.wall.thin.wall_east",
+      "code": "arch.envelope.wall.thin",
+      "systemId": "architecture",
+      "severity": "warning",
+      "message": "Outside wall “wall_east” is drawn 150 mm thick but its build-up is 196 mm.",
+      "elementIds": [
+        "wall_east"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "fix": {
+        "type": "element.update",
+        "payload": {
+          "id": "wall_east",
+          "patch": {
+            "thicknessMm": 200
+          }
+        }
+      }
+    },
+    {
+      "id": "arch.envelope.wall.thin.wall_north",
+      "code": "arch.envelope.wall.thin",
+      "systemId": "architecture",
+      "severity": "warning",
+      "message": "Outside wall “wall_north” is drawn 150 mm thick but its build-up is 196 mm.",
+      "elementIds": [
+        "wall_north"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "fix": {
+        "type": "element.update",
+        "payload": {
+          "id": "wall_north",
+          "patch": {
+            "thicknessMm": 200
+          }
+        }
+      }
+    },
+    {
+      "id": "arch.envelope.wall.thin.wall_south",
+      "code": "arch.envelope.wall.thin",
+      "systemId": "architecture",
+      "severity": "warning",
+      "message": "Outside wall “wall_south” is drawn 150 mm thick but its build-up is 196 mm.",
+      "elementIds": [
+        "wall_south"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "fix": {
+        "type": "element.update",
+        "payload": {
+          "id": "wall_south",
+          "patch": {
+            "thicknessMm": 200
+          }
+        }
+      }
+    },
+    {
+      "id": "arch.envelope.wall.thin.wall_west",
+      "code": "arch.envelope.wall.thin",
+      "systemId": "architecture",
+      "severity": "warning",
+      "message": "Outside wall “wall_west” is drawn 150 mm thick but its build-up is 196 mm.",
+      "elementIds": [
+        "wall_west"
+      ],
+      "levelId": "lvl_f6c0e217d1",
+      "fix": {
+        "type": "element.update",
+        "payload": {
+          "id": "wall_west",
+          "patch": {
+            "thicknessMm": 200
+          }
+        }
+      }
+    }
+  ],
+  "bench:b09-courtyard": [
+    {
+      "id": "arch.life.daylight.r_bed2",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.life.daylight",
+      "title": "Dark room “Bedroom 2”",
+      "message": "“Bedroom 2” has 0.0 m² of window glass for 14.6 m² of floor. Aim for glass worth at least 8% of the floor area.",
+      "suggestion": "Add a window or enlarge the existing glass.",
+      "elementIds": [
+        "r_bed2"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "roomId": "r_bed2"
+    },
+    {
+      "id": "arch.spatial.solid-clash.hvac_eq_f638d99c3d.laundry_washer",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.spatial.solid-clash",
+      "elementIds": [
+        "hvac_eq_f638d99c3d",
+        "laundry_washer"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "groupKey": "arch.spatial.solid-clash:lvl_408c27b05e",
+      "title": "Two objects occupy the same space",
+      "message": "“air-handler” and “Laundry” overlap in 3D.",
+      "suggestion": "Move one object until their physical volumes no longer overlap."
+    },
+    {
+      "id": "arch.spatial.door-swing.d_kitchen_entry.storage_cabinet",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.spatial.door-swing",
+      "elementIds": [
+        "d_kitchen_entry",
+        "storage_cabinet"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "groupKey": "arch.spatial.door-swing:lvl_408c27b05e",
+      "title": "Something blocks this door",
+      "message": "“Entry Storage” sits inside the swing of “Kitchen Entry Door”. The door cannot open fully.",
+      "suggestion": "Move the obstruction clear of the door arc, or reverse the swing."
+    },
+    {
+      "id": "arch.spatial.door-swing-fixed.d_entry_patio.hvac_eq_ca48e8f8dc",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.door-swing-fixed",
+      "elementIds": [
+        "d_entry_patio",
+        "hvac_eq_ca48e8f8dc"
+      ],
+      "levelId": "lvl_408c27b05e",
+      "groupKey": "arch.spatial.door-swing-fixed:lvl_408c27b05e",
+      "title": "A fixed object blocks this door",
+      "message": "“air-handler” sits inside the swing of “Entry Patio Door”. The door cannot open fully.",
+      "suggestion": "Move the door or fixed object, or reverse the swing."
+    }
+  ],
+  "bench:b11-farmhouse": [
+    {
+      "id": "arch.life.daylight.g_living",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.life.daylight",
+      "title": "Dark room “Living Room”",
+      "message": "“Living Room” has 2.5 m² of window glass for 39.0 m² of floor. Aim for glass worth at least 8% of the floor area.",
+      "suggestion": "Add a window or enlarge the existing glass.",
+      "elementIds": [
+        "g_living",
+        "g_dining_s"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "roomId": "g_living"
+    },
+    {
+      "id": "arch.stair.fit.g_stair_room2",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.stair.fit",
+      "title": "Stair “Stair” cannot fit its climb",
+      "message": "This 4.0 m × 2.5 m stair room is too short for a straight 2700 mm climb with landings (about 5.5 m), and wide enough for a stair that turns back on itself — but that stair starts and arrives at the same end of the room, and the doors on the two floors do not both open there.",
+      "suggestion": "Put the stair door on each floor at the same end of the room, its middle within about 0.9 m of the end wall, or lengthen the room to about 5.5 m.",
+      "elementIds": [
+        "g_stair_room2"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "roomId": "g_stair_room2"
+    },
+    {
+      "id": "arch.stair.fit.u_stair_room2",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.stair.fit",
+      "title": "Stair “Stair” cannot fit its climb",
+      "message": "This 4.0 m × 2.5 m stair room is too short for a straight 2700 mm climb with landings (about 5.5 m), and wide enough for a stair that turns back on itself — but that stair starts and arrives at the same end of the room, and the doors on the two floors do not both open there.",
+      "suggestion": "Put the stair door on each floor at the same end of the room, its middle within about 0.9 m of the end wall, or lengthen the room to about 5.5 m.",
+      "elementIds": [
+        "u_stair_room2"
+      ],
+      "levelId": "lvl_up_4bed",
+      "roomId": "u_stair_room2"
+    },
+    {
+      "id": "arch.spatial.wall-penetration-fixed.u_bath_s.upper_bath_shower",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.wall-penetration-fixed",
+      "elementIds": [
+        "u_bath_s",
+        "upper_bath_shower"
+      ],
+      "levelId": "lvl_up_4bed",
+      "groupKey": "arch.spatial.wall-penetration-fixed:lvl_up_4bed",
+      "title": "A fixed object crosses a wall",
+      "message": "“Shower” extends into the solid part of “wall”. This is more than the 25 mm geometry tolerance.",
+      "suggestion": "Move the fixture or equipment clear of the wall, or route it through a designed opening."
+    },
+    {
+      "id": "arch.spatial.door-passage.u_bed3.u_stair_w",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.door-passage",
+      "elementIds": [
+        "u_bed3",
+        "u_stair_w"
+      ],
+      "levelId": "lvl_up_4bed",
+      "groupKey": "arch.spatial.door-passage:lvl_up_4bed",
+      "title": "The doorway is blocked",
+      "message": "“wall” occupies the opening of “door”. People cannot pass through the full doorway.",
+      "suggestion": "Move the obstruction clear of the opening, or move the doorway."
+    },
+    {
+      "id": "arch.room.overlap.g_living.g_stair_room2",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.room.overlap",
+      "title": "Rooms overlap",
+      "message": "“Living Room” and “Stair” overlap in plan. Two rooms cannot occupy the same floor area.",
+      "suggestion": "Move or resize one room so their footprints no longer overlap.",
+      "elementIds": [
+        "g_living",
+        "g_stair_room2"
+      ],
+      "levelId": "lvl_bd8c313006",
+      "roomId": "g_living"
+    }
+  ],
+  "bench:b12-tiny": [
+    {
+      "id": "arch.spatial.solid-clash.cabinet_run.fixture_kitchen_sink",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.spatial.solid-clash",
+      "elementIds": [
+        "cabinet_run",
+        "fixture_kitchen_sink"
+      ],
+      "levelId": "lvl_c746634e5a",
+      "groupKey": "arch.spatial.solid-clash:lvl_c746634e5a",
+      "title": "Two objects occupy the same space",
+      "message": "“Kitchen sink” and “Kitchen base cabinets” overlap in 3D.",
+      "suggestion": "Move one object until their physical volumes no longer overlap."
+    },
+    {
+      "id": "arch.spatial.solid-clash.cabinet_run.range",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.spatial.solid-clash",
+      "elementIds": [
+        "cabinet_run",
+        "range"
+      ],
+      "levelId": "lvl_c746634e5a",
+      "groupKey": "arch.spatial.solid-clash:lvl_c746634e5a",
+      "title": "Two objects occupy the same space",
+      "message": "“Compact range” and “Kitchen base cabinets” overlap in 3D.",
+      "suggestion": "Move one object until their physical volumes no longer overlap."
+    },
+    {
+      "id": "arch.spatial.solid-clash.coffee.sofa",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.spatial.solid-clash",
+      "elementIds": [
+        "coffee",
+        "sofa"
+      ],
+      "levelId": "lvl_c746634e5a",
+      "groupKey": "arch.spatial.solid-clash:lvl_c746634e5a",
+      "title": "Two objects occupy the same space",
+      "message": "“Coffee table” and “Compact sofa” overlap in 3D.",
+      "suggestion": "Move one object until their physical volumes no longer overlap."
+    },
+    {
+      "id": "arch.spatial.door-swing-fixed.door_bath.pfix_66b5a19f06",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.door-swing-fixed",
+      "elementIds": [
+        "door_bath",
+        "pfix_66b5a19f06"
+      ],
+      "levelId": "lvl_c746634e5a",
+      "groupKey": "arch.spatial.door-swing-fixed:lvl_c746634e5a",
+      "title": "A fixed object blocks this door",
+      "message": "“Toilet” sits inside the swing of “Bathroom door”. The door cannot open fully.",
+      "suggestion": "Move the door or fixed object, or reverse the swing."
+    },
+    {
+      "id": "arch.spatial.door-passage.door_entry.w_sleep",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.door-passage",
+      "elementIds": [
+        "door_entry",
+        "w_sleep"
+      ],
+      "levelId": "lvl_c746634e5a",
+      "groupKey": "arch.spatial.door-passage:lvl_c746634e5a",
+      "title": "The doorway is blocked",
+      "message": "“Sleeping nook partition” occupies the opening of “Main entry”. People cannot pass through the full doorway.",
+      "suggestion": "Move the obstruction clear of the opening, or move the doorway."
+    },
+    {
+      "id": "arch.envelope.uncovered.room_bath",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.envelope.uncovered",
+      "title": "Part of this room has no floor or roof above it",
+      "message": "Part of “Compact bathroom” is not covered by a floor above or a roof footprint.",
+      "suggestion": "Extend the upper floor or add a roof over the exposed area. An open terrace needs an explicit surface definition.",
+      "elementIds": [
+        "room_bath"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "arch.envelope.uncovered.room_sleep",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.envelope.uncovered",
+      "title": "Part of this room has no floor or roof above it",
+      "message": "Part of “Sleeping nook” is not covered by a floor above or a roof footprint.",
+      "suggestion": "Extend the upper floor or add a roof over the exposed area. An open terrace needs an explicit surface definition.",
+      "elementIds": [
+        "room_sleep"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "arch.envelope.uncovered.room_sitting",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.envelope.uncovered",
+      "title": "Part of this room has no floor or roof above it",
+      "message": "Part of “Sitting area” is not covered by a floor above or a roof footprint.",
+      "suggestion": "Extend the upper floor or add a roof over the exposed area. An open terrace needs an explicit surface definition.",
+      "elementIds": [
+        "room_sitting"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "id": "arch.envelope.uncovered.room_kitchen",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.envelope.uncovered",
+      "title": "Part of this room has no floor or roof above it",
+      "message": "Part of “Kitchenette” is not covered by a floor above or a roof footprint.",
+      "suggestion": "Extend the upper floor or add a roof over the exposed area. An open terrace needs an explicit surface definition.",
+      "elementIds": [
+        "room_kitchen"
+      ],
+      "levelId": "lvl_c746634e5a"
+    },
+    {
+      "systemId": "architecture",
+      "severity": "warning",
+      "levelId": "lvl_c746634e5a",
+      "roomId": "room_sleep",
+      "elementIds": [
+        "room_sleep"
+      ],
+      "id": "arch.norms.room.small.room_sleep",
+      "code": "arch.norms.room.small",
+      "title": "Small bedroom “Sleeping nook”",
+      "message": "“Sleeping nook” is 6.0 m². Across 42,000 real homes, at least 99 in 100 bedrooms are bigger than 6.4 m²; a typical one is about 15 m².",
+      "suggestion": "Grow “Sleeping nook” past 6.4 m², or give the space a use that suits its size."
+    },
+    {
+      "systemId": "architecture",
+      "severity": "warning",
+      "levelId": "lvl_c746634e5a",
+      "roomId": "room_sitting",
+      "elementIds": [
+        "room_sitting"
+      ],
+      "id": "arch.norms.room.small.room_sitting",
+      "code": "arch.norms.room.small",
+      "title": "Small living room “Sitting area”",
+      "message": "“Sitting area” is 9.2 m². Across 42,000 real homes, at least 99 in 100 living rooms are bigger than 13 m²; a typical one is about 28 m².",
+      "suggestion": "Grow “Sitting area” past 13 m², or give the space a use that suits its size."
+    },
+    {
+      "systemId": "architecture",
+      "severity": "warning",
+      "levelId": "lvl_c746634e5a",
+      "roomId": "room_sitting",
+      "elementIds": [
+        "room_sitting"
+      ],
+      "id": "arch.norms.room.narrow.room_sitting",
+      "code": "arch.norms.room.narrow",
+      "title": "Narrow living room “Sitting area”",
+      "message": "“Sitting area” is only 2.7 m wide. Across 42,000 real homes, at least 99 in 100 living rooms are wider than 2.9 m; a typical one is about 4.1 m.",
+      "suggestion": "Widen “Sitting area” to at least 2.9 m so furniture and a clear path both fit."
+    },
+    {
+      "id": "arch.envelope.wall.thin.w_north",
+      "code": "arch.envelope.wall.thin",
+      "systemId": "architecture",
+      "severity": "warning",
+      "message": "Outside wall “North exterior” is drawn 140 mm thick but its build-up is 196 mm.",
+      "elementIds": [
+        "w_north"
+      ],
+      "levelId": "lvl_c746634e5a",
+      "fix": {
+        "type": "element.update",
+        "payload": {
+          "id": "w_north",
+          "patch": {
+            "thicknessMm": 200
+          }
+        }
+      }
+    },
+    {
+      "id": "arch.envelope.wall.thin.w_east",
+      "code": "arch.envelope.wall.thin",
+      "systemId": "architecture",
+      "severity": "warning",
+      "message": "Outside wall “East exterior” is drawn 140 mm thick but its build-up is 196 mm.",
+      "elementIds": [
+        "w_east"
+      ],
+      "levelId": "lvl_c746634e5a",
+      "fix": {
+        "type": "element.update",
+        "payload": {
+          "id": "w_east",
+          "patch": {
+            "thicknessMm": 200
+          }
+        }
+      }
+    },
+    {
+      "id": "arch.envelope.wall.thin.w_south",
+      "code": "arch.envelope.wall.thin",
+      "systemId": "architecture",
+      "severity": "warning",
+      "message": "Outside wall “South exterior” is drawn 140 mm thick but its build-up is 196 mm.",
+      "elementIds": [
+        "w_south"
+      ],
+      "levelId": "lvl_c746634e5a",
+      "fix": {
+        "type": "element.update",
+        "payload": {
+          "id": "w_south",
+          "patch": {
+            "thicknessMm": 200
+          }
+        }
+      }
+    },
+    {
+      "id": "arch.envelope.wall.thin.w_west",
+      "code": "arch.envelope.wall.thin",
+      "systemId": "architecture",
+      "severity": "warning",
+      "message": "Outside wall “West exterior” is drawn 140 mm thick but its build-up is 196 mm.",
+      "elementIds": [
+        "w_west"
+      ],
+      "levelId": "lvl_c746634e5a",
+      "fix": {
+        "type": "element.update",
+        "payload": {
+          "id": "w_west",
+          "patch": {
+            "thicknessMm": 200
+          }
+        }
+      }
+    }
+  ],
+  "bench:b18-multigen": [
+    {
+      "id": "arch.life.daylight.g_living",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.life.daylight",
+      "title": "Dark room “Living room”",
+      "message": "“Living room” has 0.0 m² of window glass for 22.0 m² of floor. Aim for glass worth at least 8% of the floor area.",
+      "suggestion": "Add a window or enlarge the existing glass.",
+      "elementIds": [
+        "g_living"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "roomId": "g_living"
+    },
+    {
+      "id": "arch.circulation.unreachable.g_dining",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Dining and family kitchen”",
+      "message": "“Dining and family kitchen” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "g_dining",
+        "g_suite_entry",
+        "g_bed_door",
+        "g_bath_door",
+        "g_stair_door"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "roomId": "g_dining"
+    },
+    {
+      "id": "arch.stair.fit.g_stair",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.stair.fit",
+      "title": "Stair “Main stair” cannot fit its climb",
+      "message": "A 2700 mm climb needs about 5.5 m of length for a straight stair with a 0.9 m landing at the bottom and the top, or a room at least 1.9 m wide for a stair that turns back on itself (two flights of at least 0.86 m, a gap and the wall clearances). This stair room is 3.1 m × 1.8 m, so the steps run into the walls with little floor to step on or off.",
+      "suggestion": "Lengthen the stair room, widen it so the stair can turn back with a landing, or lower the storey height.",
+      "elementIds": [
+        "g_stair"
+      ],
+      "levelId": "lvl_36c2c2d617",
+      "roomId": "g_stair"
+    },
+    {
+      "id": "arch.stair.fit.u_stair",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.stair.fit",
+      "title": "Stair “Main stair” cannot fit its climb",
+      "message": "A 2700 mm climb needs about 5.5 m of length for a straight stair with a 0.9 m landing at the bottom and the top, or a room at least 1.9 m wide for a stair that turns back on itself (two flights of at least 0.86 m, a gap and the wall clearances). This stair room is 3.1 m × 1.8 m, so the steps run into the walls with little floor to step on or off.",
+      "suggestion": "Lengthen the stair room, widen it so the stair can turn back with a landing, or lower the storey height.",
+      "elementIds": [
+        "u_stair"
+      ],
+      "levelId": "lvl_9d2f8a1c",
+      "roomId": "u_stair"
+    },
+    {
+      "id": "arch.spatial.door-passage.u_stair_door.u_w_bath_s",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.door-passage",
+      "elementIds": [
+        "u_stair_door",
+        "u_w_bath_s"
+      ],
+      "levelId": "lvl_9d2f8a1c",
+      "groupKey": "arch.spatial.door-passage:lvl_9d2f8a1c",
+      "title": "The doorway is blocked",
+      "message": "“wall” occupies the opening of “door”. People cannot pass through the full doorway.",
+      "suggestion": "Move the obstruction clear of the opening, or move the doorway."
+    },
+    {
+      "id": "arch.spatial.door-passage.u_stair_door.u_w_bath_e",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.door-passage",
+      "elementIds": [
+        "u_stair_door",
+        "u_w_bath_e"
+      ],
+      "levelId": "lvl_9d2f8a1c",
+      "groupKey": "arch.spatial.door-passage:lvl_9d2f8a1c",
+      "title": "The doorway is blocked",
+      "message": "“wall” occupies the opening of “door”. People cannot pass through the full doorway.",
+      "suggestion": "Move the obstruction clear of the opening, or move the doorway."
+    },
+    {
+      "id": "arch.envelope.uncovered.u_bed1",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.envelope.uncovered",
+      "title": "Part of this room has no floor or roof above it",
+      "message": "Part of “Bedroom 1” is not covered by a floor above or a roof footprint.",
+      "suggestion": "Extend the upper floor or add a roof over the exposed area. An open terrace needs an explicit surface definition.",
+      "elementIds": [
+        "u_bed1"
+      ],
+      "levelId": "lvl_9d2f8a1c"
+    },
+    {
+      "id": "arch.envelope.uncovered.u_bed2",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.envelope.uncovered",
+      "title": "Part of this room has no floor or roof above it",
+      "message": "Part of “Bedroom 2” is not covered by a floor above or a roof footprint.",
+      "suggestion": "Extend the upper floor or add a roof over the exposed area. An open terrace needs an explicit surface definition.",
+      "elementIds": [
+        "u_bed2"
+      ],
+      "levelId": "lvl_9d2f8a1c"
+    },
+    {
+      "id": "arch.envelope.uncovered.u_bed3",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.envelope.uncovered",
+      "title": "Part of this room has no floor or roof above it",
+      "message": "Part of “Bedroom 3” is not covered by a floor above or a roof footprint.",
+      "suggestion": "Extend the upper floor or add a roof over the exposed area. An open terrace needs an explicit surface definition.",
+      "elementIds": [
+        "u_bed3"
+      ],
+      "levelId": "lvl_9d2f8a1c"
+    },
+    {
+      "id": "arch.envelope.uncovered.u_stair",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.envelope.uncovered",
+      "title": "Part of this room has no floor or roof above it",
+      "message": "Part of “Main stair” is not covered by a floor above or a roof footprint.",
+      "suggestion": "Extend the upper floor or add a roof over the exposed area. An open terrace needs an explicit surface definition.",
+      "elementIds": [
+        "u_stair"
+      ],
+      "levelId": "lvl_9d2f8a1c"
+    },
+    {
+      "id": "arch.room.overlap.u_bed3.u_stair",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.room.overlap",
+      "title": "Rooms overlap",
+      "message": "“Bedroom 3” and “Main stair” overlap in plan. Two rooms cannot occupy the same floor area.",
+      "suggestion": "Move or resize one room so their footprints no longer overlap.",
+      "elementIds": [
+        "u_bed3",
+        "u_stair"
+      ],
+      "levelId": "lvl_9d2f8a1c",
+      "roomId": "u_bed3"
+    }
+  ],
+  "bench:bulk-layout-garage": [
+    {
+      "id": "arch.life.daylight.room_bed1",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.life.daylight",
+      "title": "Dark room “Bedroom 1”",
+      "message": "“Bedroom 1” has 1.3 m² of window glass for 17.5 m² of floor. Aim for glass worth at least 8% of the floor area.",
+      "suggestion": "Add a window or enlarge the existing glass.",
+      "elementIds": [
+        "room_bed1",
+        "win_bed1_s"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "roomId": "room_bed1"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_bed2",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Bedroom 2”",
+      "message": "“Bedroom 2” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_bed2",
+        "door_entry",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bath_side",
+        "door_into_garage"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "roomId": "room_bed2"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_bed1",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Bedroom 1”",
+      "message": "“Bedroom 1” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_bed1",
+        "door_entry",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bath_side",
+        "door_into_garage"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "roomId": "room_bed1"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_hall",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Hall”",
+      "message": "“Hall” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_hall",
+        "door_entry",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bath_side",
+        "door_into_garage"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "roomId": "room_hall"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_bath",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Bath / Laundry”",
+      "message": "“Bath / Laundry” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_bath",
+        "door_entry",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bath_side",
+        "door_into_garage"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "roomId": "room_bath"
+    },
+    {
+      "id": "arch.spatial.solid-clash.bath_floor_drain.washer",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.spatial.solid-clash",
+      "elementIds": [
+        "bath_floor_drain",
+        "washer"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "groupKey": "arch.spatial.solid-clash:lvl_d3d60e6126",
+      "title": "Two objects occupy the same space",
+      "message": "“Washing machine” and “Floor drain” overlap in 3D.",
+      "suggestion": "Move one object until their physical volumes no longer overlap."
+    },
+    {
+      "id": "arch.spatial.solid-clash.kitchen_run.range",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.spatial.solid-clash",
+      "elementIds": [
+        "kitchen_run",
+        "range"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "groupKey": "arch.spatial.solid-clash:lvl_d3d60e6126",
+      "title": "Two objects occupy the same space",
+      "message": "“Kitchen base cabinets” and “Kitchen range” overlap in 3D.",
+      "suggestion": "Move one object until their physical volumes no longer overlap."
+    },
+    {
+      "id": "arch.norms.kitchen.missing",
+      "code": "arch.norms.kitchen.missing",
+      "systemId": "architecture",
+      "severity": "warning",
+      "title": "This home has no kitchen",
+      "message": "The plan has 2 bedrooms but no kitchen. Practically every real home has one.",
+      "suggestion": "Add a kitchen room, open to the living area or with its own door.",
+      "elementIds": [
+        "room_bed2",
+        "room_bed1"
+      ]
+    }
+  ],
+  "bench:edit-simple-bath": [
+    {
+      "id": "arch.life.daylight.room_bed1",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.life.daylight",
+      "title": "Dark room “Bedroom 1”",
+      "message": "“Bedroom 1” has 1.3 m² of window glass for 17.5 m² of floor. Aim for glass worth at least 8% of the floor area.",
+      "suggestion": "Add a window or enlarge the existing glass.",
+      "elementIds": [
+        "room_bed1",
+        "win_bed1_s"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "roomId": "room_bed1"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_bed2",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Bedroom 2”",
+      "message": "“Bedroom 2” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_bed2",
+        "door_entry",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bath_side"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "roomId": "room_bed2"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_bed1",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Bedroom 1”",
+      "message": "“Bedroom 1” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_bed1",
+        "door_entry",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bath_side"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "roomId": "room_bed1"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_hall",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Hall”",
+      "message": "“Hall” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_hall",
+        "door_entry",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bath_side"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "roomId": "room_hall"
+    },
+    {
+      "id": "arch.circulation.unreachable.room_bath",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “Bath / Laundry”",
+      "message": "“Bath / Laundry” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "room_bath",
+        "door_entry",
+        "door_bed1",
+        "door_bed2",
+        "door_bath",
+        "door_bath_side"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "roomId": "room_bath"
+    },
+    {
+      "id": "arch.spatial.solid-clash.bath_floor_drain.washer",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.spatial.solid-clash",
+      "elementIds": [
+        "bath_floor_drain",
+        "washer"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "groupKey": "arch.spatial.solid-clash:lvl_d3d60e6126",
+      "title": "Two objects occupy the same space",
+      "message": "“Washing machine” and “Floor drain” overlap in 3D.",
+      "suggestion": "Move one object until their physical volumes no longer overlap."
+    },
+    {
+      "id": "arch.spatial.solid-clash.kitchen_run.range",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.spatial.solid-clash",
+      "elementIds": [
+        "kitchen_run",
+        "range"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "groupKey": "arch.spatial.solid-clash:lvl_d3d60e6126",
+      "title": "Two objects occupy the same space",
+      "message": "“Kitchen base cabinets” and “Kitchen range” overlap in 3D.",
+      "suggestion": "Move one object until their physical volumes no longer overlap."
+    },
+    {
+      "id": "arch.spatial.wall-penetration-fixed.shower.w_right",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.spatial.wall-penetration-fixed",
+      "elementIds": [
+        "shower",
+        "w_right"
+      ],
+      "levelId": "lvl_d3d60e6126",
+      "groupKey": "arch.spatial.wall-penetration-fixed:lvl_d3d60e6126",
+      "title": "A fixed object crosses a wall",
+      "message": "“Bathtub” extends into the solid part of “East bedroom partition”. This is more than the 25 mm geometry tolerance.",
+      "suggestion": "Move the fixture or equipment clear of the wall, or route it through a designed opening."
+    },
+    {
+      "id": "arch.norms.kitchen.missing",
+      "code": "arch.norms.kitchen.missing",
+      "systemId": "architecture",
+      "severity": "warning",
+      "title": "This home has no kitchen",
+      "message": "The plan has 2 bedrooms but no kitchen. Practically every real home has one.",
+      "suggestion": "Add a kitchen room, open to the living area or with its own door.",
+      "elementIds": [
+        "room_bed2",
+        "room_bed1"
+      ]
+    }
+  ],
+  "bench:finishes-walkthrough-coloured": [
+    {
+      "id": "arch.life.daylight.l1_room_primary",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.life.daylight",
+      "title": "Dark room “Primary bedroom”",
+      "message": "“Primary bedroom” has 1.4 m² of window glass for 31.5 m² of floor. Aim for glass worth at least 8% of the floor area.",
+      "suggestion": "Add a window or enlarge the existing glass.",
+      "elementIds": [
+        "l1_room_primary",
+        "l1_win_primary_n"
+      ],
+      "levelId": "lvl_level1",
+      "roomId": "l1_room_primary"
+    },
+    {
+      "id": "arch.stair.fit.gf_room_stair",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.stair.fit",
+      "title": "Stair “Stair” cannot fit its climb",
+      "message": "A 2700 mm climb needs about 5.5 m of length for a straight stair with a 0.9 m landing at the bottom and the top, or a room at least 1.9 m wide for a stair that turns back on itself (two flights of at least 0.86 m, a gap and the wall clearances). This stair room is 3.2 m × 1.7 m, so the steps run into the walls with little floor to step on or off.",
+      "suggestion": "Lengthen the stair room, widen it so the stair can turn back with a landing, or lower the storey height.",
+      "elementIds": [
+        "gf_room_stair"
+      ],
+      "levelId": "lvl_ground",
+      "roomId": "gf_room_stair"
+    },
+    {
+      "id": "arch.stair.fit.l1_room_stair",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.stair.fit",
+      "title": "Stair “Stair” cannot fit its climb",
+      "message": "A 2700 mm climb needs about 5.5 m of length for a straight stair with a 0.9 m landing at the bottom and the top, or a room at least 1.9 m wide for a stair that turns back on itself (two flights of at least 0.86 m, a gap and the wall clearances). This stair room is 3.2 m × 1.7 m, so the steps run into the walls with little floor to step on or off.",
+      "suggestion": "Lengthen the stair room, widen it so the stair can turn back with a landing, or lower the storey height.",
+      "elementIds": [
+        "l1_room_stair"
+      ],
+      "levelId": "lvl_level1",
+      "roomId": "l1_room_stair"
+    },
+    {
+      "systemId": "architecture",
+      "severity": "warning",
+      "levelId": "lvl_level1",
+      "roomId": "l1_room_bed3",
+      "elementIds": [
+        "l1_room_bed3"
+      ],
+      "id": "arch.norms.room.narrow.l1_room_bed3",
+      "code": "arch.norms.room.narrow",
+      "title": "Narrow bedroom “Bedroom 3”",
+      "message": "“Bedroom 3” is only 1.7 m wide. Across 42,000 real homes, at least 99 in 100 bedrooms are wider than 2.1 m; a typical one is about 3.5 m.",
+      "suggestion": "Widen “Bedroom 3” to at least 2.1 m so furniture and a clear path both fit."
+    },
+    {
+      "systemId": "architecture",
+      "severity": "warning",
+      "levelId": "lvl_level1",
+      "roomId": "l1_room_bed3",
+      "elementIds": [
+        "l1_room_bed3"
+      ],
+      "id": "arch.norms.room.elongated.l1_room_bed3",
+      "code": "arch.norms.room.elongated",
+      "title": "Long, thin bedroom “Bedroom 3”",
+      "message": "“Bedroom 3” is about 3.4 times longer than it is wide. Across 42,000 real homes, at least 99 in 100 bedrooms stay under 2.3 to 1; long, thin rooms are hard to furnish and feel like corridors.",
+      "suggestion": "Bring “Bedroom 3” closer to a square, or split off the far end as its own space."
+    }
+  ],
+  "fixture:bedroom-window-on-distant-wing": [
+    {
+      "id": "arch.life.entry.missing",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.life.entry.missing",
+      "title": "No accessible entry door",
+      "message": "No exterior door is at least 800 mm wide. Movers, furniture, and accessibility all want one generous entry.",
+      "suggestion": "Widen one exterior door to at least 860 mm–910 mm.",
+      "elementIds": [],
+      "levelId": "ground"
+    },
+    {
+      "id": "arch.life.egress.bedroom",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.life.egress",
+      "title": "Bedroom “bedroom” has no rescue opening",
+      "message": "Bedroom “bedroom” has no exterior window big and low enough to climb through, and no exterior door. Every sleeping room needs a rescue opening.",
+      "suggestion": "Add or enlarge an exterior window: at least 610 mm wide and 920 mm tall clear opening (0.53 m²), sill below 1120 mm. An exterior door from the bedroom counts too.",
+      "elementIds": [
+        "bedroom"
+      ],
+      "levelId": "ground",
+      "roomId": "bedroom"
+    },
+    {
+      "id": "arch.life.daylight.bedroom",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.life.daylight",
+      "title": "Dark room “bedroom”",
+      "message": "“bedroom” has 0.0 m² of window glass for 14.0 m² of floor. Aim for glass worth at least 8% of the floor area.",
+      "suggestion": "Add a window or enlarge the existing glass.",
+      "elementIds": [
+        "bedroom"
+      ],
+      "levelId": "ground",
+      "roomId": "bedroom"
+    },
+    {
+      "id": "arch.circulation.unreachable.bedroom",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “bedroom”",
+      "message": "“bedroom” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "bedroom",
+        "bedroom-entry"
+      ],
+      "levelId": "ground",
+      "roomId": "bedroom"
+    },
+    {
+      "id": "arch.norms.kitchen.missing",
+      "code": "arch.norms.kitchen.missing",
+      "systemId": "architecture",
+      "severity": "warning",
+      "title": "This home has no kitchen",
+      "message": "The plan has 1 bedroom but no kitchen. Practically every real home has one.",
+      "suggestion": "Add a kitchen room, open to the living area or with its own door.",
+      "elementIds": [
+        "bedroom"
+      ]
+    },
+    {
+      "id": "arch.norms.bath.missing",
+      "code": "arch.norms.bath.missing",
+      "systemId": "architecture",
+      "severity": "warning",
+      "title": "This home has no bathroom",
+      "message": "The plan has 1 bedroom but no bathroom or toilet.",
+      "suggestion": "Add a bathroom off a hall, close to the bedrooms.",
+      "elementIds": [
+        "bedroom"
+      ]
+    }
+  ],
+  "fixture:setback-upper-floor-without-roof": [
+    {
+      "id": "arch.life.entry.missing",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.life.entry.missing",
+      "title": "No accessible entry door",
+      "message": "No exterior door is at least 800 mm wide. Movers, furniture, and accessibility all want one generous entry.",
+      "suggestion": "Widen one exterior door to at least 860 mm–910 mm.",
+      "elementIds": [],
+      "levelId": "ground"
+    },
+    {
+      "id": "arch.life.daylight.lower-living",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.life.daylight",
+      "title": "Dark room “lower-living”",
+      "message": "“lower-living” has 0.0 m² of window glass for 25.0 m² of floor. Aim for glass worth at least 8% of the floor area.",
+      "suggestion": "Add a window or enlarge the existing glass.",
+      "elementIds": [
+        "lower-living"
+      ],
+      "levelId": "ground",
+      "roomId": "lower-living"
+    },
+    {
+      "id": "arch.circulation.unreachable.lower-living",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “lower-living”",
+      "message": "“lower-living” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "lower-living"
+      ],
+      "levelId": "ground",
+      "roomId": "lower-living"
+    },
+    {
+      "id": "arch.circulation.unreachable.lower-stair",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.circulation.unreachable",
+      "title": "No way into “lower-stair”",
+      "message": "“lower-stair” has no door path from the entry. A room nobody can walk into cannot be built as drawn.",
+      "suggestion": "Add a door connecting this room to a neighbouring room or hall.",
+      "elementIds": [
+        "lower-stair"
+      ],
+      "levelId": "ground",
+      "roomId": "lower-stair"
+    },
+    {
+      "id": "arch.circulation.stair.door.lower-stair",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.circulation.stair.door",
+      "title": "Stair “lower-stair” is walled off",
+      "message": "The stair “lower-stair” has no door onto its own floor. Stairs need a way in on every level they serve.",
+      "suggestion": "Add a door from this floor into the stair.",
+      "elementIds": [
+        "lower-stair"
+      ],
+      "levelId": "ground",
+      "roomId": "lower-stair"
+    },
+    {
+      "id": "arch.stair.fit.lower-stair",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.stair.fit",
+      "title": "Stair “lower-stair” cannot fit its climb",
+      "message": "A 2900 mm climb needs about 5.7 m of length for a straight stair with a 0.9 m landing at the bottom and the top, or a room at least 1.9 m wide for a stair that turns back on itself (two flights of at least 0.86 m, a gap and the wall clearances). This stair room is 3.5 m × 2.0 m, so the steps run into the walls with little floor to step on or off.",
+      "suggestion": "Lengthen the stair room, widen it so the stair can turn back with a landing, or lower the storey height.",
+      "elementIds": [
+        "lower-stair"
+      ],
+      "levelId": "ground",
+      "roomId": "lower-stair"
+    },
+    {
+      "id": "arch.stair.fit.upper-stair",
+      "systemId": "architecture",
+      "severity": "warning",
+      "code": "arch.stair.fit",
+      "title": "Stair “upper-stair” cannot fit its climb",
+      "message": "A 2900 mm climb needs about 5.7 m of length for a straight stair with a 0.9 m landing at the bottom and the top, or a room at least 1.9 m wide for a stair that turns back on itself (two flights of at least 0.86 m, a gap and the wall clearances). This stair room is 3.5 m × 2.0 m, so the steps run into the walls with little floor to step on or off.",
+      "suggestion": "Lengthen the stair room, widen it so the stair can turn back with a landing, or lower the storey height.",
+      "elementIds": [
+        "upper-stair"
+      ],
+      "levelId": "upper",
+      "roomId": "upper-stair"
+    },
+    {
+      "id": "arch.envelope.uncovered.lower-living",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.envelope.uncovered",
+      "title": "Part of this room has no floor or roof above it",
+      "message": "Part of “lower-living” is not covered by a floor above or a roof footprint.",
+      "suggestion": "Extend the upper floor or add a roof over the exposed area. An open terrace needs an explicit surface definition.",
+      "elementIds": [
+        "lower-living"
+      ],
+      "levelId": "ground"
+    },
+    {
+      "id": "arch.envelope.uncovered.upper-stair",
+      "systemId": "architecture",
+      "severity": "error",
+      "code": "arch.envelope.uncovered",
+      "title": "Part of this room has no floor or roof above it",
+      "message": "Part of “upper-stair” is not covered by a floor above or a roof footprint.",
+      "suggestion": "Extend the upper floor or add a roof over the exposed area. An open terrace needs an explicit surface definition.",
+      "elementIds": [
+        "upper-stair"
+      ],
+      "levelId": "upper"
+    }
+  ]
+}

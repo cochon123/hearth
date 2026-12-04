@@ -1,0 +1,10 @@
+{
+  "rule": "layout-reads",
+  "state": "on",
+  "files": {
+    "src/editor/perf/villa-bench.ts": {
+      "39e9cf8142de7443": 1,
+      "ca21f07647a71089": 1
+    }
+  }
+}

@@ -1,0 +1,311 @@
+[
+  {
+    "house": "bench:b02-family",
+    "code": "electrical.room.noswitch",
+    "subject": "r_open",
+    "fields": [
+      "elementIds"
+    ],
+    "before": {
+      "elementIds": [
+        "d_bathg",
+        "d_bed1",
+        "d_hall_open",
+        "d_util",
+        "r_open"
+      ]
+    },
+    "after": {
+      "elementIds": [
+        "d_bathg2",
+        "d_bed1",
+        "d_hall_open",
+        "d_util",
+        "r_open"
+      ]
+    },
+    "reason": "physical-entry-face"
+  },
+  {
+    "house": "bench:b02-family",
+    "code": "electrical.room.noswitch",
+    "subject": "r_hallu",
+    "fields": [
+      "elementIds"
+    ],
+    "before": {
+      "elementIds": [
+        "d_bath_entry",
+        "d_bed2_hall",
+        "d_bed3_hall",
+        "d_stairu",
+        "r_hallu"
+      ]
+    },
+    "after": {
+      "elementIds": [
+        "d_bed2_hall",
+        "d_bed3_hall",
+        "d_stairu",
+        "r_hallu"
+      ]
+    },
+    "reason": "physical-entry-face"
+  },
+  {
+    "house": "bench:b02-family",
+    "code": "electrical.room.noswitch",
+    "subject": "r_bed3",
+    "fields": [
+      "elementIds"
+    ],
+    "before": {
+      "elementIds": [
+        "d_bed2",
+        "d_bed3",
+        "r_bed3"
+      ]
+    },
+    "after": {
+      "elementIds": [
+        "d_bathu",
+        "d_bathu_top",
+        "d_bed2",
+        "d_bed3",
+        "d_stairu",
+        "r_bed3"
+      ]
+    },
+    "reason": "physical-entry-face"
+  },
+  {
+    "house": "bench:b02-family",
+    "code": "electrical.room.noswitch",
+    "subject": "r_bathu",
+    "fields": [
+      "elementIds"
+    ],
+    "before": {
+      "elementIds": [
+        "d_bath_entry",
+        "d_bathu",
+        "r_bathu"
+      ]
+    },
+    "after": {
+      "elementIds": [
+        "d_bathu",
+        "d_bathu_top",
+        "r_bathu"
+      ]
+    },
+    "reason": "physical-entry-face"
+  },
+  {
+    "house": "bench:b03-ranch",
+    "code": "electrical.room.noswitch",
+    "subject": "room_open",
+    "fields": [
+      "elementIds"
+    ],
+    "before": {
+      "elementIds": [
+        "door_kitchen",
+        "door_side_exit",
+        "room_open"
+      ]
+    },
+    "after": {
+      "elementIds": [
+        "door_kitchen",
+        "room_open"
+      ]
+    },
+    "reason": "physical-entry-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "code": "electrical.room.noswitch",
+    "subject": "g_dining",
+    "fields": [
+      "elementIds"
+    ],
+    "before": {
+      "elementIds": [
+        "g_bath_access_door",
+        "g_dining",
+        "g_dining_exit",
+        "g_living_dining"
+      ]
+    },
+    "after": {
+      "elementIds": [
+        "g_bath_access_door",
+        "g_dining",
+        "g_living_dining"
+      ]
+    },
+    "reason": "physical-entry-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "code": "electrical.room.noswitch",
+    "subject": "g_living",
+    "fields": [
+      "elementIds"
+    ],
+    "before": {
+      "elementIds": [
+        "g_living",
+        "g_living_dining",
+        "g_living_exit",
+        "g_stair_exit"
+      ]
+    },
+    "after": {
+      "elementIds": [
+        "g_living",
+        "g_stair_door2"
+      ]
+    },
+    "reason": "physical-entry-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "code": "electrical.room.noswitch",
+    "subject": "g_stair_room2",
+    "fields": [
+      "elementIds"
+    ],
+    "before": {
+      "elementIds": [
+        "g_stair_door2",
+        "g_stair_exit",
+        "g_stair_room2"
+      ]
+    },
+    "after": {
+      "elementIds": [
+        "g_stair_exit",
+        "g_stair_room2"
+      ]
+    },
+    "reason": "physical-entry-face"
+  },
+  {
+    "house": "bench:b11-farmhouse",
+    "code": "electrical.room.noswitch",
+    "subject": "u_stair_room2",
+    "fields": [
+      "elementIds"
+    ],
+    "before": {
+      "elementIds": [
+        "u_bed3",
+        "u_stair_door2",
+        "u_stair_room2"
+      ]
+    },
+    "after": {
+      "elementIds": [
+        "u_bath",
+        "u_stair_room2"
+      ]
+    },
+    "reason": "physical-entry-face"
+  },
+  {
+    "house": "bench:b12-tiny",
+    "code": "electrical.room.noswitch",
+    "subject": "room_sleep",
+    "fields": [
+      "elementIds"
+    ],
+    "before": {
+      "elementIds": [
+        "door_entry",
+        "door_sleep",
+        "room_sleep"
+      ]
+    },
+    "after": {
+      "elementIds": [
+        "door_sleep",
+        "room_sleep"
+      ]
+    },
+    "reason": "physical-entry-face"
+  },
+  {
+    "house": "bench:b18-multigen",
+    "code": "electrical.room.noswitch",
+    "subject": "u_bed3",
+    "fields": [
+      "elementIds"
+    ],
+    "before": {
+      "elementIds": [
+        "u_bed2_door",
+        "u_bed3",
+        "u_bed3_extdoor"
+      ]
+    },
+    "after": {
+      "elementIds": [
+        "u2_stair_door",
+        "u_bed2_door",
+        "u_bed3",
+        "u_bed3_extdoor"
+      ]
+    },
+    "reason": "physical-entry-face"
+  },
+  {
+    "house": "bench:finishes-walkthrough-coloured",
+    "code": "electrical.room.noswitch",
+    "subject": "gf_room_stair",
+    "fields": [
+      "elementIds"
+    ],
+    "before": {
+      "elementIds": [
+        "gf_door_front",
+        "gf_door_stair",
+        "gf_room_stair"
+      ]
+    },
+    "after": {
+      "elementIds": [
+        "gf_door_front",
+        "gf_door_powder",
+        "gf_door_stair",
+        "gf_room_stair"
+      ]
+    },
+    "reason": "physical-entry-face"
+  },
+  {
+    "house": "sample:two-storey",
+    "code": "electrical.room.noswitch",
+    "subject": "gf_room_stair",
+    "fields": [
+      "elementIds"
+    ],
+    "before": {
+      "elementIds": [
+        "gf_door_front",
+        "gf_door_stair",
+        "gf_room_stair"
+      ]
+    },
+    "after": {
+      "elementIds": [
+        "gf_door_front",
+        "gf_door_powder",
+        "gf_door_stair",
+        "gf_room_stair"
+      ]
+    },
+    "reason": "physical-entry-face"
+  }
+]

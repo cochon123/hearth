@@ -1,0 +1,94 @@
+diff --git a/js/pdfkit.js b/js/pdfkit.js
+index 1a862078b3ad5a87b3ed5a4e1d9ca014ff0197d6..535cb3c126bc3a38356ea3c3313aa1b8bf31e4af 100644
+--- a/js/pdfkit.js
++++ b/js/pdfkit.js
+@@ -7268,20 +7268,20 @@ mixin(TableMixin);
+ 
+ const require$1 = module$1.createRequire((typeof document === 'undefined' ? require('u' + 'rl').pathToFileURL(__filename).href : (_documentCurrentScript && _documentCurrentScript.tagName.toUpperCase() === 'SCRIPT' && _documentCurrentScript.src || new URL('pdfkit.js', document.baseURI).href)));
+ registerStdFontLoaders({
+-  Courier: () => require$1('#standard-fonts/Courier'),
+-  'Courier-Bold': () => require$1('#standard-fonts/CourierBold'),
+-  'Courier-BoldOblique': () => require$1('#standard-fonts/CourierBoldOblique'),
+-  'Courier-Oblique': () => require$1('#standard-fonts/CourierOblique'),
+-  Helvetica: () => require$1('#standard-fonts/Helvetica'),
+-  'Helvetica-Bold': () => require$1('#standard-fonts/HelveticaBold'),
+-  'Helvetica-BoldOblique': () => require$1('#standard-fonts/HelveticaBoldOblique'),
+-  'Helvetica-Oblique': () => require$1('#standard-fonts/HelveticaOblique'),
+-  Symbol: () => require$1('#standard-fonts/Symbol'),
+-  'Times-Bold': () => require$1('#standard-fonts/TimesBold'),
+-  'Times-BoldItalic': () => require$1('#standard-fonts/TimesBoldItalic'),
+-  'Times-Italic': () => require$1('#standard-fonts/TimesItalic'),
+-  'Times-Roman': () => require$1('#standard-fonts/TimesRoman'),
+-  ZapfDingbats: () => require$1('#standard-fonts/ZapfDingbats')
++  Courier: () => require('./standard-fonts/Courier.cjs'),
++  'Courier-Bold': () => require('./standard-fonts/CourierBold.cjs'),
++  'Courier-BoldOblique': () => require('./standard-fonts/CourierBoldOblique.cjs'),
++  'Courier-Oblique': () => require('./standard-fonts/CourierOblique.cjs'),
++  Helvetica: () => require('./standard-fonts/Helvetica.cjs'),
++  'Helvetica-Bold': () => require('./standard-fonts/HelveticaBold.cjs'),
++  'Helvetica-BoldOblique': () => require('./standard-fonts/HelveticaBoldOblique.cjs'),
++  'Helvetica-Oblique': () => require('./standard-fonts/HelveticaOblique.cjs'),
++  Symbol: () => require('./standard-fonts/Symbol.cjs'),
++  'Times-Bold': () => require('./standard-fonts/TimesBold.cjs'),
++  'Times-BoldItalic': () => require('./standard-fonts/TimesBoldItalic.cjs'),
++  'Times-Italic': () => require('./standard-fonts/TimesItalic.cjs'),
++  'Times-Roman': () => require('./standard-fonts/TimesRoman.cjs'),
++  ZapfDingbats: () => require('./standard-fonts/ZapfDingbats.cjs')
+ });
+ 
+ exports.LineWrapper = LineWrapper;
+diff --git a/js/pdfkit.node.mjs b/js/pdfkit.node.mjs
+index af7b80be2a449cefd2230bc7ab304df71b59b6c1..1aac0e67834c7ce47de6fc8453d4c8e22dc09dd7 100644
+--- a/js/pdfkit.node.mjs
++++ b/js/pdfkit.node.mjs
+@@ -7261,22 +7261,35 @@ mixin(AttachmentsMixin);
+ mixin(SubsetMixin);
+ mixin(TableMixin);
+ 
+-const require$1 = createRequire(import.meta.url);
++import StdFontCourier from './standard-fonts/Courier.mjs';
++import StdFontCourierBold from './standard-fonts/CourierBold.mjs';
++import StdFontCourierBoldOblique from './standard-fonts/CourierBoldOblique.mjs';
++import StdFontCourierOblique from './standard-fonts/CourierOblique.mjs';
++import StdFontHelvetica from './standard-fonts/Helvetica.mjs';
++import StdFontHelveticaBold from './standard-fonts/HelveticaBold.mjs';
++import StdFontHelveticaBoldOblique from './standard-fonts/HelveticaBoldOblique.mjs';
++import StdFontHelveticaOblique from './standard-fonts/HelveticaOblique.mjs';
++import StdFontSymbol from './standard-fonts/Symbol.mjs';
++import StdFontTimesBold from './standard-fonts/TimesBold.mjs';
++import StdFontTimesBoldItalic from './standard-fonts/TimesBoldItalic.mjs';
++import StdFontTimesItalic from './standard-fonts/TimesItalic.mjs';
++import StdFontTimesRoman from './standard-fonts/TimesRoman.mjs';
++import StdFontZapfDingbats from './standard-fonts/ZapfDingbats.mjs';
+ registerStdFontLoaders({
+-  Courier: () => require$1('#standard-fonts/Courier'),
+-  'Courier-Bold': () => require$1('#standard-fonts/CourierBold'),
+-  'Courier-BoldOblique': () => require$1('#standard-fonts/CourierBoldOblique'),
+-  'Courier-Oblique': () => require$1('#standard-fonts/CourierOblique'),
+-  Helvetica: () => require$1('#standard-fonts/Helvetica'),
+-  'Helvetica-Bold': () => require$1('#standard-fonts/HelveticaBold'),
+-  'Helvetica-BoldOblique': () => require$1('#standard-fonts/HelveticaBoldOblique'),
+-  'Helvetica-Oblique': () => require$1('#standard-fonts/HelveticaOblique'),
+-  Symbol: () => require$1('#standard-fonts/Symbol'),
+-  'Times-Bold': () => require$1('#standard-fonts/TimesBold'),
+-  'Times-BoldItalic': () => require$1('#standard-fonts/TimesBoldItalic'),
+-  'Times-Italic': () => require$1('#standard-fonts/TimesItalic'),
+-  'Times-Roman': () => require$1('#standard-fonts/TimesRoman'),
+-  ZapfDingbats: () => require$1('#standard-fonts/ZapfDingbats')
++  Courier: () => StdFontCourier,
++  'Courier-Bold': () => StdFontCourierBold,
++  'Courier-BoldOblique': () => StdFontCourierBoldOblique,
++  'Courier-Oblique': () => StdFontCourierOblique,
++  Helvetica: () => StdFontHelvetica,
++  'Helvetica-Bold': () => StdFontHelveticaBold,
++  'Helvetica-BoldOblique': () => StdFontHelveticaBoldOblique,
++  'Helvetica-Oblique': () => StdFontHelveticaOblique,
++  Symbol: () => StdFontSymbol,
++  'Times-Bold': () => StdFontTimesBold,
++  'Times-BoldItalic': () => StdFontTimesBoldItalic,
++  'Times-Italic': () => StdFontTimesItalic,
++  'Times-Roman': () => StdFontTimesRoman,
++  ZapfDingbats: () => StdFontZapfDingbats
+ });
+ 
+ export { LineWrapper, PDFDocument, PDFDocument as default, registerFile };

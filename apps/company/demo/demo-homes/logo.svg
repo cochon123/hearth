@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 13 294 58" role="img" aria-labelledby="title">
+  <title id="title">Demo Homes</title>
+  <path d="M8 40 35 17l27 23v28H44V49H26v19H8Z" fill="none" stroke="#294B45" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M28 67V51h14v16" fill="#9A6846"/>
+  <text x="78" y="57" fill="#294B45" font-family="Georgia, serif" font-size="40" letter-spacing="-.8">Demo Homes</text>
+</svg>

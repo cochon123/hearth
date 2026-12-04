@@ -1,0 +1,1352 @@
+[
+ {
+  "house": "bench:b02-family|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "r_bathg|ceiling",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "bench:b02-family|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "g_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b02-family|wet-floors",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.floor.not-waterproof",
+  "severity": "error",
+  "subject": "r_bathg",
+  "reason": "no-enclosed-room"
+ },
+ {
+  "house": "bench:b02-family|wet-floors",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.floor.slippery",
+  "severity": "warning",
+  "subject": "r_bathg",
+  "reason": "no-enclosed-room"
+ },
+ {
+  "house": "bench:b02-family|wet-walls",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.wet-zone",
+  "severity": "error",
+  "subject": "u_part6|r_bathu",
+  "reason": "shower-outside-room"
+ },
+ {
+  "house": "bench:b02-family|wet-walls",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.wet-zone",
+  "severity": "error",
+  "subject": "u_part7|r_bathu",
+  "reason": "shower-outside-room"
+ },
+ {
+  "house": "bench:b03-ranch|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "door_entry|frame",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "bench:b03-ranch|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "wall_east|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b03-ranch|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "wall_west|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b03-ranch|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.wall.wet-zone",
+  "severity": "error",
+  "subject": "wall_north|room_bath",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b03-ranch|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "wall_north|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b03-ranch|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "wall_south|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b03-ranch|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "wall_north|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b03-ranch|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "wall_south|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b03-ranch|wet-walls",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.wall.wet-zone",
+  "severity": "error",
+  "subject": "wall_bath_west|room_bath",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b03-ranch|wet-walls",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.wall.wet-zone",
+  "severity": "error",
+  "subject": "wall_north|room_bath",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b09-courtyard|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "w_bed2_s|right",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "bench:b09-courtyard|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "w_bath_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b09-courtyard|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "w_bath_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b09-courtyard|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "w_part_nw|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b09-courtyard|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "w_part_ne|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b09-courtyard|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "w_part_se|right",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "bench:b09-courtyard|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "w_part_sw|right",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "bench:b09-courtyard|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "w_east|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b09-courtyard|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "w_part_ne|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "LOST",
+  "count": 1,
+  "code": "furnishings.outside-room",
+  "severity": "info",
+  "subject": "bed1",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "LOST",
+  "count": 1,
+  "code": "furnishings.outside-room",
+  "severity": "info",
+  "subject": "bed2",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "LOST",
+  "count": 1,
+  "code": "furnishings.outside-room",
+  "severity": "info",
+  "subject": "bed3",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b11-farmhouse",
+  "direction": "LOST",
+  "count": 1,
+  "code": "furnishings.outside-room",
+  "severity": "info",
+  "subject": "bed4",
+  "reason": "enclosed-face"
+ },
+ {
+  "house": "bench:b11-farmhouse|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "g_ext_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b11-farmhouse|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_ext_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b11-farmhouse|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_ext_n|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b11-farmhouse|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_ext_s|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b11-farmhouse|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_ext_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "g_entry|frame",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "bench:b18-multigen|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "g_w_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "g_w_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "g_w_n|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "g_w_s|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "g_w_stair_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "g_w_stair_s|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "g_w_stair_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "g_w_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_w_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_w_n|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_w_s|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_w_stair_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_w_stair_s|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_w_stair_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_w_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "g_w_stair_e|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "g_w_stair_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_w_bath_e|left",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_w_bath_e|right",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_w_bath_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_w_bath_s|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_w_bath_w|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_w_bath_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_w_stair_e|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_w_stair_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "u_w_stair_w|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "g_w_stair_e|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "g_w_stair_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "u_w_bath_e|left",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "u_w_bath_e|right",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "u_w_bath_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "u_w_bath_s|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "u_w_bath_w|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "u_w_bath_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "u_w_stair_e|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "u_w_stair_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:b18-multigen|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "u_w_stair_w|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:bulk-layout-garage|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "w_east|left",
+  "reason": "piece-faces-outside"
+ },
+ {
+  "house": "bench:bulk-layout-garage|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "w_garage_north|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:bulk-layout-garage|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "w_north|left",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "bench:bulk-layout-garage|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "w_north|right",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "bench:bulk-layout-garage|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "w_north|left",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "bench:finishes-walkthrough-coloured|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:finishes-walkthrough-coloured|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_n|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:finishes-walkthrough-coloured|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "gf_ext_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:finishes-walkthrough-coloured|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "gf_ext_n|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:finishes-walkthrough-coloured|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "gf_ext_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:finishes-walkthrough-coloured|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "gf_ext_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:finishes-walkthrough-coloured|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "l1_ext_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:finishes-walkthrough-coloured|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "l1_ext_n|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:finishes-walkthrough-coloured|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "l1_ext_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:finishes-walkthrough-coloured|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "l1_ext_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:finishes-walkthrough-coloured|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:finishes-walkthrough-coloured|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_n|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:finishes-walkthrough-coloured|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:finishes-walkthrough-coloured|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:finishes-walkthrough-coloured|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "l1_ext_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:finishes-walkthrough-coloured|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "l1_ext_n|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:finishes-walkthrough-coloured|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "l1_ext_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "bench:finishes-walkthrough-coloured|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "l1_ext_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "fixture:bedroom-window-on-distant-wing|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "bedroom-roof|covering",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "fixture:bedroom-window-on-distant-wing|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "bedroom|ceiling",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "fixture:bedroom-window-on-distant-wing|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "long-exterior|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "fixture:bedroom-window-on-distant-wing|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "long-exterior|left",
+  "reason": "wall-not-outside"
+ },
+ {
+  "house": "fixture:bedroom-window-on-distant-wing|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "long-exterior|left",
+  "reason": "wall-not-outside"
+ },
+ {
+  "house": "fixture:setback-upper-floor-without-roof|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "lower-living|ceiling",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "fixture:setback-upper-floor-without-roof|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "lower-stair|ceiling",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "fixture:setback-upper-floor-without-roof|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "upper-roof|covering",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "fixture:setback-upper-floor-without-roof|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "upper-stair|ceiling",
+  "reason": "host-not-modelled"
+ },
+ {
+  "house": "sample:default|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "gf_ext_tn|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:default|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "gf_ext_tw|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:default|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_tn|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:default|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_tw|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:not-a-square|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "gf_ext_tn|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:not-a-square|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "gf_ext_tw|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:not-a-square|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_tn|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:not-a-square|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_tw|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_n|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|outside-faces",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.wall.wet-zone",
+  "severity": "error",
+  "subject": "l1_ext_s|l1_room_bath",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "gf_ext_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "gf_ext_n|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "gf_ext_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "gf_ext_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "l1_ext_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "l1_ext_n|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "l1_ext_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "l1_ext_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_n|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "l1_ext_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "l1_ext_n|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "l1_ext_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "l1_ext_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:sample|wet-walls",
+  "direction": "GAINED",
+  "count": 1,
+  "code": "finishes.wall.wet-zone",
+  "severity": "error",
+  "subject": "l1_ext_s|l1_room_bath",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:two-storey|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:two-storey|misplaced",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_n|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:two-storey|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "gf_ext_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:two-storey|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "gf_ext_n|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:two-storey|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "gf_ext_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:two-storey|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "gf_ext_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:two-storey|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "l1_ext_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:two-storey|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "l1_ext_n|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:two-storey|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "l1_ext_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:two-storey|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.placement",
+  "severity": "error",
+  "subject": "l1_ext_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:two-storey|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:two-storey|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_n|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:two-storey|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:two-storey|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "gf_ext_w|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:two-storey|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "l1_ext_e|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:two-storey|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "l1_ext_n|right",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:two-storey|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "l1_ext_s|left",
+  "reason": "face-room"
+ },
+ {
+  "house": "sample:two-storey|outside-faces",
+  "direction": "LOST",
+  "count": 1,
+  "code": "finishes.wall.exterior",
+  "severity": "error",
+  "subject": "l1_ext_w|right",
+  "reason": "face-room"
+ }
+]
